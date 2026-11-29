@@ -35,3 +35,8 @@
 
 ## 25/11/2026 — Verificare la regola completa prima di segnalare «fuori area»
 - Ho presentato `tools/blog-images/` come fuori dall'area del Blog: nel CLAUDE.md l'area comprende anche lo strumento delle immagini. **Regola:** prima di segnalare una violazione di area, rileggere la riga intera del CLAUDE.md, non l'elenco abbreviato nel mio riepilogo.
+
+## 29/11/2026 — Le regole Firestore pubblicate a metà e un compito delegato rimasto fermo
+- **Cosa è successo:** le regole delle statistiche (P1a) sono state pubblicate in console senza che Sito Inlab e analista fossero pronti a verificare, e (probabilmente) incollando solo il blocco analytics_events invece del file intero: letture pubbliche chiuse, deploy fallirebbero, dashboard non leggeva. Scoperto dal controllo di routine dell'analista, non da me.
+- **Regola per le azioni sulla console di Nicola:** (1) sempre il file INTERO; (2) controllo prima di Pubblica (inizio e fine del testo, copia di ripristino in un file); (3) verifica dal vivo dell'analista subito dopo; (4) chiedere a Nicola di scrivere «pubblicato» e fare una verifica entro pochi minuti (il passo non è concluso finché l'analista non conferma). Mai lasciare un passo critico a metà: lo registro come «in attesa di verifica» e lo ricontrollo nelle 24 ore.
+- **Compiti delegati fermi:** Pala Padel (opzione B) non era partita: la sessione di Sito Inlab era ferma dal 25/11 e io non l'ho controllato. **Regola:** ogni compito delegato ha una scadenza e un controllo; se dopo 24 ore l'agente non ha confermato l'avvio, lo sollecito.
