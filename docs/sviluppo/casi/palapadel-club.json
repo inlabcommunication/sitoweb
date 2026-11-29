@@ -1,0 +1,97 @@
+{
+  "formato": "inlab-caso-v1",
+  "nota": "Caso Pala Padel (Non solo contenuti). Testi da docs/direzione/palapadel/COPIA-INCOLLA-DASHBOARD.md, foto da FOTO-NELLE-AREE.html. Entra in BOZZA, senza località. Il blocco a 6 step è l'ultimo ed è facoltativo.",
+  "caso": {
+    "id": "palapadel-club",
+    "number": "03",
+    "client": "PalaPadel Club",
+    "title": "La web app dei campionati di padel",
+    "category": "Web app",
+    "problem": "Classifiche e risultati di più campionati da tenere aggiornati a mano e da comunicare ai giocatori.",
+    "result": "Una web app che calcola da sola le classifiche e che i giocatori consultano dal telefono, senza login.",
+    "cover": "media:palapadel-mobile-classifica-serie-a",
+    "hero": {
+      "label": "Web app",
+      "title": "La web app dei campionati di padel",
+      "subtitle": "Classifiche, calendario e risultati sempre aggiornati, dal telefono.",
+      "intro": "PalaPadel Club gestisce più campionati. Abbiamo costruito una web app che calcola da sola le classifiche e permette a giocatori e pubblico di seguire risultati e calendario senza login.",
+      "image": "media:palapadel-mobile-home-news",
+      "ctaLabel": "Apri l'app",
+      "ctaUrl": "https://palapadel-c3tj-theta.vercel.app"
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "tag": "Il problema",
+        "title": "Classifiche sempre",
+        "titleAccent": "aggiornate, per tutti.",
+        "body": "Tenere aggiornate a mano classifiche e risultati di più campionati fa perdere tempo, porta errori e costringe a rimandare i messaggi a tutti. Serviva un posto unico, sempre aggiornato, da consultare dal telefono."
+      },
+      {
+        "type": "website",
+        "tag": "L'app",
+        "title": "Provala",
+        "titleAccent": "dal telefono.",
+        "body": "Consultabile da tutti, senza login. Si può installare sul telefono come una vera app.",
+        "url": "https://palapadel-c3tj-theta.vercel.app",
+        "image": "media:palapadel-desktop-gestione-campionati-classifica",
+        "cta": "Apri l'app",
+        "pages": []
+      },
+      {
+        "type": "gallery",
+        "tag": "Le schermate",
+        "title": "Schermate con",
+        "titleAccent": "dati di esempio.",
+        "images": [
+          "media:palapadel-mobile-home-news",
+          "media:palapadel-mobile-classifica-serie-a",
+          "media:palapadel-mobile-calendario-risultati-set",
+          "media:palapadel-mobile-scheda-squadra",
+          "media:palapadel-mobile-albo-oro",
+          "media:palapadel-desktop-dashboard-organizzatore",
+          "media:palapadel-desktop-giornata-risultati",
+          "media:palapadel-desktop-inserimento-risultato-set"
+        ]
+      },
+      {
+        "type": "reels",
+        "tag": "In movimento",
+        "title": "La navigazione",
+        "titleAccent": "da telefono.",
+        "items": [
+          { "title": "Navigazione dell'app", "embed": "", "showViews": false, "views": "", "video": "media:palapadel-video-navigazione-mobile" }
+        ]
+      },
+      {
+        "type": "checklist",
+        "tag": "Come funziona per chi gioca",
+        "title": "Semplice",
+        "titleAccent": "per tutti.",
+        "numbered": false,
+        "items": [
+          "Consultabile da tutti, senza login",
+          "Installabile sul telefono (Android e iPhone) con l'icona sulla schermata Home",
+          "Notifiche solo se l'utente le attiva"
+        ]
+      },
+      {
+        "type": "steps",
+        "tag": "Cosa abbiamo costruito",
+        "title": "Una web app,",
+        "titleAccent": "sei funzioni.",
+        "body": "",
+        "items": [
+          { "title": "Classifiche automatiche", "desc": "Per serie e stagione, con spareggi: partite giocate, scontri diretti, differenza game." },
+          { "title": "Calendario", "desc": "Per giornata, con data, ora, campo e risultato set per set." },
+          { "title": "Schede squadra", "desc": "Rosa, statistiche della stagione e titoli vinti." },
+          { "title": "Albo d'oro", "desc": "I vincitori di tutte le stagioni, filtrabile per serie." },
+          { "title": "News e notifiche", "desc": "News in Home e notifiche push, solo se l'utente le attiva." },
+          { "title": "Area organizzatore", "desc": "Risultati set per set, correzioni, rinvii, import da Excel o testo, ruoli e registro delle operazioni." }
+        ]
+      }
+    ],
+    "seoTitle": "Web app per campionati di padel: PalaPadel Club | InLab",
+    "seoDescription": "La web app dei campionati di padel realizzata da InLab per PalaPadel Club: classifiche automatiche, calendario con risultati set per set e notifiche."
+  }
+}
