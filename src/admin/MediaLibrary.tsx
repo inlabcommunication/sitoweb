@@ -67,6 +67,9 @@ const persist = async (items: MediaItem[]) => {
   } catch (e) { console.error('MediaLibrary save error', e); }
 };
 
+/** Elenco dei file della libreria (per «Importa caso da file»): stessa lettura, una sola volta */
+export const getLibraryItems = () => loadLibrary();
+
 const loadLibrary = async () => {
   if (_loaded) return _items;
   if (!db) { _loaded = true; return _items; }

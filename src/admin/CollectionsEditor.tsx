@@ -10,6 +10,7 @@ import { getClientId } from '../lib/clientUtils';
 import { SERVICE_EXAMPLES } from '../data/serviceExamples';
 import { caseLinksWarning, otherItemsOf } from './caseLinks';
 import { PrivateFileField } from './PrivateFileField';
+import { CaseImport } from './CaseImport';
 // Durante la digitazione: minuscole, niente spazi o accenti (i trattini finali restano)
 const slugify = (v: string) => v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9-]+/g, '-').slice(0, 80);
 
@@ -325,6 +326,7 @@ export const CasesEditor = ({ content, set }: Props) => {
     <div>
       <SectionTitle>Non solo contenuti — casi studio</SectionTitle>
       <Note>Ogni caso studio ha una <b>card</b> (nell'elenco) e una <b>pagina</b> fatta di blocchi: aggiungi solo quelli che ti servono (testo, fasi, sito web, numeri, reel, foto, citazione) e ordinali con le frecce. La pagina mostra solo i blocchi compilati.</Note>
+      <CaseImport existingIds={items.map((c: any) => c.id)} onAdd={(c) => set('cases.items', [...clone(items), c])} />
       {items.map((cs, i) => (
         <CardBlock key={cs.id || i} title={cs.client || 'Nuovo caso studio'} collapsed accent
           confirmDelete={`Eliminare il caso studio "${cs.client}"?${(() => { const w = caseLinksWarning(content, cs.id, 'senza il caso'); return w ? `\n\n${w}` : ''; })()}`}
