@@ -56,6 +56,10 @@ Gli articoli di novità hanno sempre un taglio locale, cioè la provincia di Tar
     - Temi: scheda Google per chi arriva da fuori, social in due lingue, stagione e fuori stagione.
     - Prima di scrivere: niente clienti inventati. Se non abbiamo clienti in zona, si usano clienti di settori simili dichiarandolo, per esempio Masseria Sacramento per il turismo.
 
+**Aggiunti il 30/11:**
+- **aggiornamento di `accessibilita-sito-web-european-accessibility-act`** con le linee guida AgID sull'accessibilità dei servizi del 03/11/2026, entro il 15/12;
+- **aggiornamento di `servizio-fotografico-ristoranti`** (richiesta del Direttore e della SEO del 30/11): la query "servizi fotografici per ristoranti" è in posizione 13. Va portata nel title e nelle FAQ, con un esempio Casa28/Il Paradiso. Si fa insieme all'uscita dell'11/12, oltre all'aggiornamento di `sponsorizzate-instagram`.
+
 **Passano a gennaio:**
 - social media per parrucchieri ed estetiste (era il 29/12);
 - aggiornamento di `instagram-su-google-seo-profilo`: secondo i dati SEO del 24/11 ha 2 clic su 16 impressioni ed è in posizione 4,4, quindi è un tema che la gente clicca. Si aggiorna con le novità del 2026 e con il riquadro contatti, e si misura dopo 4 settimane;
