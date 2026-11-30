@@ -459,8 +459,12 @@ export const getSeo = (rawPath: string): Seo => {
       // Gestione social (brief SEO 12/11, GS-1): "Gestione social media a {Città} | InLab",
       // senza " | InLab" se supera i 60 caratteri; Taranto con title e description propri
       // Castrignano del Capo: title con Santa Maria di Leuca, il nome che la gente cerca (SEO 23/11, lotto 8)
+      // T1 (brief SEO 30/11): test del title su 5 pagine del lotto 8; San Marzano, Oria, Bisceglie e
+      // Rotondella restano come controllo. Si misura entro il 28/12: per annullare basta svuotare il set.
+      const GS_TITLE_TEST = new Set(['Tricase', 'Giovinazzo', 'Rutigliano', 'Maruggio', 'Irsina']);
       const gsTitle = (c: string) => c === 'Taranto' ? 'Gestione social media a Taranto | Agenzia InLab'
         : c === 'Castrignano del Capo' ? 'Gestione social media a Santa Maria di Leuca | InLab'
+        : GS_TITLE_TEST.has(c) ? `Social media manager ${aCity(c)}: gestione social | InLab`
         : [`Gestione social media ${aCity(c)} | InLab`, `Gestione social media ${aCity(c)}`].find((t) => t.length <= 60) || `Gestione social media ${aCity(c)}`;
       const gsTaranto = 'Gestione social media per aziende di Taranto: piano editoriale, reel, foto, community e sponsorizzate. Agenzia da Castellaneta, preventivo gratuito.';
       const isGs = s.slug === 'gestione-social';
