@@ -1241,6 +1241,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per cantine, ristoranti e negozi di Ruvo di Puglia: storia e prodotti raccontati con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 30/11, lotto 9 (agenzia + gestione social)
+    name: "Modugno", provincia: "provincia di Bari",
+    contesto: "Modugno confina con Bari e ospita gran parte dell'area industriale barese, con aziende di produzione, logistica e servizi. In paese c'è anche un tessuto di negozi e attività per i residenti.",
+    settori: ["imprese di produzione e logistica", "aziende di servizi", "negozi e attività del paese"],
+    faq: { q: "Lavorate con aziende che cercano personale?", a: "Sì: pagina LinkedIn, sezione lavora con noi sul sito, video del team e campagne per farsi conoscere da chi cerca lavoro." },
+    description: "Agenzia di comunicazione a Modugno: siti, LinkedIn, foto, video e social per imprese della zona industriale e attività locali. Preventivo gratuito.",
+    intro: "Modugno è alle porte di Bari, con una grande zona industriale e molte imprese. Seguiamo siti, social, LinkedIn, foto, video e campagne per aziende e attività, da Castellaneta.",
+    focus: { titolo: "Comunicare un'impresa, non solo un prodotto", testo: "Un'azienda della zona industriale viene scelta da altre aziende e cerca persone da assumere. Per questo servono un sito chiaro, una pagina LinkedIn curata e foto e video veri della produzione e del team: li prepariamo noi, insieme ai social quando servono." },
+    servizi: { 'gestione-social': "Social e LinkedIn per imprese e attività di Modugno: l'azienda raccontata per clienti e futuri collaboratori." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);

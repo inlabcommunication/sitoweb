@@ -95,6 +95,7 @@ export const MAP_CITIES: MapCity[] = [
   { name: "San Vito dei Normanni", region: 'Puglia', lat: 40.656, lon: 17.708 },
   { name: "Mola di Bari", region: 'Puglia', lat: 41.06, lon: 17.09 },
   { name: "Ruvo di Puglia", region: 'Puglia', lat: 41.117, lon: 16.488 },
+  { name: "Modugno", region: 'Puglia', lat: 41.082, lon: 16.78 },
   { name: 'Ferrara', region: 'Emilia-Romagna', lat: 44.836, lon: 11.619 },
   { name: 'Bologna', region: 'Emilia-Romagna', lat: 44.494, lon: 11.343 },
   { name: 'Roma', region: 'Lazio', lat: 41.903, lon: 12.496 },
