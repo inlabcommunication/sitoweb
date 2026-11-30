@@ -1277,6 +1277,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per imprese, cantine e attività di Melfi: il Vulture raccontato con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 30/11, lotto 9 (agenzia + gestione social)
+    name: "Venosa", provincia: "provincia di Potenza (Basilicata)",
+    contesto: "A Venosa nacque il poeta latino Orazio. Il complesso della Santissima Trinità, con la chiesa detta l'Incompiuta, e il parco archeologico attirano visitatori, mentre le colline intorno producono Aglianico del Vulture.",
+    settori: ["cantine e aziende agricole", "strutture ricettive", "ristoranti e attività del centro"],
+    faq: { q: "Potete raccontare una cantina con video?", a: "Sì: riprese in vigna e in cantina, reel per i social e foto per sito ed etichette." },
+    description: "Agenzia di comunicazione a Venosa: social, foto, video e siti per cantine, strutture e attività della città di Orazio. Preventivo gratuito.",
+    intro: "Venosa è la città natale del poeta Orazio, con l'abbazia dell'Incompiuta e un parco archeologico. Seguiamo social, foto, video, sponsorizzate e siti per cantine, strutture e attività, da Castellaneta.",
+    focus: { titolo: "Un borgo da visitare, un vino da comprare", testo: "Chi visita Venosa può diventare un cliente anche dopo il viaggio. Per cantine, strutture e ristoranti creiamo contenuti che fanno venire voglia di arrivare e un sito per comprare o prenotare da casa." },
+    servizi: { 'gestione-social': "Social per cantine, strutture e ristoranti di Venosa: storia e vino raccontati con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
