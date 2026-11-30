@@ -1217,6 +1217,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per masserie, ristoranti e attività di San Vito dei Normanni: campagna, ospitalità e sapori raccontati bene." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 30/11, lotto 9 (agenzia + gestione social)
+    name: "Mola di Bari", provincia: "provincia di Bari",
+    contesto: "Mola di Bari ha un porto peschereccio ancora attivo e un castello angioino-aragonese affacciato sul mare. Il pesce fresco, il polpo in particolare, è uno dei motivi per cui molte persone vengono da Bari e dai paesi vicini.",
+    settori: ["ristoranti di pesce e locali", "pescherie e prodotti tipici", "negozi del centro"],
+    faq: { q: "Ha senso pubblicare tutti i giorni il pescato?", a: "Spesso sì: le storie quotidiane funzionano bene per chi vende prodotti freschi. Le alterniamo a reel e post curati." },
+    description: "Agenzia di comunicazione a Mola di Bari: social, foto, video e campagne per ristoranti di pesce, locali e negozi del porto. Preventivo gratuito.",
+    intro: "Mola di Bari è un paese di mare con il castello sul porto e una lunga tradizione di pesca. Seguiamo social, foto, video, sponsorizzate e siti per ristoranti, locali e negozi, da Castellaneta.",
+    focus: { titolo: "Il pesce del giorno, raccontato ogni giorno", testo: "Chi sceglie un ristorante di pesce vuole vedere che è fresco. Lo mostriamo con reel e foto veri della cucina e del porto, una scheda Google curata e campagne su chi abita tra Bari e il sud-est barese." },
+    servizi: { 'gestione-social': "Social per ristoranti, pescherie e negozi di Mola di Bari: freschezza e porto raccontati con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
