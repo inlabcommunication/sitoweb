@@ -16,7 +16,7 @@ const PROVINCE: { titolo: string; match: RegExp; testo: string; link: string; ca
   { titolo: 'Provincia di Brindisi', match: /Brindisi/, capoluogo: 'Brindisi', link: 'Brindisi', testo: "In provincia di Brindisi seguiamo masserie, strutture turistiche e attività dalla Valle d'Itria alla costa." },
   { titolo: 'Provincia di Lecce', match: /Lecce/, capoluogo: 'Lecce', link: 'Lecce', testo: 'Nel Salento lavoriamo con attività di Lecce e dei paesi vicini, con contenuti pensati per chi vive qui e per chi arriva in vacanza.' },
   { titolo: 'Provincia di Matera', match: /Matera/, capoluogo: 'Matera', link: 'Matera', testo: 'In provincia di Matera siamo a pochi chilometri: seguiamo attività di Matera, del Metapontino e dei paesi vicini al confine con la Puglia.' },
-  { titolo: 'Provincia di Potenza', match: /Potenza/, capoluogo: 'Potenza', link: 'Potenza', testo: 'In provincia di Potenza seguiamo imprese, studi e attività del capoluogo lucano.' },
+  { titolo: 'Provincia di Potenza', match: /Potenza/, capoluogo: 'Potenza', link: 'Potenza', testo: 'In provincia di Potenza seguiamo imprese, studi e attività di Potenza e del Vulture, da Melfi a Venosa.' },
   { titolo: 'Fuori dal Sud', match: /Ferrara/, capoluogo: 'Ferrara', link: 'Ferrara', testo: 'Lavoriamo anche fuori dal Sud: a Ferrara seguiamo attività con contenuti e campagne a distanza e riprese sul posto.' },
 ];
 
