@@ -1193,6 +1193,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per negozi, imprese e studi di Casarano: presenza costante per i clienti del Basso Salento." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 30/11, lotto 9 (agenzia + gestione social)
+    name: "Leverano", provincia: "provincia di Lecce",
+    contesto: "Leverano è uno dei centri della floricoltura pugliese, con molte aziende che producono fiori e piante. Il centro storico è dominato dalla torre fatta costruire da Federico II.",
+    settori: ["vivai e aziende florovivaistiche", "cantine e aziende agricole", "negozi e attività del paese"],
+    faq: { q: "Fate foto e video di prodotti e coltivazioni?", a: "Sì: riprese in serra, in campo e in cantina, per social, sito e cataloghi." },
+    description: "Agenzia di comunicazione a Leverano: social, foto, video e siti per vivai, aziende florovivaistiche, cantine e attività del paese. Preventivo gratuito.",
+    intro: "Leverano è conosciuta per i fiori e per la torre di Federico II. Seguiamo social, foto, video, sponsorizzate e siti per vivai, aziende agricole, cantine e attività, da Castellaneta.",
+    focus: { titolo: "Un prodotto che si vende con le immagini", testo: "Fiori, piante e vino si scelgono prima con gli occhi. Per vivai e aziende di Leverano creiamo foto e video di produzione, social costanti e un sito che parla anche ai clienti fuori regione, per vendere direttamente e farsi trovare da rivenditori e privati." },
+    servizi: { 'gestione-social': "Social per vivai, cantine e attività di Leverano: produzione e prodotti raccontati con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
