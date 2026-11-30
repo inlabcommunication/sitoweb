@@ -108,23 +108,23 @@ export const CITY_INFO: CityInfo[] = [
     // brief SEO 03/11: la sede al posto del blocco Marina, che ha la sua pagina (resta una riga con il link)
     sezione: {
       titolo: 'La nostra sede a Castellaneta',
-      testo: "Siamo in Via Regina Margherita 26, nel centro di Castellaneta. Qui incontriamo i clienti, prepariamo le strategie e partiamo per le riprese. Per un'attività del paese vuol dire avere l'agenzia a pochi passi: si passa in studio, si gira in negozio la mattina stessa, si guarda insieme il lavoro.",
-      link: { testo: 'Indicazioni su Google Maps', href: 'https://www.google.com/maps/search/?api=1&query=InLab+Communication+Via+Regina+Margherita+26+Castellaneta' },
+      testo: "Siamo in Via Roma 70, a Castellaneta. Qui incontriamo i clienti, prepariamo le strategie e partiamo per le riprese. Per un'attività del paese vuol dire avere l'agenzia a pochi passi: si passa in studio, si gira in negozio la mattina stessa, si guarda insieme il lavoro.",
+      link: { testo: 'Indicazioni su Google Maps', href: 'https://www.google.com/maps/search/?api=1&query=InLab+Communication+Via+Roma+70+Castellaneta' },
       nota: { testo: "Per lidi, ristoranti e strutture della costa c'è la pagina dedicata: Agenzia di comunicazione a Castellaneta Marina.", link: { testo: 'Agenzia di comunicazione a Castellaneta Marina', href: '/agenzia-comunicazione-castellaneta-marina' } },
     },
-    faq3: { q: "Possiamo vederci di persona a Castellaneta?", a: "Sì, la nostra sede è in Via Regina Margherita 26. Per molte attività del paese il primo incontro lo facciamo direttamente nel locale o in negozio, per capire spazi, clienti e cosa raccontare." },
+    faq3: { q: "Possiamo vederci di persona a Castellaneta?", a: "Sì, la nostra sede è in Via Roma 70. Per molte attività del paese il primo incontro lo facciamo direttamente nel locale o in negozio, per capire spazi, clienti e cosa raccontare." },
     // brief SEO 03/11: title con l'indirizzo; la versione del brief (78 caratteri, 73 senza "(TA)") supera i 65, quindi senza "| InLab"
-    // T2 (brief SEO 30/11): niente indirizzo nel title, perché la sede cambierà; resta nel testo e nei dati strutturati
+    // T2 (brief SEO 30/11): niente indirizzo nel title (sede cambiata il 30/11); l'indirizzo resta nel testo e nei dati strutturati
     title: "Agenzia di comunicazione a Castellaneta (TA) | InLab Communication",
-    description: "Agenzia di comunicazione a Castellaneta, in Via Regina Margherita 26: video, social e sponsorizzate per il paese e la Marina. Preventivo gratuito.",
-    intro: "Siamo a Castellaneta, in Via Regina Margherita 26: per le attività del paese siamo l'agenzia sotto casa. Seguiamo social, video, sponsorizzate, siti e branding, e ci vediamo di persona quando serve, in sede o direttamente da te.",
+    description: "Agenzia di comunicazione a Castellaneta, in Via Roma 70: video, social e sponsorizzate per il paese e la Marina. Preventivo gratuito.",
+    intro: "Siamo a Castellaneta, in Via Roma 70: per le attività del paese siamo l'agenzia sotto casa. Seguiamo social, video, sponsorizzate, siti e branding, e ci vediamo di persona quando serve, in sede o direttamente da te.",
     focus: {
       titolo: "Il video che fa vendere: due esempi da Castellaneta",
       testo: "Un video breve spiega in pochi secondi quello che una foto non riesce a dire. Per lo Studio Ventimiglia Solution giriamo video di presentazione degli immobili in vendita: chi guarda capisce spazi, luce e posizione prima ancora di chiamare. Per l'Ottica Occhi Blu abbiamo scelto video promozionali simpatici, che rendono semplice e leggera la scelta di un paio di occhiali. Settori diversi, lo stesso obiettivo: far capire subito perché scegliere te.",
     },
     altreFaq: [
       { q: "Quanto costa fare un video per la mia attività a Castellaneta?", a: "Dipende da durata, riprese e quante versioni servono per i social. Dopo un primo incontro in sede ti facciamo un preventivo chiaro e gratuito." },
-      { q: "Posso venire in agenzia?", a: "Sì: siamo in Via Regina Margherita 26 a Castellaneta. Scrivici o chiamaci per fissare un incontro." },
+      { q: "Posso venire in agenzia?", a: "Sì: siamo in Via Roma 70 a Castellaneta. Scrivici o chiamaci per fissare un incontro." },
     ],
     servizi: {
       'video': "Video brevi che spiegano e fanno scegliere: presentazioni degli immobili per lo Studio Ventimiglia, video simpatici per l'Ottica Occhi Blu. Li giriamo a Castellaneta, a due passi dalla nostra sede.",
