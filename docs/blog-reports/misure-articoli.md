@@ -32,6 +32,8 @@ L'elenco si aggiorna ogni martedì.
   - ricontrollo: 23/12.
 - **`social-pasticcerie-gelaterie-provincia-taranto`** (uscito il 25/11): misura tra il 09/12 e il 23/12.
 
+- **`social-negozi-ottica-provincia-taranto`** e **`google-novembre-2026-core-update-scheda-attivita-locale`** (usciti il 30/11, se la PR viene unita): misura tra il 14/12 e il 28/12.
+
 ## Esiti
 
 Nessun esito ancora. I primi dati si chiedono alla SEO con il messaggio di martedì 01/12.

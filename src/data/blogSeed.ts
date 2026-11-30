@@ -3020,7 +3020,7 @@ Sono uno dei segnali che Google considera, insieme alla pertinenza della scheda 
 
 ## Da dove partire
 
-Oggi stesso copia il link per chiedere recensioni dalla tua scheda Google, crea un QR code e mettilo dove i clienti lo vedono. Poi dedica mezz'ora a rispondere alle recensioni rimaste senza risposta, partendo da quelle negative. Le recensioni sono uno dei canali per farsi conoscere: gli altri li trovi nella guida su [come pubblicizzare un'attività locale in provincia di Taranto](/blog/pubblicizzare-attivita-locale-provincia-taranto).
+Oggi stesso copia il link per chiedere recensioni dalla tua scheda Google, crea un QR code e mettilo dove i clienti lo vedono. Poi dedica mezz'ora a rispondere alle recensioni rimaste senza risposta, partendo da quelle negative. Già che ci sei, controlla anche i pulsanti della scheda: leggi [cosa controllare dopo il core update di novembre 2026 e i link di prenotazione automatici](/blog/google-novembre-2026-core-update-scheda-attivita-locale). Le recensioni sono uno dei canali per farsi conoscere: gli altri li trovi nella guida su [come pubblicizzare un'attività locale in provincia di Taranto](/blog/pubblicizzare-attivita-locale-provincia-taranto).
 
 Se vuoi capire anche quanto ti porta la scheda in chiamate e visite, leggi la guida su [Google Business Profile e GA4](/blog/google-business-profile-ga4). Per una scheda e un sito che lavorano insieme, scopri i nostri [siti web per attività locali](/siti-web) oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.
 
@@ -4038,8 +4038,148 @@ Non sempre. Diventano utili per l'apertura di stagione, per un gusto nuovo o per
 
 ## Da dove partire
 
-Prendi un calendario e segna le prossime tre ricorrenze importanti per il tuo laboratorio. Per ognuna scrivi la data in cui inizieresti a parlarne sui social e la data ultima per ordinare. È il primo piano editoriale della tua pasticceria.
+Prendi un calendario e segna le prossime tre ricorrenze importanti per il tuo laboratorio. Per ognuna scrivi la data in cui inizieresti a parlarne sui social e la data ultima per ordinare. È il primo piano editoriale della tua pasticceria. Se hai un negozio, trovi idee simili nella guida ai [social per negozi di ottica](/blog/social-negozi-ottica-provincia-taranto).
 
 Seguiamo pasticcerie e gelaterie del territorio: guarda la nostra gestione social a [Palagianello](/gestione-social-palagianello), a [Castellaneta](/gestione-social-castellaneta) e a [Taranto](/gestione-social-taranto), e i nostri [video per attività locali](/video). Se vuoi, [mandaci le tue tre date](/contatti?servizio=gestione-social): entro 24 ore ti proponiamo cosa pubblicare per la prima.`,
+  },
+  {
+    slug: 'social-negozi-ottica-provincia-taranto',
+    title: 'Social media per negozi di ottica in provincia di Taranto: far scegliere l\'occhiale prima di entrare',
+    excerpt: 'Come usare Instagram e Facebook per un negozio di ottica in provincia di Taranto: reel sulle montature, le persone del negozio, i brand, le lenti spiegate semplici e i messaggi per prenotare.',
+    category: 'Social media',
+    tags: ['ottica', 'negozi', 'social media', 'taranto', 'reel'],
+    author: 'Nicola Carpignano',
+    date: '2026-11-30',
+    cover: '/blog/social-negozi-ottica-provincia-taranto/cover.jpg',
+    coverAlt: 'Montature in vetrina e idee di reel per un negozio di ottica in provincia di Taranto',
+    published: true,
+    seoTitle: 'Social media per negozi di ottica a Taranto | InLab',
+    seoDescription: 'Social per un negozio di ottica in provincia di Taranto: reel sulle montature, ottici in primo piano, lenti spiegate semplici e messaggi per la prova.',
+    content: `Scegliere un paio di occhiali è un acquisto personale: si guarda, si prova, si chiede un parere. Proprio per questo i social sono utili a un negozio di ottica. Prima ancora di entrare, le persone possono vedere le montature, capire che stile ha il negozio e conoscere chi le servirà. In questa guida vediamo **come usare i social per un negozio di ottica** in provincia di Taranto, con idee concrete che non richiedono un set fotografico.
+
+**Risposta breve: mostra le montature indossate, non solo in vetrina. Metti in primo piano gli ottici e il clima del negozio, spiega lenti e servizi con parole semplici, presenta i brand quando arrivano novità e rendi facile scrivere per fissare una prova. Pochi reel curati al mese funzionano meglio di tante foto di prodotto tutte uguali.**
+
+## Montature indossate: il contenuto che fa decidere
+
+Una montatura appoggiata sul banco dice poco. La stessa montatura indossata da una persona, con un viso, un taglio di capelli e un sorriso, aiuta chi guarda a immaginarsi. Alcuni formati semplici:
+
+- il **prima e dopo**: lo stesso viso con tre montature diverse;
+- le **forme per tipo di viso**, raccontate in modo leggero;
+- i **colori della stagione** e le novità appena arrivate;
+- il **sole**: in Puglia gli occhiali da sole si vendono per molti mesi, e meritano contenuti propri da primavera a fine estate.
+
+![Le idee di contenuti per un negozio di ottica](/blog/social-negozi-ottica-provincia-taranto/idee-social-ottica.webp)
+
+## Le persone del negozio fanno la differenza
+
+In un paese le persone scelgono l'ottico anche per chi c'è dietro al banco. Per questo vale la pena farsi vedere: chi consiglia le montature, chi segue i bambini alla prima visita, chi sistema un occhiale rotto in pochi minuti. Non servono video costruiti: bastano momenti veri, con il permesso dei clienti quando compaiono.
+
+È quello che facciamo con [Vision Ottica Capone](/cliente/vision-ottica), con due sedi a Palagianello e a Mottola. Per loro curiamo la strategia, le idee e i testi dei reel e la pubblicazione, per raccontare online lo stesso clima che si respira in negozio, grazie agli ottici e al loro staff.
+
+> **Il tuo negozio di ottica ha bei prodotti ma pochi messaggi dai social?** Prepariamo idee, testi e reel che mostrano montature, persone e servizi. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
+
+## Spiegare lenti e servizi senza termini tecnici
+
+Molti clienti non sanno che differenza c'è tra due tipi di lenti, o quali servizi trovano in negozio. Un video di trenta secondi che risponde a una domanda frequente vale più di un volantino. Qualche esempio:
+
+- "Quanto tempo serve per avere gli occhiali nuovi?";
+- "Si possono cambiare solo le lenti tenendo la mia montatura?";
+- "Che cosa si fa durante il controllo della vista in negozio?".
+
+Usa un linguaggio semplice e lascia ai professionisti in negozio i consigli personali: sui social si spiega, la prova si fa di persona.
+
+[Ottica Occhi Blu](/cliente/ottica-occhiblu) a Castellaneta propone occhiali per tutti i budget. Con loro realizziamo video promozionali e contenuti simpatici che spiegano i servizi in modo chiaro, così il negozio si avvicina a un pubblico ampio.
+
+## Brand, offerte e momenti dell'anno
+
+I brand piacciono, ma un post con il solo logo passa inosservato. Presentali con le montature indossate e con una frase su per chi sono pensati. Per le offerte, scegli pochi momenti forti: il rientro a scuola, l'arrivo dell'estate per gli occhiali da sole, le feste per i regali. Ricorda sempre fino a quando vale l'offerta e come prenotare.
+
+Se vuoi far vedere questi contenuti anche a chi non ti segue ancora, una sponsorizzata su una zona stretta intorno al negozio può aiutare. Trovi come impostarla nella guida alle [sponsorizzate Instagram per attività locali](/blog/sponsorizzate-instagram-attivita-locali).
+
+## Domande frequenti
+
+### Un negozio di ottica deve essere anche su TikTok?
+
+Non è obbligatorio. Se hai già reel che funzionano su Instagram, puoi provarli anche su TikTok senza grandi costi in più. Prima conviene però fare bene un canale.
+
+### Come si gestiscono le foto dei clienti che provano gli occhiali?
+
+Si pubblicano solo con il loro consenso, meglio se scritto. In alternativa si usano lo staff o persone che collaborano con il negozio.
+
+## Da dove partire
+
+Questa settimana scegli le cinque montature che vendi di più e chiedi a qualcuno del negozio di indossarle davanti alla vetrina, con luce naturale. Sono il tuo primo reel e la base per capire cosa piace ai tuoi clienti.
+
+Seguiamo negozi di ottica e attività del territorio: guarda la nostra gestione social a [Mottola](/gestione-social-mottola), a [Castellaneta](/gestione-social-castellaneta) e a [Palagianello](/gestione-social-palagianello), e i nostri [video per attività locali](/video). Quando hai il primo video, [scrivici](/contatti?servizio=gestione-social): entro 24 ore ti diciamo come trasformarlo in un piano per il mese.`,
+  },
+  {
+    slug: 'google-novembre-2026-core-update-scheda-attivita-locale',
+    title: 'Google a novembre 2026: core update e link sulla scheda, cosa controllare per un\'attività in provincia di Taranto',
+    excerpt: 'Il core update di Google di novembre 2026 si è concluso il 24/11 e sulla scheda Google possono comparire link di prenotazione aggiunti da partner esterni. Cosa controllare oggi.',
+    category: 'SEO',
+    tags: ['google', 'core update', 'google business profile', 'seo locale', 'taranto'],
+    author: 'Nicola Carpignano',
+    date: '2026-11-30',
+    cover: '/blog/google-novembre-2026-core-update-scheda-attivita-locale/cover.jpg',
+    coverAlt: 'Le verifiche da fare su sito e scheda Google dopo il core update di novembre 2026',
+    published: true,
+    seoTitle: 'Core update Google novembre 2026: cosa controllare | InLab',
+    seoDescription: 'Core update di Google di novembre 2026 e link automatici sulla scheda Google: cosa controllare su sito e scheda per un\'attività in provincia di Taranto.',
+    content: `Se in questi giorni hai visto il tuo sito salire o scendere su Google senza aver cambiato nulla, non è un caso. Il 10 novembre 2026 Google ha avviato un **core update**, cioè un aggiornamento generale del modo in cui ordina i risultati di ricerca, e il rilascio si è concluso il 24 novembre. Nello stesso periodo molte attività stanno trovando sulla propria **scheda Google** link di prenotazione o di ordine che non hanno mai inserito. In questa guida vediamo cosa è successo e cosa controllare, senza allarmismi.
+
+**Risposta breve: il core update di novembre 2026 vale per tutte le lingue ed è durato dal 10 al 24 novembre, quindi oscillazioni di posizione in quei giorni sono normali. Non servono interventi d'urgenza: controlla che le pagine importanti rispondano davvero alle domande dei clienti. Sulla scheda Google, verifica i link di prenotazione e di ordine: alcuni possono essere aggiunti in automatico da partner esterni.**
+
+## Cos'è il core update di novembre 2026
+
+Google lo ha annunciato sul [Search Status Dashboard](https://status.search.google.com/): è partito il 10 novembre 2026, riguarda tutte le lingue e il rilascio si è concluso il 24 novembre, dopo circa due settimane. Sullo stesso dashboard Google ha già preannunciato un nuovo core update per dicembre 2026. Un core update non è una penalizzazione di un sito preciso: Google rivede in generale come valuta i contenuti, e alcune pagine guadagnano posizioni mentre altre ne perdono.
+
+Per questi aggiornamenti Google non dà istruzioni specifiche. Il consiglio resta quello della sua [guida ufficiale sui core update](https://developers.google.com/search/docs/appearance/core-updates): pubblicare contenuti utili, scritti per le persone e non solo per i motori di ricerca.
+
+## Cosa controllare sul sito
+
+Ora che il rilascio è finito, confronta in Search Console le settimane prima del 10 novembre con quelle dopo il 24, guardando le pagine più importanti. Poi parti da queste domande:
+
+1. **Le pagine dei servizi rispondono alle domande vere dei clienti?** Cosa fai, dove, per chi, come contattarti.
+2. **Ogni pagina ha un argomento chiaro**, senza testi copiati uguali su più pagine?
+3. **Il sito si apre bene dal telefono** e i contatti si trovano subito?
+4. **Le informazioni sono aggiornate**: orari, servizi, indirizzo, foto?
+
+Un esempio: per lo [Studio Dentistico Ricciardi](/casi-studio/ricciardi) di Palagiano il sito ha una pagina chiara per ogni trattamento, con i contatti sempre a portata di mano. È il tipo di struttura che aiuta sia le persone sia Google a capire subito di cosa parla ogni pagina.
+
+> **Il tuo sito ha perso posizioni o non sai se è a posto?** Controlliamo sito e scheda Google e ti diciamo cosa sistemare per primo. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
+
+## Scheda Google: i link di prenotazione che non hai messo tu
+
+Sulla scheda Google possono comparire link per prenotare un appuntamento o ordinare cibo. La [guida ufficiale di Google Business Profile](https://support.google.com/business/answer/6218037) spiega che questi link possono essere aggiunti **automaticamente da partner esterni**, cioè servizi di prenotazione collegati a Google. Nelle ultime settimane diversi titolari hanno segnalato link mai inseriti, e alcuni non portano alla pagina giusta.
+
+Per un ristorante, un centro estetico o uno studio è un dettaglio importante: se il pulsante "Prenota" manda a un servizio che non usi, il cliente si perde.
+
+![Le verifiche da fare su sito e scheda Google](/blog/google-novembre-2026-core-update-scheda-attivita-locale/verifiche-sito-scheda-google.webp)
+
+## Come verificare e togliere un link dalla scheda
+
+1. Apri la gestione della scheda Google dal tuo account.
+2. Cerca la sezione dei link per prenotazioni, appuntamenti od ordini.
+3. Controlla ogni link: deve portare al tuo sistema di prenotazione o al tuo sito.
+4. Se un link arriva da un partner esterno che non usi, segui l'opzione per rimuovere il fornitore indicata nella guida di Google.
+5. Aggiungi tu il link giusto, per esempio la pagina contatti del sito o il tuo sistema di prenotazione.
+
+Per capire quante chiamate e visite ti porta la scheda, leggi la guida su [Google Business Profile e GA4](/blog/google-business-profile-ga4). Per le recensioni, la guida su [come chiederle e rispondere](/blog/recensioni-google-come-chiederle-rispondere).
+
+## Domande frequenti
+
+### Devo cambiare il sito durante un core update?
+
+No. Durante il rilascio le posizioni possono oscillare. Meglio aspettare la fine, come quella del 24 novembre, guardare i dati e poi migliorare le pagine che rispondono peggio alle domande dei clienti.
+
+### Chi aggiunge i link di prenotazione sulla mia scheda Google?
+
+Possono arrivare da partner esterni collegati a Google. Se non li riconosci, verificali dalla gestione della scheda e rimuovi il fornitore che non usi.
+
+## Da dove partire
+
+Oggi stesso cerca la tua attività su Google dal telefono, come farebbe un cliente. Tocca ogni pulsante della scheda, "Prenota", "Ordina", "Sito", "Chiama", e annota quelli che non portano dove dovrebbero.
+
+Seguiamo sito e scheda Google di attività del territorio: guarda la nostra agenzia di comunicazione a [Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Massafra](/agenzia-comunicazione-massafra). Se trovi qualcosa che non va, [mandaci l'elenco](/contatti): entro 24 ore ti diciamo da dove partire.`,
   },
 ];
