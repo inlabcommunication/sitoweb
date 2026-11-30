@@ -37,6 +37,8 @@
 - **Lotto 7 (16/11):** niente paesi nuovi. Pagine gestione social del lotto 6 + correzione del template agenzia (R9), perché 5 pagine agenzia del lotto 5 sono ancora scartate.
 - **Lotto 8 (23/11), agenzia + gestione social:** San Marzano di San Giuseppe, Maruggio (TA); Tricase, Castrignano del Capo/Santa Maria di Leuca (LE); Oria (BR); Bisceglie, Giovinazzo, Rutigliano (BA/BAT); Rotondella, Irsina (MT).
 
+- **Lotto 9 (30/11), agenzia + gestione social:** Ugento, Casarano, Leverano (LE); San Vito dei Normanni (BR); Mola di Bari, Ruvo di Puglia, Modugno (BA); Canosa di Puglia (BAT); Melfi, Venosa (PZ). Il lotto 8 era indicizzato 16/20 dopo una settimana.
+
 ## Cosa controllo ogni lunedì
 - Pagine indicizzate dei lotti precedenti, impressioni e query "{servizio} {paese}" in Search Console.
 - **Se un lotto non viene indicizzato:**

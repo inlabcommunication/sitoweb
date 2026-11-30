@@ -298,6 +298,15 @@ nuovo, ma non modifica questo file.
 | Foto & Shooting | `/shooting` | shooting per ristoranti/prodotti, foto per i social, come prepararsi a uno shooting | *servizio fotografico per ristoranti* → `servizio-fotografico-ristoranti` |
 | Branding & Identità | `/branding` | logo, rebranding, identità visiva, nome dell'attività (caso Paresteta) | *rebranding attività commerciale* → `rebranding-attivita-commerciale` |
 
+**Articoli aggiunti alla mappa il 30/11** (parola chiave → articolo):
+- **Gestione Social:**
+  - *quanto costa un social media manager* → `quanto-costa-social-media-manager-puglia`;
+  - *social media per ristoranti* → `social-media-ristoranti-provincia-taranto`;
+  - *social media per pasticcerie* → `social-pasticcerie-gelaterie-provincia-taranto`;
+  - *social come investimento* → `social-investimento-risultati-clienti`.
+- **Siti Web:** *quanto costa un sito web* → `quanto-costa-sito-web-attivita-locale-puglia`.
+- **Agenzia e Meta Ads:** *pubblicizzare un'attività locale* → `pubblicizzare-attivita-locale-provincia-taranto`.
+
 **Coppie da tenere distinte** (argomenti vicini: ognuna ha il suo intento, non
 scrivere un terzo articolo sullo stesso tema senza chiederlo nel resoconto):
 - `sponsorizzate-instagram-attivita-locali` (guida pratica) ↔ `meta-ads-creativita-advantage` (novità 2026);
