@@ -1265,6 +1265,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per aziende agricole, cantine e attività di Canosa di Puglia: prodotti e territorio raccontati con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 30/11, lotto 9 (agenzia + gestione social)
+    name: "Melfi", provincia: "provincia di Potenza (Basilicata)",
+    contesto: "Nel castello di Melfi Federico II promulgò nel 1231 le Costituzioni di Melfi. Oggi la città è anche un polo industriale, con lo stabilimento automobilistico di San Nicola di Melfi, e la porta della zona di produzione dell'Aglianico del Vulture.",
+    settori: ["imprese e indotto industriale", "cantine dell'Aglianico", "ristoranti e attività della città"],
+    faq: { q: "Seguite anche aziende fuori dalla Puglia?", a: "Sì: lavoriamo da remoto e veniamo sul posto per le riprese, anche in Basilicata." },
+    description: "Agenzia di comunicazione a Melfi: social, foto, video, siti e campagne per imprese, cantine e attività del Vulture. Preventivo gratuito.",
+    intro: "Melfi è la città del castello di Federico II, nel cuore del Vulture. Seguiamo social, foto, video, sponsorizzate e siti per imprese, cantine e attività, da Castellaneta.",
+    focus: { titolo: "Imprese, vino e storia nello stesso territorio", testo: "A Melfi convivono grandi aziende, cantine e attività locali. Per ognuna costruiamo la comunicazione adatta: LinkedIn e sito per le imprese, foto e video per le cantine, social e campagne per negozi e ristoranti." },
+    servizi: { 'gestione-social': "Social per imprese, cantine e attività di Melfi: il Vulture raccontato con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
