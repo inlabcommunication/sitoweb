@@ -41,7 +41,7 @@
 - per Google queste pagine sono ancora com'erano a ottobre;
 - l'ottimizzazione di Castellaneta e Massafra del 03/11 e il template R9 del 16/11 non sono ancora stati visti;
 - **il calo del 16-20/11 non si può attribuire a R9**;
-- in quella settimana era in corso anche il core update di novembre, partito il 10-12/11 (Search Engine Journal, Search Engine Roundtable). Sulla fine dell'aggiornamento non ho trovato una conferma ufficiale.
+- in quella settimana era in corso anche il core update di novembre, partito il 10-12/11 (Search Engine Journal, Search Engine Roundtable). Secondo il giro fonti del Blog (30/11) l'aggiornamento è finito il 24/11 ed è preannunciato quello di dicembre. Il confronto prima/dopo va fatto dal 25/11 in poi.
 
 **Causa probabile:**
 - la sitemap ha la data di modifica (`lastmod`) solo per gli articoli del blog, non per le pagine città e servizio;
@@ -134,7 +134,9 @@ Search Console, dal 31/10 al 27/11, confrontato con il periodo dal 03/10 al 30/1
 - **Sessioni da AI, novembre (GA4):** 4 da chatgpt.com.
 - **Ritmo del blog:**
   - novembre: 10 articoli, sopra l'obiettivo di 8;
-  - ultimo articolo il 25/11; l'articolo sull'ottica previsto per il 27/11 non è ancora online.
+  - recupero del 27/11 nella PR #145 (ottica + novità core update), ferma come le altre finché le regole Firestore non sono sistemate;
+- totale di novembre secondo il Blog: 12 articoli e 2 aggiornamenti;
+- `servizio-fotografico-ristoranti` sarà aggiornato l'11/12.
 
 ## Esiti delle misure precedenti
 | Richiesta | Esito |
