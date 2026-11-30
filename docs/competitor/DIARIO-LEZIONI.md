@@ -20,9 +20,18 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
   - **Regola:** con due omonimi nello stesso paese scrivo "da confermare" e chiedo, senza proporre a caso. Il link sul sito ufficiale del cliente è la verifica più affidabile.
 - **Limite di metodo ancora aperto:** non vedo le posizioni reali su Google da Taranto, perché Google richiede un browser vero. Le "posizioni" che riporto sono l'ordine dei risultati di DuckDuckGo, e va sempre scritto.
 
+## 30/11/2026
+
+- **Il motore di ricerca limita le richieste.** Con pause di 2 secondi, 7 ricerche su 20 sono tornate vuote; anche con riprove, 4 sono rimaste vuote.
+  - **Regola:** al massimo 10 ricerche per giro, pausa di 6 secondi, e le ricerche vuote si dichiarano senza insistere.
+- **Le parole del title contano.** InLab è nei primi 2 per "agenzia di comunicazione {paese}" in 5 paesi su 8, ma su "social media manager {paese}" compare in 2 su 9. Iovino, che ha quelle parole esatte nel title, è nei primi 3 in tutte e 9.
+
 ## Esiti da rimisurare
 
 | Data proposta | Opportunità | Obiettivo misurabile | Quando rimisurare | Esito |
 |---|---|---|---|---|
-| 03/10 | Pagina /dove-lavoriamo con la mappa dei clienti | Pagina indicizzata; compare nei risultati per "agenzia comunicazione provincia di Taranto" | 2-4 settimane dopo la pubblicazione | da misurare |
+| 03/10 | Pagina /dove-lavoriamo con la mappa dei clienti | Pagina indicizzata; compare nei risultati per "agenzia comunicazione provincia di Taranto" | 2-4 settimane dopo la pubblicazione | 30/11: online e nella sitemap; ricerca rimasta vuota per il limite, rimisura il 07/12 |
 | 01/10 | Scheda Google Business Profile | InLab compare nel riquadro con la mappa per "agenzia di comunicazione Castellaneta" | dopo lo sblocco (verifica video) | da misurare |
+| 30/11 | Title delle pagine gestione social con "social media manager" (5 paesi del lotto 8) | Nei primi 10 in almeno 4 su 5 (partenza: 2 su 9) | 21-28/12 | da misurare |
+| 30/11 | Santa Maria di Leuca: controllo dell'indicizzazione | Nei primi 10 per "agenzia di comunicazione Santa Maria di Leuca" | 14/12 | da misurare |
+| 30/11 | San Marzano e Maruggio | Nei primi 3 per "agenzia di comunicazione {paese}" | 14/12 | da misurare |
