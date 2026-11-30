@@ -21,3 +21,6 @@ Ogni report di un agente deve contenere la **prova del lavoro fatto**; se manca,
 
 ## Competitor (dal 24/11, responsabile: Direttore)
 Prova richiesta nel resoconto del lunedì: paesi e query controllate, chi compare, quanti sono attività del posto e quanti pagine in serie, 1–3 opportunità per la SEO (che il Direttore gira alla SEO). Primo lunedì del mese: Forte & Chiaro, Vyon, Saphìra, Mediabrand. Prima analisi: 30/11.
+
+## Sveglia del Blog (dal 30/11)
+Le routine legate a una sessione ferma non la risvegliano: il messaggio resta in coda fino al messaggio successivo (successo il 24/11 e il 27/11). Finché Nicola non decide una soluzione stabile (routine che apre una sessione nuova a ogni uscita, con il repository collegato), **ogni martedì e venerdì il Direttore sveglia il Blog con un messaggio alla prima sveglia utile (~02:00 UTC, messaggio quotidiano dell'analista)**; se per metà mattina non c'è un report del Blog, sollecito. Stessa verifica per qualsiasi altro agente con una routine legata alla propria sessione.
