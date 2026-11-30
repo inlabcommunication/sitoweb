@@ -1253,6 +1253,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social e LinkedIn per imprese e attività di Modugno: l'azienda raccontata per clienti e futuri collaboratori." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 30/11, lotto 9 (agenzia + gestione social)
+    name: "Canosa di Puglia", provincia: "provincia di Barletta-Andria-Trani",
+    contesto: "Canosa conserva ipogei di età daunia, la Cattedrale di San Sabino con la Tomba di Boemondo e il ponte romano sull'Ofanto. Il territorio intorno è coltivato a uliveti, vigneti e grano.",
+    settori: ["aziende agricole e frantoi", "cantine", "negozi e attività della città"],
+    faq: { q: "Potete aiutarci a vendere olio e vino online?", a: "Sì: sito o e-commerce, foto dei prodotti, social e campagne per clienti in Italia e all'estero." },
+    description: "Agenzia di comunicazione a Canosa di Puglia: social, foto, video, siti e campagne per aziende agricole, cantine e attività. Preventivo gratuito.",
+    intro: "Canosa di Puglia è una città antica sulla valle dell'Ofanto, con ipogei, la Cattedrale di San Sabino e un ponte romano. Seguiamo social, foto, video, sponsorizzate e siti per aziende agricole, cantine e attività, da Castellaneta.",
+    focus: { titolo: "Prodotti di un territorio antico", testo: "Olio, vino e prodotti della terra di Canosa hanno una storia lunga da raccontare. Per aziende e cantine creiamo foto e video di produzione, social costanti e un sito per vendere anche fuori dalla Puglia." },
+    servizi: { 'gestione-social': "Social per aziende agricole, cantine e attività di Canosa di Puglia: prodotti e territorio raccontati con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
