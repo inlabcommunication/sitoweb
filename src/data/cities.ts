@@ -1205,6 +1205,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per vivai, cantine e attività di Leverano: produzione e prodotti raccontati con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 30/11, lotto 9 (agenzia + gestione social)
+    name: "San Vito dei Normanni", provincia: "provincia di Brindisi",
+    contesto: "Nel centro di San Vito dei Normanni si trova il Castello Dentice di Frasso. Le campagne intorno sono piene di ulivi e masserie, a pochi chilometri dalla costa adriatica e da Brindisi.",
+    settori: ["masserie e strutture ricettive", "ristoranti e locali", "negozi e attività del paese"],
+    faq: { q: "Potete preparare contenuti anche in inglese?", a: "Sì: testi, sito e campagne in inglese per chi arriva dall'estero." },
+    description: "Agenzia di comunicazione a San Vito dei Normanni: social, foto, video, siti e campagne per ristoranti, masserie e attività. Preventivo gratuito.",
+    intro: "San Vito dei Normanni è tra Brindisi e la Valle d'Itria, con un centro storico raccolto intorno al castello. Seguiamo social, foto, video, sponsorizzate e siti per ristoranti, masserie e attività, da Castellaneta.",
+    focus: { titolo: "Masserie e ristoranti da far scoprire", testo: "Tra Brindisi e Ostuni passano ogni anno molti turisti che cercano dove mangiare e dormire in campagna. Per masserie e ristoranti curiamo foto e video, scheda Google e campagne per chi sta organizzando il viaggio, anche in inglese." },
+    servizi: { 'gestione-social': "Social per masserie, ristoranti e attività di San Vito dei Normanni: campagna, ospitalità e sapori raccontati bene." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
