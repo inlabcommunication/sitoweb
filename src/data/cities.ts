@@ -1229,6 +1229,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per ristoranti, pescherie e negozi di Mola di Bari: freschezza e porto raccontati con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 30/11, lotto 9 (agenzia + gestione social)
+    name: "Ruvo di Puglia", provincia: "provincia di Bari",
+    contesto: "Il Museo nazionale Jatta di Ruvo conserva una delle collezioni di vasi antichi più importanti d'Italia. La Cattedrale romanica e il centro storico attirano visitatori, mentre le campagne verso la Murgia sono coltivate a vigneti e uliveti.",
+    settori: ["cantine e frantoi", "ristoranti e locali", "negozi del centro storico"],
+    faq: { q: "Seguite anche il sito per la vendita online?", a: "Sì: sito o e-commerce, schede prodotto con foto vere e campagne per vendere fuori zona." },
+    description: "Agenzia di comunicazione a Ruvo di Puglia: social, foto, video e siti per cantine, ristoranti, negozi e attività del centro storico. Preventivo gratuito.",
+    intro: "Ruvo di Puglia è la città della Cattedrale romanica e dei vasi antichi del Museo Jatta. Seguiamo social, foto, video, sponsorizzate e siti per cantine, ristoranti, negozi e attività, da Castellaneta.",
+    focus: { titolo: "Storia e prodotti, un racconto che si vede", testo: "Una cantina o un ristorante di Ruvo possono contare su un territorio che si racconta da solo. Lo trasformiamo in foto, video e contenuti social costanti, con un sito chiaro e campagne per clienti della zona e visitatori." },
+    servizi: { 'gestione-social': "Social per cantine, ristoranti e negozi di Ruvo di Puglia: storia e prodotti raccontati con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
