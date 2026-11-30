@@ -238,7 +238,7 @@ export const PageArticolo = ({ slug, go, notFound }: { slug: string; go: Go; not
       </article>
 
       {related.length > 0 && (
-        <section style={{ padding: '4rem 2rem 7rem', borderTop: '.5px solid var(--b)' }}>
+        <section data-lastmod="ignore" style={{ padding: '4rem 2rem 7rem', borderTop: '.5px solid var(--b)' }}>
           <div style={{ maxWidth: 1280, margin: '0 auto' }}>
             <p className="section-label">Continua a leggere</p>
             <h2 style={{ fontFamily: 'var(--fd)', fontSize: 'clamp(2.2rem,4vw,3.6rem)', lineHeight: 0.9, marginBottom: '2rem' }}>ALTRI <span className="stroke">ARTICOLI</span></h2>

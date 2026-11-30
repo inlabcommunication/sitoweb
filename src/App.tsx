@@ -254,7 +254,7 @@ const Navbar = () => {
   ];
  
   return (
-    <nav className={scrolled ? "nb-touch nav-scrolled" : "nb-touch"} style={{
+    <nav data-lastmod="ignore" className={scrolled ? "nb-touch nav-scrolled" : "nb-touch"} style={{
       position:"fixed",top:0,left:0,right:0,zIndex:100,
       padding: scrolled ? "14px 0":"26px 0",
       transition:"padding .4s,background .4s,border-color .4s",
