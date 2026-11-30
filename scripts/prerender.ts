@@ -245,6 +245,29 @@ const imagesOf = (html: string): string[] => {
 // Impronta del contenuto di ogni pagina (title, description, testo): serve a IndexNow
 // per avvisare i motori solo delle pagine cambiate dall'ultimo deploy.
 const pageHash = new Map<string, string>();
+// Impronta per la lastmod (T3, nota dell'analista 30/11): senza i blocchi marcati data-lastmod="ignore"
+// (footer, «Dal blog», link alle altre città), che cambiano con ogni articolo o lotto di città senza
+// che cambi il contenuto principale della pagina. IndexNow continua a usare l'impronta completa.
+const contentHash = new Map<string, string>();
+const stripIgnored = (html: string): string => {
+  let out = html;
+  for (let guard = 0; guard < 50; guard++) {
+    const m = /<([a-z]+)\b[^>]*\bdata-lastmod="ignore"[^>]*>/i.exec(out);
+    if (!m) break;
+    const tag = m[1].toLowerCase();
+    const open = new RegExp(`<${tag}\\b`, 'gi'), close = new RegExp(`</${tag}>`, 'gi');
+    let depth = 1, i = m.index + m[0].length, end = -1;
+    while (depth > 0) {
+      open.lastIndex = i; close.lastIndex = i;
+      const o = open.exec(out), c = close.exec(out);
+      if (!c) break;
+      if (o && o.index < c.index) { depth++; i = o.index + 1; } else { depth--; i = c.index + c[0].length; if (!depth) end = i; }
+    }
+    if (end < 0) break; // HTML non bilanciato: si lascia com'è (impronta completa)
+    out = out.slice(0, m.index) + out.slice(end);
+  }
+  return out;
+};
 const pageText = new Map<string, string>();
 
 const routes = listRoutes();
@@ -256,6 +279,7 @@ for (const path of routes) {
   pageImages.set(path, imagesOf(html));
   pageText.set(path, html);
   pageHash.set(path, createHash('sha1').update(`${getSeo(path).title}\n${getSeo(path).description}\n${html}`).digest('hex').slice(0, 16));
+  contentHash.set(path, createHash('sha1').update(`${getSeo(path).title}\n${getSeo(path).description}\n${stripIgnored(html)}`).digest('hex').slice(0, 16));
   writeFileSync(file, render(path, html));
 }
 console.log(`[prerender] HTML statico: ${ssr ? routes.length - ssrFailed : 0}/${routes.length} pagine con testo`);
@@ -313,7 +337,10 @@ const LASTMOD_SOURCE = IS_PROD ? `${SITE_URL}/lastmod-state.json` : process.env.
 let lastmodBefore: LastmodState | null = null;
 if (LASTMOD_SOURCE) {
   try {
-    const r = await fetch(LASTMOD_SOURCE, { signal: AbortSignal.timeout(8000) });
+    // un secondo tentativo: se il registro non si legge, le date si perderebbero fino al cambio successivo
+    const r = await fetch(LASTMOD_SOURCE, { signal: AbortSignal.timeout(8000) })
+      .then((x) => (x.ok || x.status === 404 ? x : Promise.reject(new Error(`HTTP ${x.status}`))))
+      .catch(() => fetch(LASTMOD_SOURCE, { signal: AbortSignal.timeout(8000) }));
     const j = r.ok ? await r.json() as Partial<LastmodState> : null;
     if (j && j.pages && typeof j.pages === 'object') lastmodBefore = { pages: j.pages as LastmodState['pages'] };
     else console.log(`[prerender] lastmod: registro non trovato (HTTP ${r.status}), si registrano le impronte senza date`);
@@ -332,12 +359,13 @@ if (LASTMOD_SOURCE && !lastmodBefore) {
 const lastmodToday = new Date().toISOString().slice(0, 10);
 const lastmodNext: LastmodState = { pages: {} };
 const pageLastmod = (p: string, canonical: string): string | undefined => {
-  const h = pageHash.get(p) || '';
+  const h = contentHash.get(p) || '';
+  const full = pageHash.get(p) || '';
   const prev = lastmodBefore?.pages[canonical];
   // data valida solo nel formato AAAA-MM-GG e mai nel futuro
   const okDate = (d?: string) => (d && /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= lastmodToday ? d : undefined);
   const d = !lastmodBefore
-    ? (lastmodBaseline && lastmodBaseline[canonical] !== h ? lastmodToday : undefined)
+    ? (lastmodBaseline && lastmodBaseline[canonical] !== full ? lastmodToday : undefined)
     : !prev ? lastmodToday : prev.h === h ? okDate(prev.d) : lastmodToday;
   lastmodNext.pages[canonical] = d ? { h, d } : { h };
   return d;
