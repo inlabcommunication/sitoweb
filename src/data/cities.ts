@@ -1169,6 +1169,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per strutture e produttori di Irsina: il borgo e i suoi prodotti raccontati per chi cerca la Basilicata autentica." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 30/11, lotto 9 (agenzia + gestione social)
+    name: "Ugento", provincia: "provincia di Lecce",
+    contesto: "Ugento fu una delle principali città messapiche: in città si trova la famosa statua dello Zeus di Ugento. Sulla costa ionica ci sono Torre San Giovanni e il Parco naturale regionale Litorale di Ugento, meta di turisti ogni estate.",
+    settori: ["lidi e strutture balneari", "hotel, B&B e villaggi", "ristoranti e locali"],
+    faq: { q: "Seguite anche la stagione estiva da vicino?", a: "Sì: prepariamo contenuti e campagne prima dell'estate e organizziamo giornate di riprese sul posto." },
+    description: "Agenzia di comunicazione a Ugento: social, foto, video e campagne per lidi, hotel, ristoranti e attività di Torre San Giovanni. Preventivo gratuito.",
+    intro: "Ugento unisce un centro antico, tra i più importanti dei Messapi, e la costa di Torre San Giovanni. Seguiamo social, foto, video, sponsorizzate e siti per lidi, hotel, ristoranti e attività, da Castellaneta.",
+    focus: { titolo: "Dalla storia al mare, una comunicazione sola", testo: "Chi viene per il mare spesso non sa di essere in una città con duemila anni di storia. Per lidi, hotel e ristoranti usiamo entrambe le cose: foto e video veri, scheda Google curata e campagne per chi sta scegliendo dove passare le vacanze nel Salento." },
+    servizi: { 'gestione-social': "Social per lidi, hotel e ristoranti di Ugento e Torre San Giovanni: immagini vere per chi sceglie il Salento." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
