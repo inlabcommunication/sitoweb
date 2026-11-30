@@ -114,7 +114,8 @@ export const CITY_INFO: CityInfo[] = [
     },
     faq3: { q: "Possiamo vederci di persona a Castellaneta?", a: "Sì, la nostra sede è in Via Regina Margherita 26. Per molte attività del paese il primo incontro lo facciamo direttamente nel locale o in negozio, per capire spazi, clienti e cosa raccontare." },
     // brief SEO 03/11: title con l'indirizzo; la versione del brief (78 caratteri, 73 senza "(TA)") supera i 65, quindi senza "| InLab"
-    title: "Agenzia di comunicazione a Castellaneta, Via Regina Margherita 26",
+    // T2 (brief SEO 30/11): niente indirizzo nel title, perché la sede cambierà; resta nel testo e nei dati strutturati
+    title: "Agenzia di comunicazione a Castellaneta (TA) | InLab Communication",
     description: "Agenzia di comunicazione a Castellaneta, in Via Regina Margherita 26: video, social e sponsorizzate per il paese e la Marina. Preventivo gratuito.",
     intro: "Siamo a Castellaneta, in Via Regina Margherita 26: per le attività del paese siamo l'agenzia sotto casa. Seguiamo social, video, sponsorizzate, siti e branding, e ci vediamo di persona quando serve, in sede o direttamente da te.",
     focus: {
