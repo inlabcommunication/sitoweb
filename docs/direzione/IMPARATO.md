@@ -43,3 +43,6 @@
 
 ## 30/11/2026 — Routine verso sessioni ferme: il messaggio non arriva
 - Il venerdì 27/11 del Blog «è partito» ma è arrivato il 30/11: i messaggi programmati a un orario verso una sessione ferma restano in coda finché un altro messaggio la risveglia. **Regola:** per le uscite che contano (Blog martedì/venerdì) il Direttore invia il messaggio di sveglia; non basta la routine. Conferma dalla mia esperienza: anche i miei messaggi «una-tantum» programmati verso sessioni ferme sono arrivati solo con un fire manuale. Quando serve un messaggio puntuale: o lo sparo subito, o lo programmo sapendo che arriva al prossimo risveglio.
+
+## 30/11/2026 — «Chiuso» non vuol dire «a posto»
+- Il 29/11 ho riportato a Nicola «la chiave Firebase ora rifiuta i referer estranei, punto chiuso» fidandomi di un 403 che invece dipendeva dalle regole rotte. **Regola:** quando riporto che un punto è chiuso, chiedo all'agente la prova di come ha escluso le altre cause; se non c'è, lo scrivo come «da riverificare».
