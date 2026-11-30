@@ -319,6 +319,16 @@ if (LASTMOD_SOURCE) {
     else console.log(`[prerender] lastmod: registro non trovato (HTTP ${r.status}), si registrano le impronte senza date`);
   } catch (e) { console.warn('[prerender] lastmod: registro non letto:', (e as Error).message); }
 }
+// Primo registro (SEO 30/11): come riferimento le impronte dell'ultimo invio IndexNow. Le pagine diverse
+// da allora vanno online proprio con questo deploy, quindi la data di oggi è vera; le altre restano senza data.
+let lastmodBaseline: Record<string, string> | null = null;
+if (LASTMOD_SOURCE && !lastmodBefore) {
+  try {
+    const r = await fetch(LASTMOD_SOURCE.replace(/lastmod-state\.json$/, 'indexnow-state.json'), { signal: AbortSignal.timeout(8000) });
+    const j = r.ok ? await r.json() as { pages?: Record<string, string> } : null;
+    if (j?.pages && typeof j.pages === 'object' && Object.keys(j.pages).length) lastmodBaseline = j.pages;
+  } catch { /* senza riferimento: nessuna data al primo registro */ }
+}
 const lastmodToday = new Date().toISOString().slice(0, 10);
 const lastmodNext: LastmodState = { pages: {} };
 const pageLastmod = (p: string, canonical: string): string | undefined => {
@@ -326,7 +336,9 @@ const pageLastmod = (p: string, canonical: string): string | undefined => {
   const prev = lastmodBefore?.pages[canonical];
   // data valida solo nel formato AAAA-MM-GG e mai nel futuro
   const okDate = (d?: string) => (d && /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= lastmodToday ? d : undefined);
-  const d = !lastmodBefore ? undefined : !prev ? lastmodToday : prev.h === h ? okDate(prev.d) : lastmodToday;
+  const d = !lastmodBefore
+    ? (lastmodBaseline && lastmodBaseline[canonical] !== h ? lastmodToday : undefined)
+    : !prev ? lastmodToday : prev.h === h ? okDate(prev.d) : lastmodToday;
   lastmodNext.pages[canonical] = d ? { h, d } : { h };
   return d;
 };
@@ -337,7 +349,7 @@ const urls = routes
   .map(({ p, seo, lastmod }) => `  <url>\n    <loc>${esc(seo.canonical)}</loc>\n${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ''}    <changefreq>${seo.sitemap!.changefreq}</changefreq>\n    <priority>${seo.sitemap!.priority.toFixed(1)}</priority>\n${(pageImages.get(p) || []).map((u) => `    <image:image><image:loc>${esc(u)}</image:loc></image:image>\n`).join('')}  </url>`);
 writeFileSync(join(DIST, 'lastmod-state.json'), JSON.stringify(lastmodNext));
 const withDate = Object.values(lastmodNext.pages).filter((x) => x.d).length;
-console.log(`[prerender] lastmod: ${withDate}/${Object.keys(lastmodNext.pages).length} pagine (non blog) con data${lastmodBefore ? '' : ' — primo registro, nessuna data'}`);
+console.log(`[prerender] lastmod: ${withDate}/${Object.keys(lastmodNext.pages).length} pagine (non blog) con data${lastmodBefore ? '' : lastmodBaseline ? ' — primo registro: data solo alle pagine cambiate dall\'ultimo invio IndexNow' : ' — primo registro, nessuna data'}`);
 writeFileSync(join(DIST, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.join('\n')}\n</urlset>\n`);
 
