@@ -1181,6 +1181,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per lidi, hotel e ristoranti di Ugento e Torre San Giovanni: immagini vere per chi sceglie il Salento." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 30/11, lotto 9 (agenzia + gestione social)
+    name: "Casarano", provincia: "provincia di Lecce",
+    contesto: "Casarano custodisce la chiesa di Santa Maria della Croce, detta Casaranello, con mosaici paleocristiani tra i più antichi della Puglia. È da tempo un centro di imprese e di commercio per i paesi vicini.",
+    settori: ["negozi e commercio", "imprese e aziende", "servizi e studi professionali"],
+    faq: { q: "Lavorate anche con aziende che vendono ad altre aziende?", a: "Sì: sito, LinkedIn, foto della produzione e contenuti che spiegano bene cosa fate." },
+    description: "Agenzia di comunicazione a Casarano: social, foto, video, siti e campagne per negozi, imprese e attività del Basso Salento. Preventivo gratuito.",
+    intro: "Casarano è una delle città più grandi del Basso Salento, con una storia di imprese e commercio. Seguiamo social, foto, video, sponsorizzate e siti per negozi, imprese e attività, da Castellaneta.",
+    focus: { titolo: "Un centro di riferimento per i paesi vicini", testo: "Molti clienti arrivano a Casarano dai paesi intorno. Per un negozio o un'impresa conta farsi trovare per primi su Google e sui social da chi abita nel raggio di qualche chilometro: lo facciamo con contenuti costanti, scheda Google e campagne mirate sulla zona." },
+    servizi: { 'gestione-social': "Social per negozi, imprese e studi di Casarano: presenza costante per i clienti del Basso Salento." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
