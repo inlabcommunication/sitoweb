@@ -254,7 +254,7 @@ const Navbar = () => {
   ];
  
   return (
-    <nav className={scrolled ? "nb-touch nav-scrolled" : "nb-touch"} style={{
+    <nav data-lastmod="ignore" className={scrolled ? "nb-touch nav-scrolled" : "nb-touch"} style={{
       position:"fixed",top:0,left:0,right:0,zIndex:100,
       padding: scrolled ? "14px 0":"26px 0",
       transition:"padding .4s,background .4s,border-color .4s",
@@ -310,7 +310,7 @@ const Navbar = () => {
 const Footer = () => {
   const { go } = useRouter();
   return (
-    <footer style={{borderTop:".5px solid var(--b)",padding:"4rem 2rem 2.5rem"}}>
+    <footer data-lastmod="ignore" style={{borderTop:".5px solid var(--b)",padding:"4rem 2rem 2.5rem"}}>
       <div style={{maxWidth:1280,margin:"0 auto"}}>
         <div style={{display:"grid",gridTemplateColumns:"2fr 1fr 1fr",gap:"3rem",marginBottom:"3rem"}} className="grid-1-mob">
           <div>
@@ -1729,7 +1729,8 @@ const PageAgenziaCitta = ({city}: {city: string}) => {
 
       <BlogCityLinks city={city}/>
 
-      <section style={{padding:"5rem 2rem",borderBottom:".5px solid var(--b)"}}>
+      {/* data-lastmod="ignore": link alle altre città, fuori dall'impronta della lastmod (T3, analista 30/11) */}
+      <section data-lastmod="ignore" style={{padding:"5rem 2rem",borderBottom:".5px solid var(--b)"}}>
         <div style={{maxWidth:1280,margin:"0 auto"}}>
           <p className="section-label" style={{marginBottom:"1.5rem"}}>Agenzia anche in queste città</p>
           <div style={{display:"flex",flexWrap:"wrap",gap:8}}>
@@ -1817,7 +1818,7 @@ const BlogCityLinks = ({city}: {city: string}) => {
   const slugs=(BLOG_CITY_LINKS[city]||[]).filter(s=>BLOG_TITLES[s]);
   if(slugs.length<2) return null;
   return (
-    <section style={{padding:"4rem 2rem",borderBottom:".5px solid var(--b)"}}>
+    <section data-lastmod="ignore" style={{padding:"4rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto"}}>
         <h2 className="section-label" style={{marginBottom:"1.2rem"}}>Dal blog: idee per le attività di {city}</h2>
         <ul style={{listStyle:"none",padding:0,margin:0,display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(min(100%,320px),1fr))",gap:"0 2rem"}}>
@@ -2008,8 +2009,8 @@ const PageCittaSEO = ({city, service}) => {
 
       {svc.slug==="gestione-social" && <BlogCityLinks city={cityName}/>}
 
-      {/* Other cities */}
-      <section style={{padding:"5rem 2rem",borderBottom:".5px solid var(--b)"}}>
+      {/* Other cities (data-lastmod="ignore": fuori dall'impronta della lastmod, T3) */}
+      <section data-lastmod="ignore" style={{padding:"5rem 2rem",borderBottom:".5px solid var(--b)"}}>
         <div style={{maxWidth:1280,margin:"0 auto"}}>
           <p className="section-label" style={{marginBottom:"1.5rem"}}>Operiamo anche nei paesi vicini</p>
           {/* Solo le 8 città più vicine (prima: tutte, oltre 50 link uguali in ogni pagina; analisi SEO 08/11, R1).
