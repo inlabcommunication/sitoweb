@@ -30,3 +30,8 @@ Ogni voce: cosa è successo, la regola che ne viene.
 - **Mai far dipendere la sicurezza da un dato scritto dal browser:** per esempio le battute «assistant» della chat, o un id di sessione prevedibile.
 - **Una build senza `VITE_FIREBASE_API_KEY` toglie la dashboard dal bundle**, perché il codice admin risulta irraggiungibile. Per controllare l'admin in una build locale serve una chiave finta (lezione dell'Analista, 25/11).
 - **Una copia di sicurezza non deve mai contenere segreti:** prima di metterci un documento di configurazione, si tolgono i campi con nomi tipo key, secret, token o password.
+
+## Messaggi e stati di errore (01/12)
+- **Il client non deve tradurre i codici HTTP in testi fissi.** Il messaggio per il visitatore lo scrive il server (`message`), e il client lo mostra così com'è. Un 429 può voler dire «hai fatto troppo tu» oppure «il sito è pieno oggi», e solo il server sa quale dei due. Lezione dal caso «tetto pieno» (M1): un messaggio sbagliato fa perdere lead veri.
+- **Quando si controlla un percorso di errore, si legge anche cosa mostra il client**, non solo cosa risponde il server.
+- **Uno stato salvato tra un deploy e l'altro non si sovrascrive mai con dati incompleti.** Se non si riesce a leggere lo stato precedente, è meglio fermare il deploy (il sito resta quello di prima) che ripartire da zero. Un 404 vero e un errore temporaneo vanno distinti.
