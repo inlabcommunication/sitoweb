@@ -253,3 +253,8 @@ Il Direttore controlla a campione che i link funzionino.
 Si mette in coda a ogni report e in fondo a ogni monitoraggio, con **una riga per novità**:
 
 `data | fonte ufficiale (link) | cosa cambia | per chi (sito / blog / nessuno) | urgenza (subito / mese / info)`
+
+## Sede e date delle pagine città (avvisi di Sito Inlab, 30/11/2026)
+
+- **Sede:** la sede è cambiata (Nicola, 30/11). Negli articoli si scrive solo «Castellaneta», **senza la via**.
+- **Pagine città:** un articolo nuovo non cambia più la data `lastmod` delle pagine città, anche quando compare nel loro blocco «Dal blog». La regola è in `docs/sviluppo/lastmod.md`.

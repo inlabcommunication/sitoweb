@@ -34,6 +34,8 @@ L'elenco si aggiorna ogni martedì.
 
 - **`social-negozi-ottica-provincia-taranto`** e **`google-novembre-2026-core-update-scheda-attivita-locale`** (usciti il 30/11, se la PR viene unita): misura tra il 14/12 e il 28/12.
 
+- **`agenzia-o-freelance-social-attivita-locale`** (uscito il 01/12): misura tra il 15/12 e il 29/12.
+
 ## Esiti
 
 Nessun esito ancora. I primi dati si chiedono alla SEO con il messaggio di martedì 01/12.
