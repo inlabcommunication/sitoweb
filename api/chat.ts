@@ -168,7 +168,7 @@ async function callGemini(apiKey: string, model: string, systemPrompt: string, m
   throw Object.assign(lastError || new Error("All Gemini models unavailable"), { chatCode: quotaHit ? "AI_QUOTA" : "AI_MODEL", attempts });
 }
 
-const FALLBACK_REPLY = "Mi dispiace, c'è stato un problema tecnico. Scrivici a inlab.communication@gmail.com 🙂";
+const FALLBACK_REPLY = "Mi dispiace, c'è stato un problema tecnico. Scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319 🙂";
 /** Modalità «scrivici» (audit 24/11, P3): senza database non ci sono i limiti condivisi, quindi niente AI */
 const OFFLINE_REPLY = "In questo momento l'assistente non è disponibile. Scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319: ti rispondiamo noi 🙂";
 
@@ -216,9 +216,9 @@ async function handle(req: VercelRequest, res: VercelResponse) {
       // Limiti: per visitatore (10 minuti e giorno) e tetto globale giornaliero di spesa
       const okIp = await rateLimit(db, "chat10m", ip, LIMIT_PER_IP_10MIN, 600)
         && await rateLimit(db, "chatday", ip, LIMIT_PER_IP_DAY, 86400);
-      if (!okIp) return res.status(429).json({ error: "Too many requests", reply: "Hai inviato molti messaggi in poco tempo. Riprova tra qualche minuto o scrivici a inlab.communication@gmail.com 🙂" });
+      if (!okIp) return res.status(429).json({ error: "Too many requests", reply: "Hai inviato molti messaggi in poco tempo. Riprova tra qualche minuto, oppure scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319 🙂" });
       if (!(await dailyCap(db, "chat", LIMIT_GLOBAL_DAY))) {
-        return res.status(429).json({ error: "Daily limit", reply: "L'assistente è molto richiesto oggi. Scrivici a inlab.communication@gmail.com e ti rispondiamo noi 🙂" });
+        return res.status(429).json({ error: "Daily limit", reply: "L'assistente è molto richiesto oggi. Scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319: ti rispondiamo noi 🙂" });
       }
       // Dal database leggiamo SOLO provider e modello; le chiavi stanno esclusivamente nelle variabili d'ambiente
       const settingsSnap = await db.collection("app").doc("settings").get();

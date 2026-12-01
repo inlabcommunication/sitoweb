@@ -10,7 +10,11 @@ Regola (Direttore e SEO, 30/11): **solo date vere**. Una pagina prende la data d
   - Se è cambiata, la pagina prende la data del deploy.
   - Una pagina nuova prende la data del deploy.
   - Una pagina mai cambiata da quando esiste il registro non ha data, perché è meglio nessuna data che una data inventata.
-- Le impronte e le date stanno nel registro `/lastmod-state.json` del sito online. Il deploy successivo lo rilegge e, se non riesce, riprova una volta.
+- Le impronte e le date stanno nel registro `/lastmod-state.json` del sito online. Il deploy successivo lo rilegge; se non riesce, riprova una volta.
+- **Se il registro non si legge** (L2, audit 01/12):
+  - con un 404 vero, cioè un registro che non esiste ancora, si parte dalle impronte dell'ultimo invio IndexNow;
+  - con un altro errore dopo 2 tentativi (timeout, 5xx, risposta non valida), **il deploy di produzione si ferma** e resta online quello precedente, con il suo registro, così le date accumulate non si perdono mai. Basta rifare il deploy;
+  - solo in emergenza, la variabile `LASTMOD_ALLOW_RESET=1` su Vercel fa ripartire le date da zero.
 
 ## Cosa NON conta per la data
 Questi blocchi sono uguali o quasi su molte pagine. Sono segnati nel codice con `data-lastmod="ignore"`, un segno invisibile che non cambia l'aspetto della pagina:

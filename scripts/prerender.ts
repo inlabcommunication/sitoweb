@@ -335,21 +335,41 @@ for (const p of getBlogPosts()) {
 type LastmodState = { pages: Record<string, { h: string; d?: string }> };
 const LASTMOD_SOURCE = IS_PROD ? `${SITE_URL}/lastmod-state.json` : process.env.LASTMOD_STATE_URL || '';
 let lastmodBefore: LastmodState | null = null;
+// L2 (audit 01/12): il primo registro parte dal riferimento di IndexNow SOLO se il registro non esiste
+// (404 vero). Con un altro errore (timeout, 5xx, risposta non valida) dopo due tentativi, in produzione il
+// deploy si ferma e Vercel tiene online quello precedente, con il suo registro: le date accumulate non si
+// perdono mai. Uscita d'emergenza: LASTMOD_ALLOW_RESET=1 (le date ripartono dal riferimento di IndexNow).
+let lastmodMissing = false;
 if (LASTMOD_SOURCE) {
-  try {
-    // un secondo tentativo: se il registro non si legge, le date si perderebbero fino al cambio successivo
-    const r = await fetch(LASTMOD_SOURCE, { signal: AbortSignal.timeout(8000) })
-      .then((x) => (x.ok || x.status === 404 ? x : Promise.reject(new Error(`HTTP ${x.status}`))))
-      .catch(() => fetch(LASTMOD_SOURCE, { signal: AbortSignal.timeout(8000) }));
-    const j = r.ok ? await r.json() as Partial<LastmodState> : null;
-    if (j && j.pages && typeof j.pages === 'object') lastmodBefore = { pages: j.pages as LastmodState['pages'] };
-    else console.log(`[prerender] lastmod: registro non trovato (HTTP ${r.status}), si registrano le impronte senza date`);
-  } catch (e) { console.warn('[prerender] lastmod: registro non letto:', (e as Error).message); }
+  const readRegistry = async (): Promise<LastmodState | 404> => {
+    const x = await fetch(LASTMOD_SOURCE, { signal: AbortSignal.timeout(8000) });
+    if (x.status === 404) return 404;
+    if (!x.ok) throw new Error(`HTTP ${x.status}`);
+    const j = await x.json() as Partial<LastmodState>;
+    if (!j || !j.pages || typeof j.pages !== 'object') throw new Error('registro non valido');
+    return { pages: j.pages as LastmodState['pages'] };
+  };
+  let lastErr = '';
+  for (let attempt = 1; attempt <= 2 && !lastmodBefore && !lastmodMissing; attempt++) {
+    try {
+      const r = await readRegistry();
+      if (r === 404) lastmodMissing = true; else lastmodBefore = r;
+    } catch (e) { lastErr = (e as Error).message; }
+  }
+  if (lastmodMissing) console.log('[prerender] lastmod: registro non trovato (404), primo registro');
+  else if (!lastmodBefore) {
+    if (IS_PROD && process.env.LASTMOD_ALLOW_RESET !== '1') {
+      console.error(`[prerender] lastmod: registro non letto dopo 2 tentativi (${lastErr}): build fermato per non perdere le date. Riprova il deploy; in emergenza LASTMOD_ALLOW_RESET=1.`);
+      process.exit(1);
+    }
+    console.warn(`[prerender] lastmod: registro non letto (${lastErr}): nessuna data in questo build`);
+    if (process.env.LASTMOD_ALLOW_RESET === '1') lastmodMissing = true;
+  }
 }
 // Primo registro (SEO 30/11): come riferimento le impronte dell'ultimo invio IndexNow. Le pagine diverse
 // da allora vanno online proprio con questo deploy, quindi la data di oggi è vera; le altre restano senza data.
 let lastmodBaseline: Record<string, string> | null = null;
-if (LASTMOD_SOURCE && !lastmodBefore) {
+if (LASTMOD_SOURCE && lastmodMissing) {
   try {
     const r = await fetch(LASTMOD_SOURCE.replace(/lastmod-state\.json$/, 'indexnow-state.json'), { signal: AbortSignal.timeout(8000) });
     const j = r.ok ? await r.json() as { pages?: Record<string, string> } : null;
