@@ -45,6 +45,7 @@ import { DEFAULT_CASES, isPublishedCase, hasPublishedCase } from "./data/caseStu
 import { AnimatedStats, FinalCTA } from "./sections/StatsAndCTA";
 import { cld, cldVideo, cldVideoPoster } from "./lib/media";
 import { workAlt } from "./lib/altText";
+import { CONTACTS, serverMessage } from "./lib/serverMessage";
 // Pagine dei casi studio caricate solo quando servono (chunk separato)
 const CasePage = lazy(() => import("./pages/CaseStudyPages").then(m => ({ default: m.CasePage })));
 const PagePrivacy = lazy(() => import("./pages/PrivacyPage").then(m => ({ default: m.PagePrivacy })));
@@ -1403,8 +1404,8 @@ const PageContatti = () => {
           website: honeypot, formToken: await tokenForSubmit(), page: window.location.pathname, attribution: getAttribution(),
         }),
       });
-      if (r.status === 429) { setError("Hai inviato troppe richieste. Riprova tra un'ora o scrivici a inlab.communication@gmail.com"); return; }
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      // M1: con un errore si mostra il messaggio del server (tetto pieno, database fermo: email e telefono)
+      if (!r.ok) { setError(await serverMessage(r, `Invio non riuscito. Riprova tra qualche istante, oppure ${CONTACTS}.`)); return; }
       setSent(true);
       // campo trappola pieno: il server ha scartato l'invio, quindi non è un lead (Direttore 23/11)
       if (!honeypot) gaEvent('generate_lead', { method: 'modulo_contatti', service: form.servizio || 'non indicato' });
