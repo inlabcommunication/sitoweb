@@ -158,7 +158,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     if (!caseId || !passValid(pass, caseId)) return res.status(403).json({ error: "pass" });
     try {
       const db = getAdminDb();
-      if (!(await rateLimit(db, "dlpass_ip", ipKey(req), 20, 3600)) || !(await rateLimit(db, "dlpass", hashKey(pass), 10, 3600))) {
+      // Prima il limite per pass, poi quello per indirizzo (L1, audit 01/12): oltre il limite rateLimit non
+      // scrive più, quindi ogni pass costa al massimo ~10 scritture all'ora, da qualunque numero di indirizzi
+      if (!(await rateLimit(db, "dlpass", hashKey(pass), 10, 3600)) || !(await rateLimit(db, "dlpass_ip", ipKey(req), 20, 3600))) {
         return fail(res, 429, "rate_limited", MSG_RATE);
       }
       const doc = await findPresentation(db, caseId);
