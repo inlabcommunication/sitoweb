@@ -46,3 +46,6 @@
 
 ## 30/11/2026 — «Chiuso» non vuol dire «a posto»
 - Il 29/11 ho riportato a Nicola «la chiave Firebase ora rifiuta i referer estranei, punto chiuso» fidandomi di un 403 che invece dipendeva dalle regole rotte. **Regola:** quando riporto che un punto è chiuso, chiedo all'agente la prova di come ha escluso le altre cause; se non c'è, lo scrivo come «da riverificare».
+
+## 01/12/2026 — Una condizione senza prova sul client
+- Il 25/11 avevo posto come condizione «con il tetto raggiunto il modulo mostra email e telefono»; Sito Inlab e analista l'hanno data per rispettata guardando il server: il client mostrava un testo fisso. **Regola:** una condizione che riguarda ciò che vede il visitatore si chiude solo con una prova dal vivo sul client (schermata o testo visualizzato), non sulla risposta del server.
