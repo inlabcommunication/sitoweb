@@ -306,6 +306,11 @@ nuovo, ma non modifica questo file.
   - *social come investimento* → `social-investimento-risultati-clienti`.
 - **Siti Web:** *quanto costa un sito web* → `quanto-costa-sito-web-attivita-locale-puglia`.
 - **Agenzia e Meta Ads:** *pubblicizzare un'attività locale* → `pubblicizzare-attivita-locale-provincia-taranto`.
+- **Gestione Social, 01/12:**
+  - *social media per ottica* → `social-negozi-ottica-provincia-taranto`;
+  - *agenzia o freelance social media* → `agenzia-o-freelance-social-attivita-locale`.
+  - Le sezioni "come scegliere" e "freelance" di `gestione-social-attivita-locale-cosa-include` e `quanto-costa-social-media-manager-puglia` sono state accorciate e rimandano a questo articolo: non scriverne un altro sullo stesso tema.
+- **Novità:** *core update google novembre 2026* → `google-novembre-2026-core-update-scheda-attivita-locale`.
 
 **Coppie da tenere distinte** (argomenti vicini: ognuna ha il suo intento, non
 scrivere un terzo articolo sullo stesso tema senza chiederlo nel resoconto):

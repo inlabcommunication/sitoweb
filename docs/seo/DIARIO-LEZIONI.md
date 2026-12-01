@@ -21,6 +21,8 @@ Lo rileggo ogni lunedì, prima dell'analisi settimanale. Ogni voce indica: cosa 
   - il 30/11 confronto le date sulla dashboard ufficiale prima di attribuire la causa;
   - lezione: prima di dare la colpa a una nostra modifica, controllo se Google ha fatto aggiornamenti in quelle date.
 
+- **Core update di dicembre (dal Blog, 01/12):** è preannunciato e non ancora attivo. Secondo Search Engine Land riguarderà le ricerche lunghe e complesse e i risultati personalizzati. Quando parte, le misure dei test (T1, T2, lotto 9) vanno lette tenendone conto.
+
 ## Regole nate dalle lezioni
 1. Ogni richiesta a Sito Inlab ha misura prima, obiettivo e data di ricontrollo (2-4 settimane), poi l'esito scritto: funzionato, no o da riprovare.
 2. Ogni analisi del lunedì ha 1-2 grafici e la sezione "Per il Blog: cosa funziona".
