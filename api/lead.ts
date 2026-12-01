@@ -17,6 +17,15 @@ const HOW_FOUND = new Set(["Passaparola", "Ho visto un vostro lavoro sui social 
 /** Tetto giornaliero globale dei lead salvati (audit 24/11, P2): oltre, niente scritture e i contatti diretti */
 const LEAD_DAILY_CAP = 200;
 const CONTACT_FALLBACK = "Non riusciamo a salvare la richiesta in questo momento: scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319.";
+// Messaggi per il visitatore (M1, audit 01/12): il sito mostra sempre «message» quando c'è, mai un testo
+// fisso legato al codice HTTP. Ogni messaggio dà email e telefono, così una richiesta vera non si perde
+// anche se il tetto giornaliero è pieno (per esempio per colpa di uno spam) o il database non risponde.
+const CONTACTS = "scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319";
+const MSG_RATE = `Hai fatto molte richieste in poco tempo. Riprova tra un'ora, oppure ${CONTACTS}.`;
+const MSG_INVALID = `Controlla i dati inseriti e riprova, oppure ${CONTACTS}.`;
+const MSG_NO_DOC = `Il documento non è disponibile in questo momento: ${CONTACTS} e te lo mandiamo noi.`;
+const fail = (res: VercelResponse, status: number, code: string, message: string) =>
+  res.status(status).json({ error: message, message, code });
 
 /** Solo codice e messaggio dell'errore nel log, mai i dati del lead */
 const dbError = (e: any) => `${e?.code ?? ""} ${String(e?.message ?? e).slice(0, 200)}`.trim();
@@ -140,7 +149,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (!isAllowedOrigin(req)) return res.status(403).json({ error: "Forbidden" });
 
   const b = jsonBody(req);
-  if (!b) return res.status(400).json({ error: "Dati non validi" });
+  if (!b) return fail(res, 400, "invalid", MSG_INVALID);
 
   // Nuovo download con il pass: nessun dato personale, nessun lead, solo un nuovo link di 10 minuti
   if (b.download && typeof b.pass === "string") {
@@ -150,14 +159,14 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     try {
       const db = getAdminDb();
       if (!(await rateLimit(db, "dlpass_ip", ipKey(req), 20, 3600)) || !(await rateLimit(db, "dlpass", hashKey(pass), 10, 3600))) {
-        return res.status(429).json({ error: "Troppe richieste. Riprova più tardi." });
+        return fail(res, 429, "rate_limited", MSG_RATE);
       }
       const doc = await findPresentation(db, caseId);
-      if (!doc) return res.status(404).json({ error: "Documento non disponibile" });
+      if (!doc) return fail(res, 404, "no_document", MSG_NO_DOC);
       return res.status(200).json({ ok: true, url: signedDownload(doc.publicId) });
     } catch (e) {
       console.error("Download pass error:", dbError(e));
-      return res.status(503).json({ error: CONTACT_FALLBACK });
+      return fail(res, 503, "unavailable", CONTACT_FALLBACK);
     }
   }
 
@@ -199,22 +208,22 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   // Download di una presentazione dei casi studio (Paresteta, 23/11): niente messaggio, solo nome, email,
   // azienda facoltativa e informativa. Il caso deve esistere, essere pubblicato e avere il file.
   const downloadCase = b.download ? str(b.download?.caseId, 80).replace(/[^a-z0-9-]/gi, "") : "";
-  if (b.download && !downloadCase) return res.status(400).json({ error: "Dati non validi" });
+  if (b.download && !downloadCase) return fail(res, 400, "invalid", MSG_INVALID);
   if (!lead.name || (!downloadCase && !lead.message) || !EMAIL_RE.test(lead.email) || b.privacy !== true) {
-    return res.status(400).json({ error: "Dati non validi" });
+    return fail(res, 400, "invalid", MSG_INVALID);
   }
 
   try {
     const db = getAdminDb();
     if (!(await rateLimit(db, "lead", ipKey(req), 5, 3600))) {
-      return res.status(429).json({ error: "Troppi invii. Riprova più tardi." });
+      return fail(res, 429, "rate_limited", MSG_RATE);
     }
     // Il caso del download si controlla prima del tetto: un caso inesistente (404) non consuma un posto
     const doc = downloadCase ? await findPresentation(db, downloadCase) : null;
-    if (downloadCase && !doc) return res.status(404).json({ error: "Documento non disponibile" });
+    if (downloadCase && !doc) return fail(res, 404, "no_document", MSG_NO_DOC);
     if (!(await dailyCap(db, "lead_create", LEAD_DAILY_CAP))) {
       console.warn("[lead] tetto giornaliero dei lead raggiunto");
-      return res.status(429).json({ error: CONTACT_FALLBACK });
+      return fail(res, 429, "daily_cap", CONTACT_FALLBACK);
     }
     if (downloadCase && doc) {
       const tag = `download-presentazione-${downloadCase}`;
@@ -256,6 +265,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     // Database non raggiungibile (es. quota esaurita): il lead non si può salvare, quindi la risposta
     // dà subito email e telefono di InLab (audit 24/11, P2). Nel log solo codice e messaggio dell'errore.
     console.error("Lead API error:", dbError(e));
-    return res.status(503).json({ error: CONTACT_FALLBACK });
+    return fail(res, 503, "unavailable", CONTACT_FALLBACK);
   }
 }
