@@ -4,6 +4,7 @@ import { motion } from 'motion/react';
 import { TrendingUp, Eye, Clock, MousePointerClick, Monitor, Smartphone, Tablet, Globe } from 'lucide-react';
 import { db } from '../lib/firebase';
 import { collection, query, where, getDocs, limit, Timestamp } from 'firebase/firestore';
+import { isTrackingDisabled, setTrackingDisabled } from '../lib/analytics';
 
 type Range = '7d' | '30d' | '90d';
 type Daily = { day: string; unique_visitors: number; pageviews: number; avg_session_duration: number | null; avg_scroll_depth: number | null };
@@ -11,16 +12,21 @@ type TopPage = { path: string; views: number; unique_visitors: number };
 type Device = { device: string; sessions: number };
 type Referrer = { source: string; sessions: number };
 
-// Statistiche interne spente dal 03/12 (P1 volume, opzione B, Direttore): qui resta lo storico già raccolto,
-// in sola lettura. Le visite aggiornate sono in Google Analytics. Sostituisce «Non contare le mie visite»,
-// che non serve più perché il sito non registra più niente.
-const InternalOff = () => (
-  <div role="note" style={{ padding: '1rem 1.25rem', marginBottom: '2rem', borderRadius: 12, border: '.5px solid rgba(255,200,120,0.35)', background: 'rgba(255,200,120,0.08)', fontSize: 13, color: '#ffd9a0', lineHeight: 1.7 }}>
-    <b>Le statistiche interne sono spente dal 3 dicembre 2026</b>, per non consumare la quota del database. Qui sotto trovi solo i dati raccolti fino a quel giorno: per vederli scegli 30 o 90 giorni.
-    Per le visite aggiornate, le pagine più viste e le richieste dal sito usa{' '}
-    <a href="https://analytics.google.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--a)' }}>Google Analytics</a>.
-  </div>
-);
+// "Non contare le mie visite su questo dispositivo" (richiesta di Nicola 25/10)
+const DeviceTracking = () => {
+  const [off, setOff] = useState(isTrackingDisabled());
+  const toggle = () => { setTrackingDisabled(!off); setOff(isTrackingDisabled()); };
+  return (
+    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1rem', flexWrap: 'wrap', padding: '1rem 1.25rem', marginBottom: '2rem', borderRadius: 12, border: '.5px solid var(--b)', background: 'rgba(255,255,255,0.02)' }}>
+      <span style={{ fontSize: 13, color: off ? 'var(--a)' : 'var(--m)' }} role="status">
+        {off ? 'Questo dispositivo non viene contato nelle statistiche.' : 'Le visite da questo dispositivo vengono contate nelle statistiche.'}
+      </span>
+      <button onClick={toggle} style={{ padding: '8px 16px', borderRadius: 100, fontSize: 11, letterSpacing: '.08em', textTransform: 'uppercase', fontWeight: 500, border: '.5px solid var(--b)', background: 'transparent', color: 'var(--t)', cursor: 'pointer' }}>
+        {off ? 'Torna a contare le mie visite' : 'Non contare le mie visite su questo dispositivo'}
+      </button>
+    </div>
+  );
+};
 
 const EVENTS_CACHE = new Map<number, { at: number; events: any[] }>();
 // Tetto alle letture per richiesta (1 evento = 1 lettura Firestore): oltre, si mostrano gli ultimi N
@@ -147,7 +153,7 @@ export const Analytics = () => {
         </div>
       </div>
 
-      <InternalOff />
+      <DeviceTracking />
       {capped && <div role="status" style={{ fontSize: 12, color: 'var(--m)', marginBottom: '1.5rem' }}>Troppi eventi nel periodo: per non consumare la quota del database mostro i primi {MAX_EVENTS.toLocaleString('it-IT')}. Scegli un periodo più breve per dati completi.</div>}
 
       {loading ? (
