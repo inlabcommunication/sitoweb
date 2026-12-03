@@ -1,0 +1,72 @@
+rules_version = '2';
+
+// Regole di sicurezza Firestore per il sito InLab.
+// Da incollare in Firebase Console → Firestore Database → Regole → Pubblica.
+//
+// Admin = utente loggato che ha un documento in admins/{uid}
+// (crealo a mano dalla console con l'UID preso da Authentication → Users).
+// Le funzioni /api usano l'Admin SDK e non sono soggette a queste regole.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isAdmin() {
+      return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+    function shortStr(v, n) { return v is string && v.size() <= n; }
+
+    // Elenco admin: nessuno può scriverlo dal browser; ogni utente può solo verificare se stesso
+    match /admins/{uid} {
+      allow read: if signedIn() && request.auth.uid == uid;
+      allow write: if false;
+    }
+
+    // Contenuti del sito: pubblici in lettura, modificabili solo dagli admin
+    match /app/site_content {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Impostazioni (provider/modello AI) e libreria media: solo admin
+    match /app/{docId} {
+      allow read, write: if isAdmin();
+    }
+
+    // Blog: il pubblico legge solo gli articoli pubblicati; scrivono solo gli admin
+    match /blog_posts/{slug} {
+      allow read: if resource.data.published == true || isAdmin();
+      allow delete: if isAdmin();
+      allow create, update: if isAdmin()
+        && slug.matches('^[a-z0-9]+(-[a-z0-9]+)*$') && slug.size() <= 80
+        && request.resource.data.keys().hasOnly(['title', 'excerpt', 'content', 'category', 'tags', 'author',
+             'date', 'cover', 'published', 'seoTitle', 'seoDescription', 'updatedAt'])
+        && shortStr(request.resource.data.title, 140)
+        && shortStr(request.resource.data.content, 60000)
+        && request.resource.data.published is bool
+        && request.resource.data.tags is list && request.resource.data.tags.size() <= 12;
+    }
+
+    // Lead (dati dei clienti): li scrive solo il server; il browser non può né leggerli né crearli
+    match /leads/{id} {
+      allow read, update, delete: if isAdmin();
+      allow create: if false;
+    }
+
+    // Statistiche: il sito può solo AGGIUNGERE eventi con forma e dimensioni controllate
+    match /analytics_events/{id} {
+      // Statistiche interne spente dal 03/12 (P1 volume, opzione B): nessuna scrittura dal browser.
+      // Lo storico resta leggibile (e cancellabile) solo dall'admin. Per riaccenderle: ripristinare la
+      // regola di create da docs/sviluppo/firestore-rules-ripristino-2026-12-03.rules.
+      allow read, delete: if isAdmin();
+      allow create, update: if false;
+    }
+
+    // Contatori anti-abuso usati dalle funzioni /api: mai accessibili dal browser
+    match /_ratelimits/{id} { allow read, write: if false; }
+    match /_usage/{id} { allow read, write: if false; }
+
+    // Tutto il resto è chiuso
+    match /{document=**} { allow read, write: if false; }
+  }
+}
