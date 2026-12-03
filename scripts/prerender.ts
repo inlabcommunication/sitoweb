@@ -242,12 +242,10 @@ const imagesOf = (html: string): string[] => {
   return [...out];
 };
 
-// Impronta del contenuto di ogni pagina (title, description, testo): serve a IndexNow
-// per avvisare i motori solo delle pagine cambiate dall'ultimo deploy.
-const pageHash = new Map<string, string>();
-// Impronta per la lastmod (T3, nota dell'analista 30/11): senza i blocchi marcati data-lastmod="ignore"
-// (footer, «Dal blog», link alle altre città), che cambiano con ogni articolo o lotto di città senza
-// che cambi il contenuto principale della pagina. IndexNow continua a usare l'impronta completa.
+// Impronta del contenuto principale di ogni pagina (title, description, testo senza i blocchi marcati
+// data-lastmod="ignore": menu, piè di pagina, «Dal blog», link alle altre città). La usano la lastmod
+// (T3, analista 30/11) e IndexNow (Direttore 03/12): un articolo nuovo o un lotto di città non fanno
+// risultare cambiate tutte le pagine.
 const contentHash = new Map<string, string>();
 const stripIgnored = (html: string): string => {
   let out = html;
@@ -278,7 +276,6 @@ for (const path of routes) {
   const html = await body(path);
   pageImages.set(path, imagesOf(html));
   pageText.set(path, html);
-  pageHash.set(path, createHash('sha1').update(`${getSeo(path).title}\n${getSeo(path).description}\n${html}`).digest('hex').slice(0, 16));
   contentHash.set(path, createHash('sha1').update(`${getSeo(path).title}\n${getSeo(path).description}\n${stripIgnored(html)}`).digest('hex').slice(0, 16));
   writeFileSync(file, render(path, html));
 }
@@ -380,12 +377,11 @@ const lastmodToday = new Date().toISOString().slice(0, 10);
 const lastmodNext: LastmodState = { pages: {} };
 const pageLastmod = (p: string, canonical: string): string | undefined => {
   const h = contentHash.get(p) || '';
-  const full = pageHash.get(p) || '';
   const prev = lastmodBefore?.pages[canonical];
   // data valida solo nel formato AAAA-MM-GG e mai nel futuro
   const okDate = (d?: string) => (d && /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= lastmodToday ? d : undefined);
   const d = !lastmodBefore
-    ? (lastmodBaseline && lastmodBaseline[canonical] !== full ? lastmodToday : undefined)
+    ? (lastmodBaseline && lastmodBaseline[canonical] !== h ? lastmodToday : undefined)
     : !prev ? lastmodToday : prev.h === h ? okDate(prev.d) : lastmodToday;
   lastmodNext.pages[canonical] = d ? { h, d } : { h };
   return d;
@@ -510,7 +506,10 @@ const INDEXNOW_EVERY = 24 * 60 * 60 * 1000;
 // `esito`: l'ultimo risultato, leggibile da /indexnow-state.json senza aprire i log di Vercel
 type IndexNowState = { sentAt: number; pages: Record<string, string>; esito?: string };
 const sitemapPaths = routes.filter((p) => { const seo = getSeo(p); return !seo.noindex && seo.sitemap; });
-const current = Object.fromEntries(sitemapPaths.map((p) => [getSeo(p).canonical, pageHash.get(p) || '']));
+// Stessa impronta della lastmod (Direttore 03/12): solo il contenuto principale, senza menu, piè di pagina,
+// «Dal blog» e link alle altre città. Così un articolo nuovo non fa rimandare tutte le pagine. Al primo deploy
+// con questa impronta tutte le pagine risultano cambiate: un invio completo, una volta sola.
+const current = Object.fromEntries(sitemapPaths.map((p) => [getSeo(p).canonical, contentHash.get(p) || '']));
 let nextState: IndexNowState = { sentAt: 0, pages: {}, esito: `non inviato: build non di produzione (${ENV_INFO})` };
 if (IS_PROD && process.env.INDEXNOW_DISABLE !== '1') {
   try {
