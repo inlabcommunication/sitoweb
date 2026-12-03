@@ -49,3 +49,6 @@
 
 ## 01/12/2026 — Una condizione senza prova sul client
 - Il 25/11 avevo posto come condizione «con il tetto raggiunto il modulo mostra email e telefono»; Sito Inlab e analista l'hanno data per rispettata guardando il server: il client mostrava un testo fisso. **Regola:** una condizione che riguarda ciò che vede il visitatore si chiude solo con una prova dal vivo sul client (schermata o testo visualizzato), non sulla risposta del server.
+
+## 03/12/2026 — «Entro giovedì» non è «da giovedì»
+- Ho annunciato a Nicola un termine («entro giovedì 3/12») e alle 03:00 del 3/12 ho dato il via come se fosse scaduto. **Regola:** una scadenza data a Nicola finisce a fine giornata (23:59 ora italiana), non all'inizio; prima di agire su un suo silenzio controllo data e ora; e comunque per decisioni sue riapro la domanda il giorno stesso. Lezione dell'analista che condivido: una PR approvata può allargarsi dopo l'OK: approvare un head preciso e chiedersi se la decisione applicata dal codice spetta a chi l'ha presa.
