@@ -3,6 +3,12 @@ import { isFirebaseConfigured } from './firebaseConfig';
 import { getLiteDb, liteFirestore } from './firestoreLite';
 import { newSessionId } from './sessionId';
 
+// Statistiche interne SPENTE (P1 volume, opzione B, Direttore 03/12): il sito non scrive più su
+// analytics_events. Le visite si leggono in Google Analytics (GA4 e i suoi eventi restano invariati, in
+// src/lib/ga.ts). I dati già raccolti restano in Firestore e si vedono in dashboard. Per riaccendere:
+// true qui, più la regola di create su analytics_events in firestore.rules.
+export const INTERNAL_ANALYTICS_ENABLED = false;
+
 // Riferimenti risolti dopo il primo caricamento lazy di Firestore lite, così
 // session_end (su pagehide) può scrivere in modo sincrono.
 let db: Firestore | null = null;
@@ -94,7 +100,7 @@ const queue: any[] = [];
 let flushTimer: number | null = null;
 
 const flush = async () => {
-  if (queue.length === 0) return;
+  if (!INTERNAL_ANALYTICS_ENABLED || queue.length === 0) return;
   const add = await ensureDb();
   if (!add) return;
   const batch = queue.splice(0, queue.length);
@@ -106,7 +112,7 @@ const flush = async () => {
 };
 
 const enqueue = (event: any) => {
-  if (!isFirebaseConfigured() || skip()) return;
+  if (!INTERNAL_ANALYTICS_ENABLED || !isFirebaseConfigured() || skip()) return;
   queue.push(event);
   if (flushTimer) clearTimeout(flushTimer);
   flushTimer = window.setTimeout(flush, 1500);
@@ -145,7 +151,7 @@ export const trackClick = (target: string) => {
 
 const trackSessionEnd = () => {
   const start = parseInt(sessionStart() || '0', 10);
-  if (!start || !db || !addEvent || skip()) return;
+  if (!INTERNAL_ANALYTICS_ENABLED || !start || !db || !addEvent || skip()) return;
   // Le regole accettano 0–86400 s (una scheda lasciata aperta per giorni conta come un giorno)
   const duration = Math.min(86400, Math.max(0, Math.round((Date.now() - start) / 1000)));
   addEvent({
@@ -158,7 +164,7 @@ const trackSessionEnd = () => {
 
 let initialized = false;
 export const initAnalytics = () => {
-  if (initialized || !isFirebaseConfigured()) return;
+  if (!INTERNAL_ANALYTICS_ENABLED || initialized || !isFirebaseConfigured()) return;
   initialized = true;
   trackPageview();
 
