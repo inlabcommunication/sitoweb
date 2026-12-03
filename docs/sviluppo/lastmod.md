@@ -36,3 +36,8 @@ Quindi:
 
 ## Per chi aggiunge blocchi nuovi
 Un blocco che ripete contenuti di altre pagine (elenchi di articoli, città, casi correlati, date o orari) va segnato con `data-lastmod="ignore"` sul suo elemento esterno.
+
+## IndexNow (Direttore 03/12)
+IndexNow usa la stessa impronta: avvisa Bing e gli altri motori solo delle pagine il cui contenuto principale è cambiato. Un articolo nuovo fa segnalare l'articolo, `/blog` e la pagina dell'autore, non le 262 pagine del sito.
+
+Al primo deploy con questa regola le impronte salvate (quelle complete di prima) non coincidono, quindi parte un invio completo una volta sola. Resta comunque il limite di un invio ogni 24 ore.
