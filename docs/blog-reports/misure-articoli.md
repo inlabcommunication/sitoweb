@@ -36,6 +36,8 @@ L'elenco si aggiorna ogni martedì.
 
 - **`agenzia-o-freelance-social-attivita-locale`** (uscito il 01/12): misura tra il 15/12 e il 29/12.
 
+- **`social-ristoranti-natale-capodanno-taranto`** (uscito il 04/12): misura tra il 18/12 e il 01/01.
+
 ## Esiti
 
 Nessun esito ancora. I primi dati si chiedono alla SEO con il messaggio di martedì 01/12.

@@ -27,6 +27,11 @@ Patto del team del 24/11/2026: dati, non opinioni. Si aggiunge una lezione ogni 
 - **30/11, la routine è arrivata 3 giorni dopo.** È partita in orario ma la sessione era ferma, quindi venerdì non è uscito niente e lo ha scoperto il Direttore.
   - **Regola:** confrontare sempre "queued at" con l'ora di arrivo e segnalare al Direttore ogni ritardo oltre le 2 ore. Le bozze vanno tenute già complete, con le immagini provate, così il recupero richiede poco tempo.
 
+## Dicembre 2026
+
+- **04/12, la cartella temporanea non è un posto sicuro.** Gli script di pubblicazione erano nella cartella temporanea della sessione e si sono persi.
+  - **Regola:** gli strumenti vanno nel repository, in `tools/blog-images/blog_tools.py`.
+
 ## Lezioni da passare ai colleghi
 
 - **Alla SEO:**
