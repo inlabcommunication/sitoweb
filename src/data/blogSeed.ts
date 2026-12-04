@@ -4282,7 +4282,7 @@ Con [Casa28](/cliente/casa28) di Castellaneta e con il ristorante del lido [Il P
 
 ## Le storie nelle settimane più piene
 
-Nelle ultime due settimane le storie sono il formato più utile: la preparazione in cucina, la sala allestita, il conto alla rovescia, i posti rimasti. Per un bar che lavora anche con aperitivi e serate, come [Sottoscala](/cliente/sottoscala) a Mottola, sono il modo più veloce per dire ogni giorno cosa succede nel locale.
+Nelle ultime due settimane le storie sono il formato più utile: la preparazione in cucina, la sala allestita, il conto alla rovescia, i posti rimasti. Per un locale con una proposta ampia, come [Sottoscala](/cliente/sottoscala) a Mottola, tra cocktail e cucina, sono il modo più veloce per dire ogni giorno cosa succede nel locale.
 
 ## Dopo le feste: non sparire
 
@@ -4302,6 +4302,6 @@ Possono aiutare se hai molti posti da riempire: una campagna su una zona stretta
 
 Questa settimana fotografa i piatti del menu delle feste con luce naturale e decidi la data ultima per prenotare il cenone. Con questi due elementi il primo post è già pronto.
 
-Seguiamo i social di ristoranti e locali del territorio: guarda la nostra gestione social a [Castellaneta](/gestione-social-castellaneta), a [Mottola](/gestione-social-mottola) e a [Taranto](/gestione-social-taranto). Se vuoi una mano per le feste, [scrivici adesso](/contatti?servizio=gestione-social): entro 24 ore ti mandiamo un calendario dei post fino all'Epifania.`,
+Seguiamo i social di ristoranti e locali del territorio: guarda la nostra gestione social a [Castellaneta](/gestione-social-castellaneta), a [Mottola](/gestione-social-mottola) e a [Taranto](/gestione-social-taranto). Se vuoi una mano per le feste, [scrivici adesso](/contatti?servizio=gestione-social): entro 24 ore ti diciamo come impostare il calendario dei post fino all'Epifania.`,
   },
 ];
