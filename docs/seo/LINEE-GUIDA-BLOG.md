@@ -310,6 +310,7 @@ nuovo, ma non modifica questo file.
   - *social media per ottica* → `social-negozi-ottica-provincia-taranto`;
   - *agenzia o freelance social media* → `agenzia-o-freelance-social-attivita-locale`.
   - Le sezioni "come scegliere" e "freelance" di `gestione-social-attivita-locale-cosa-include` e `quanto-costa-social-media-manager-puglia` sono state accorciate e rimandano a questo articolo: non scriverne un altro sullo stesso tema.
+- **Gestione Social, 04/12:** *social ristorante natale* → `social-ristoranti-natale-capodanno-taranto`. Stagionale: da aggiornare a novembre 2027.
 - **Novità:** *core update google novembre 2026* → `google-novembre-2026-core-update-scheda-attivita-locale`.
 
 **Coppie da tenere distinte** (argomenti vicini: ognuna ha il suo intento, non
