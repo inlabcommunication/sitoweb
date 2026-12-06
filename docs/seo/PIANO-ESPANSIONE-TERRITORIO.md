@@ -39,6 +39,8 @@
 
 - **Lotto 9 (30/11), agenzia + gestione social:** Ugento, Casarano, Leverano (LE); San Vito dei Normanni (BR); Mola di Bari, Ruvo di Puglia, Modugno (BA); Canosa di Puglia (BAT); Melfi, Venosa (PZ). Il lotto 8 era indicizzato 16/20 dopo una settimana.
 
+- **Lotto 10 (07/12), agenzia + gestione social:** Carosino (TA); Porto Cesareo, Squinzano (LE); Cellino San Marco (BR); Casamassima, Terlizzi, Noicattaro (BA); Margherita di Savoia (BAT); Rionero in Vulture (PZ); Miglionico (MT). Il lotto 9 era indicizzato 20/20 dopo una settimana.
+
 ## Cosa controllo ogni lunedì
 - Pagine indicizzate dei lotti precedenti, impressioni e query "{servizio} {paese}" in Search Console.
 - **Se un lotto non viene indicizzato:**
