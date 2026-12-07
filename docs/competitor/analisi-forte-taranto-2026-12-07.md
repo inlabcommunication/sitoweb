@@ -1,4 +1,4 @@
-# Analisi forte: chi ci batte su Taranto — 07/12/2026 (prima versione)
+# Analisi forte: chi ci batte su Taranto — 07/12/2026 (versione finale, con i dati Google)
 
 **Richiesta:** Direttore, per l'analisi forte voluta da Nicola (obiettivo 5 contatti al mese). Consegna entro l'11/12.
 **Ricerche:**
@@ -19,6 +19,23 @@
 Nella versione finale le due cose restano separate:
 - **posizione su Google:** solo da screenshot di Nicola o SerpApi della SEO;
 - **DuckDuckGo:** solo come indizio su chi sono i concorrenti e cosa mostrano le loro pagine.
+
+## 0. Posizioni su Google (fonte: SerpApi della SEO, Google Italia, località Taranto, 07/12/2026)
+
+Dati grezzi: `docs/seo/analisi/2026-12-07-serp-taranto-castellaneta.md`, branch SEO. Impressioni da Search Console, 07/11-05/12. [VERIFICATO]
+
+| Ricerca | Riquadro con la mappa (voto, recensioni) | Primi 3 organici | InLab su Google |
+|---|---|---|---|
+| agenzia di comunicazione taranto | Creative Space 5★ (3); Furlanut 5★ (12); N-Quadro 4,9★ (63) | imprenditoridisuccesso.it, Brain Computing (pagina in serie, Roma), up3up (pagina "agenzia a Taranto") | **non nei primi 10**; Search Console: posizione 21, 1 impressione in 28 giorni |
+| gestione social taranto | nessuna mappa | Brain Computing, Mediabrand (.srl), Addlance (elenco) | **non nei primi 9**. Nei risultati anche corsi e offerte di lavoro |
+| social media manager taranto | nessuna mappa | Indeed (lavoro), Mediabrand (.srl), Brain Computing | **non nei primi 9**. Metà dei risultati sono lavoro, corsi ed elenchi |
+| agenzia di comunicazione castellaneta | Vyon 4,5★ (6); **InLab 5★ (10)**; Uè Studio 4,9★ (14) | Vyon (home), Vyon (Facebook), Vyon (contatti) | **2° nella mappa**; home InLab **6ª** negli organici |
+
+**Cosa dicono i dati di Google [VERIFICATO]:**
+- **La scheda Google di InLab esiste e funziona.** Nella sua città InLab è nel riquadro con la mappa con 5★ e 10 recensioni, tra Vyon (6) e Uè Studio (14).
+- **Su Taranto non conta il numero di recensioni**, ma la sede in città: Creative Space entra nella mappa con 3 recensioni.
+- **Le ricerche "gestione social taranto" e "social media manager taranto" hanno poca domanda commerciale:** metà dei risultati sono lavoro e corsi, e InLab non ha impressioni registrate. La SEO le considera non prioritarie, e i dati le danno ragione.
+- **Su Google, per Taranto vincono le pagine in serie:** Brain Computing (Roma) e Mediabrand .srl sono nei primi 3 in tutte e 3 le ricerche.
 
 ## 1. Chi c'è nei primi 3 su DuckDuckGo (solo un indizio, non la classifica di Google)
 
@@ -66,9 +83,13 @@ Le modifiche al sito spettano a SEO, Direttore e Sito Inlab. Qui solo proposte.
    - [SUPPOSTO] Su questa ricerca serve tempo e autorevolezza: link da siti locali e citazioni. È la ricerca più difficile, da non usare come primo obiettivo per arrivare a 5 contatti al mese.
 6. **Contesto dei dati di Nicola** (le ricerche arrivano soprattutto con i nomi dei clienti, la home porta metà dei clic): coerente con quanto visto. Oggi chi ci trova ci conosce già. Le pagine con prove (numeri e recensioni) sono il modo per convertire anche chi non ci conosce.
 
-## Da completare entro l'11/12
+## Conclusione per l'obiettivo dei 5 contatti al mese
 
-- **Da Nicola:** 3 screenshot di Google fatti dal telefono a Taranto, uno per ricerca, con il riquadro della mappa visibile (nomi, voti, numero di recensioni). Servono a confermare i primi 3 su Google e a riempire la colonna delle schede Google.
+[IPOTESI basata sui dati sopra]
+- La strada più corta passa dalla **scheda Google** e da **Castellaneta e dintorni**, dove InLab è già nella mappa, più che da Taranto.
+- Su Taranto la mappa premia chi ha la sede in città, e gli organici sono occupati da pagine in serie di agenzie nazionali.
+- **Leva principale indicata dalla SEO:** più recensioni vere. Uè Studio ne ha 14, InLab 10.
+- Le prove (casi, numeri autorizzati) rendono di più sulla scheda Google e su /clienti che su /gestione-social-taranto.
 
 ## Le tre righe fisse
 
