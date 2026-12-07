@@ -1338,6 +1338,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per cantine, masserie e attività di Cellino San Marco: vino, ospitalità e campagna raccontati bene." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 07/12, lotto 10 (agenzia + gestione social)
+    name: "Casamassima", provincia: "provincia di Bari",
+    contesto: "Il centro storico di Casamassima ha molte facciate dipinte di azzurro, che gli hanno dato il soprannome di paese azzurro. Il paese è a sud-est di Bari, vicino alle principali strade per il capoluogo.",
+    settori: ["negozi e commercio", "ristoranti e locali", "servizi e studi professionali"],
+    faq: { q: "Le campagne possono raggiungere anche chi abita a Bari?", a: "Sì: scegliamo zona e raggio in base a dove abitano i tuoi clienti." },
+    description: "Agenzia di comunicazione a Casamassima: social, foto, video, siti e campagne per negozi, ristoranti e attività del paese azzurro. Preventivo gratuito.",
+    intro: "Casamassima è conosciuta come il paese azzurro, per il colore del suo centro storico. Seguiamo social, foto, video, sponsorizzate e siti per negozi, ristoranti e attività, da Castellaneta.",
+    focus: { titolo: "Un centro storico da fotografare", testo: "Un paese con un'immagine così riconoscibile è un vantaggio per chi ci lavora. Per negozi e ristoranti usiamo il centro azzurro nei contenuti, curiamo la scheda Google e facciamo campagne su chi abita tra Casamassima e Bari." },
+    servizi: { 'gestione-social': "Social per negozi, ristoranti e attività di Casamassima: il paese azzurro raccontato con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
