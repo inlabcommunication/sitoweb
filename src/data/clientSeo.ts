@@ -15,7 +15,7 @@ export const CLIENT_SEO: Record<string, { label: string; title: string }> = {
   'sottoscala': { label: 'Gestione social a Mottola', title: 'Gestione social a Mottola: Sottoscala | InLab' },
   'villa-natia': { label: 'Foto e video a Mottola', title: 'Foto e video a Mottola: Villa Natia | InLab' },
   'studio-ventimiglia-solution': { label: 'Video immobiliari a Castellaneta', title: 'Video immobiliari a Castellaneta: Studio Ventimiglia' },
-  'ottica-occhiblu': { label: 'Video e social a Castellaneta', title: 'Video e social a Castellaneta: Ottica Occhi Blu' },
+  'ottica-occhiblu': { label: 'Video e social a Castellaneta', title: 'Ottica Occhi Blu, Castellaneta: video e social | InLab' },
   'olio-vanessa': { label: 'Gestione social a Castellaneta', title: 'Gestione social a Castellaneta: Olio Vanessa | InLab' },
   'casa28': { label: 'Food photography a Castellaneta', title: 'Food photography a Castellaneta: Casa28 | InLab' },
   'match-point': { label: 'Foto e video a Castellaneta', title: 'Foto e video a Castellaneta: Match Point | InLab' },
