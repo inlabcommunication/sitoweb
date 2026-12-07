@@ -1314,6 +1314,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per lidi, hotel e ristoranti di Porto Cesareo: il mare raccontato per chi sta scegliendo dove andare." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 07/12, lotto 10 (agenzia + gestione social)
+    name: "Squinzano", provincia: "provincia di Lecce",
+    contesto: "Squinzano dà il nome a un vino DOC, prodotto nelle campagne intorno al paese. È a pochi chilometri da Lecce e dalla costa adriatica.",
+    settori: ["cantine", "aziende agricole e frantoi", "negozi e attività del paese"],
+    faq: { q: "Fate foto per etichette e cataloghi?", a: "Sì: foto di prodotto per etichette, cataloghi, sito e social, con riprese in cantina e in vigna." },
+    description: "Agenzia di comunicazione a Squinzano: social, foto, video e siti per cantine, aziende agricole e attività del nord Salento. Preventivo gratuito.",
+    intro: "Squinzano è nel nord Salento, tra Lecce e Brindisi, in una terra di vigneti con un vino che porta il suo nome. Seguiamo social, foto, video, sponsorizzate e siti per cantine, aziende e attività, da Castellaneta.",
+    focus: { titolo: "Un nome che è già un marchio", testo: "Quando il nome del paese è anche quello del vino, ogni cantina ha un vantaggio da usare. Lo trasformiamo in contenuti: vigne, cantina e persone in foto e video, social costanti e campagne per vendere direttamente." },
+    servizi: { 'gestione-social': "Social per cantine, aziende agricole e attività di Squinzano: vino e territorio raccontati con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
