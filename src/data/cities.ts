@@ -1290,6 +1290,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per cantine, strutture e ristoranti di Venosa: storia e vino raccontati con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 07/12, lotto 10 (agenzia + gestione social)
+    name: "Carosino", provincia: "provincia di Taranto",
+    contesto: "Carosino fa parte della zona di produzione del Primitivo di Manduria, con vigneti e cantine tutto intorno al paese. La vicinanza a Taranto porta ogni giorno persone e clienti dalla città.",
+    settori: ["cantine e aziende vinicole", "aziende agricole", "negozi e attività del paese"],
+    faq: { q: "Potete seguire anche la vendita del vino online?", a: "Sì: sito o e-commerce, foto delle bottiglie, social e campagne per clienti in Italia e all'estero." },
+    description: "Agenzia di comunicazione a Carosino: social, foto, video e siti per cantine, aziende agricole e attività del paese. Preventivo gratuito.",
+    intro: "Carosino è a pochi chilometri da Taranto, in mezzo ai vigneti del Primitivo. Seguiamo social, foto, video, sponsorizzate e siti per cantine, aziende agricole e attività, da Castellaneta.",
+    focus: { titolo: "Il vino come porta d'ingresso", testo: "Chi compra una bottiglia di Primitivo vuole conoscere chi la produce. Per cantine e aziende di Carosino raccontiamo vigne, vendemmia e persone con foto e video veri, social costanti e un sito che vende anche fuori dalla Puglia." },
+    servizi: { 'gestione-social': "Social per cantine, aziende agricole e attività di Carosino: il Primitivo e chi lo produce raccontati con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
