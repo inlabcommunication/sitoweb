@@ -37,7 +37,7 @@ Siti letti il 07/12.
 | Luigi Massaro (Taranto) | sì | Nessuna novità dal controllo delle 01:10 |
 | KaleidoscopioLab (**Ginosa**) | sì | Home "Agenzia di comunicazione a Ginosa (TA)", "Tutta la comunicazione. Un solo partner." È un concorrente vicinissimo, da seguire |
 | Extra-web | sì | **È un'agenzia di Parma** (title della home "Web Agency Parma…"): la sua pagina "Agenzia Social Taranto" è una **pagina in serie**. Lo correggo nell'analisi forte |
-| **uè studio (Castellaneta) — NUOVO** | sì | "Comunicazione, foto, video e siti a Castellaneta". Servizi: siti, branding, foto, video, social, software, "tutto fatto in casa". Progetti con descrizione (ristorazione, pizzeria, hospitality). Contatti: solo un form. Gli stessi servizi di InLab, nella stessa città |
+| **uè studio — NUOVO** | sì | [VERIFICATO, sito uestudio.it, 07/12] Sede dichiarata nel title: Castellaneta ("comunicazione, foto, video e siti a Castellaneta"). Servizi dichiarati: siti web, branding, foto, video, social, software. Progetti in home: ristorazione, pizzeria, hospitality. Contatti: solo form. Recensioni: nessuna visibile sul sito; scheda Google non verificata |
 
 ## 3. Opportunità per la SEO
 
@@ -53,12 +53,12 @@ Priorità a ciò che porta contatti, non a nuovi paesi.
 
 Nessuno oggi. Il primo è il 14/12 (Leuca, Maruggio). Il test del title si rimisura il 21-28/12, dopo aver chiesto alla SEO se le pagine sono state riscansionate.
 
-## 5. Da segnalare
+## 5. Lotto 10 (chiarito dal Direttore, 07/12)
 
-Nel branch della SEO c'è `docs/seo/brief/2026-12-07-lotto-10.md` (10 paesi nuovi, datato oggi), mentre Nicola ha fermato le nuove pagine paese per un mese. Non lo aggiungo al gruppo fisso finché il Direttore non chiarisce.
+Il lotto 10 è andato online il 07/12 alle 00:16, prima della decisione di Nicola di fermare le pagine paese. Nessun lotto nuovo fino a circa il 07/01/2027. Il lotto 10 non entra nel gruppo fisso e non va rimisurato.
 
 ## Le tre righe fisse
 
-- **Cosa ho imparato:** a Castellaneta è nato un concorrente diretto con gli stessi servizi (uè studio), e Forte & Chiaro ha cambiato title verso "siti e grafica". Il quadro locale cambia in due mesi, quindi il controllo mensile serve.
+- **Cosa ho imparato:** a Castellaneta compare un'agenzia nuova (uè studio) che dichiara social, foto, video, siti, branding e software, e Forte & Chiaro ha cambiato title verso "siti e grafica". Il quadro locale cambia in due mesi, quindi il controllo mensile serve.
 - **Cosa cambio da ora:** prima di classificare un concorrente "del posto" controllo il title della sua home. Extra-web sembrava di Taranto ed è di Parma.
 - **Cosa insegno a un collega (SEO):** per "agenzia di comunicazione castellaneta" esce la nostra pagina Castellaneta Marina. Conviene verificare su Google quale pagina InLab compare per la città della sede.
