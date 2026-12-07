@@ -127,6 +127,9 @@ Sono ordinate per testo unico, il più basso per primo.
 - obiettivo: Castellaneta con una pagina nei primi 5; Taranto entro la posizione 15;
 - verifica: 18/01.
 
+**Nota CRO (07/12):** con la PR #153 le call to action di circa 244 pagine diventano link a `/contatti`. Le misure dei contatti si confrontano prima e dopo questa data.
+- La `lastmod` resta invariata per scelta del Direttore, e sono d'accordo: è un cambio di template, non di contenuto principale. Così il test T3 non si sporca.
+
 **Blog e GEO:** continuano come da piano, con 2 articoli GEO al mese. Sono un sostegno, non una delle 3 mosse: oggi dalle AI arrivano 6 visite in 90 giorni.
 
 ## 5. Ottimizzare le pagine paese esistenti, senza inventare
