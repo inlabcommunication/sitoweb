@@ -31,6 +31,9 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
 - **La SEO ha SerpApi, cioè i risultati veri di Google.** Per le posizioni su Google lo chiedo a lei, invece di affidarmi solo all'ordine di DuckDuckGo.
 - **Su Google contano i dati della SEO:** 88 pagine gestione social senza clienti hanno fatto 0 clic in 90 giorni, e Nicola ha fermato le nuove pagine paese per un mese. Le mie analisi devono servire alle pagine che portano contatti (home, Taranto, clienti), non a coprire più paesi.
 
+- **Errore: ho scritto "InLab 2°" come se fosse una posizione vera.** Era l'ordine di DuckDuckGo per «gestione social taranto»; su Google (SerpApi, 06/12) InLab è fuori dai primi 10. DuckDuckGo e Google possono dare risultati molto diversi.
+  - **Regola:** non scrivo mai "posizione" senza indicare il motore. Le posizioni su Google le prendo solo da SerpApi della SEO o da screenshot. DuckDuckGo serve solo a scoprire i concorrenti e leggere le loro pagine.
+
 ## Esiti da rimisurare
 
 | Data proposta | Opportunità | Obiettivo misurabile | Quando rimisurare | Esito |

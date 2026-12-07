@@ -12,14 +12,22 @@
 - Fino ad allora **voti e recensioni delle schede Google sono "non verificati"**.
 - **Velocità:** non misurata. Per il confronto si può chiedere all'Addetto performance.
 
-## 1. Chi c'è nei primi 3
+## Avvertenza (correzione del 07/12, dopo la nota del Direttore)
 
-Esclusi offerte di lavoro ed enti pubblici. Ordine di DuckDuckGo [VERIFICATO, 07/12].
+**L'ordine di DuckDuckGo NON è la posizione su Google.** Per «gestione social taranto» DuckDuckGo mette InLab 2°, ma **su Google Italia, località Taranto, InLab è fuori dai primi 10** (SerpApi della SEO, 06/12).
+
+Nella versione finale le due cose restano separate:
+- **posizione su Google:** solo da screenshot di Nicola o SerpApi della SEO;
+- **DuckDuckGo:** solo come indizio su chi sono i concorrenti e cosa mostrano le loro pagine.
+
+## 1. Chi c'è nei primi 3 su DuckDuckGo (solo un indizio, non la classifica di Google)
+
+Esclusi offerte di lavoro ed enti pubblici. Ordine di DuckDuckGo [VERIFICATO su DuckDuckGo, 07/12]. Le posizioni su Google arriveranno da screenshot o SerpApi.
 
 | Ricerca | 1° | 2° | 3° | InLab |
 |---|---|---|---|---|
 | agenzia di comunicazione taranto | Saphìra Communication (home) | Rocket Comunicazione (pagina "agenzia di comunicazione Taranto") | Epops (Grottaglie) | **non nei primi 10**. Dopo: Vyon (4° e 5°), Furlanut, Creative Space, Digitall, 19 KM |
-| gestione social taranto | KaleidoscopioLab (studio di **Ginosa**) | **InLab** (/gestione-social-taranto) | Extra-web | 2° tra le attività (4° assoluto, dopo 2 pagine del Comune) |
+| gestione social taranto | KaleidoscopioLab (studio di **Ginosa**) | **InLab** (/gestione-social-taranto) | Extra-web | DuckDuckGo: 2° tra le attività. **Google (SerpApi SEO, 06/12): fuori dai primi 10** |
 | social media manager taranto | Luigi Massaro (freelance di Taranto) | Cristian Iovino (pagina in serie) | Brain Computing (Roma, pagina in serie) | **non nei primi 10** |
 
 ## 2. Cosa hanno più di noi
@@ -46,9 +54,10 @@ Le modifiche al sito spettano a SEO, Direttore e Sito Inlab. Qui solo proposte.
 
 1. **Numeri per ogni lavoro, come Luigi Massaro.** È il concorrente più simile a InLab (contenuti video a Taranto) e mostra le visualizzazioni organiche di ogni reel.
    - InLab ha già numeri aggregati (3,2M visualizzazioni, record di 840K su un video).
+   - **Condizione (Direttore, 07/12):** serve l'autorizzazione di Nicola cliente per cliente.
    - **Proposta:** nella pagina /gestione-social-taranto e in /clienti, i reel migliori con le visualizzazioni, solo quelli che Nicola autorizza.
-   - **Misura:** posizione per "gestione social taranto" (oggi 2°) e "social media manager taranto" (oggi assente). Rimisura dopo 3 settimane dalla pubblicazione.
-2. **Recensioni Google visibili in pagina, come Extra-web e Brain.** Appena la scheda Google ha recensioni, metterle come testo statico (richiesta S3, già approvata dal Direttore il 03/10).
+   - **Misura:** posizione su Google (SerpApi) per "gestione social taranto" (06/12: fuori dai primi 10) e "social media manager taranto" (oggi assente). Rimisura dopo 3 settimane dalla pubblicazione.
+2. **Recensioni Google visibili in pagina, come Extra-web e Brain** (solo recensioni vere, con il permesso di chi le ha scritte). Appena la scheda Google ha recensioni, metterle come testo statico (richiesta S3, già approvata dal Direttore il 03/10).
    - **Misura:** numero di recensioni sulla scheda e contatti dal sito, dai dati GA4 della SEO.
 3. **Le parole della ricerca nel title.** Chi è 1° su "social media manager taranto" ha quelle parole esatte nel title; InLab non ce le ha in nessuna pagina su Taranto. È lo stesso schema visto nel lotto 8 (test già proposto alla SEO il 30/11).
    - **Misura:** InLab nei primi 10 per "social media manager taranto".
