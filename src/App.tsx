@@ -2241,7 +2241,7 @@ const PageCasiStudio = () => {
       <ClientsWall showHeader={false} onClientClick={(id) => go(`/cliente/${id}`)} />
       <CaseStudiesSection onCaseClick={(id) => go("/casi-studio/" + id)} />
       <OtherClients />
-      <FinalCTA onClick={() => go("/contatti")} />
+      <FinalCTA href="/contatti" onClick={() => go("/contatti")} />
     </>
   );
 };
