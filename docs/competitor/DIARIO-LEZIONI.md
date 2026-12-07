@@ -26,12 +26,17 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
   - **Regola:** al massimo 10 ricerche per giro, pausa di 6 secondi, e le ricerche vuote si dichiarano senza insistere.
 - **Le parole del title contano.** InLab è nei primi 2 per "agenzia di comunicazione {paese}" in 5 paesi su 8, ma su "social media manager {paese}" compare in 2 su 9. Iovino, che ha quelle parole esatte nel title, è nei primi 3 in tutte e 9.
 
+## 07/12/2026
+
+- **La SEO ha SerpApi, cioè i risultati veri di Google.** Per le posizioni su Google lo chiedo a lei, invece di affidarmi solo all'ordine di DuckDuckGo.
+- **Su Google contano i dati della SEO:** 88 pagine gestione social senza clienti hanno fatto 0 clic in 90 giorni, e Nicola ha fermato le nuove pagine paese per un mese. Le mie analisi devono servire alle pagine che portano contatti (home, Taranto, clienti), non a coprire più paesi.
+
 ## Esiti da rimisurare
 
 | Data proposta | Opportunità | Obiettivo misurabile | Quando rimisurare | Esito |
 |---|---|---|---|---|
 | 03/10 | Pagina /dove-lavoriamo con la mappa dei clienti | Pagina indicizzata; compare nei risultati per "agenzia comunicazione provincia di Taranto" | 2-4 settimane dopo la pubblicazione | 30/11: online e nella sitemap; ricerca rimasta vuota per il limite, rimisura il 07/12 |
 | 01/10 | Scheda Google Business Profile | InLab compare nel riquadro con la mappa per "agenzia di comunicazione Castellaneta" | dopo lo sblocco (verifica video) | da misurare |
-| 30/11 | Title delle pagine gestione social con "social media manager" (5 paesi del lotto 8) | Nei primi 10 in almeno 4 su 5 (partenza: 2 su 9) | 21-28/12 | da misurare |
-| 30/11 | Santa Maria di Leuca: controllo dell'indicizzazione | Nei primi 10 per "agenzia di comunicazione Santa Maria di Leuca" | 14/12 | da misurare |
-| 30/11 | San Marzano e Maruggio | Nei primi 3 per "agenzia di comunicazione {paese}" | 14/12 | da misurare |
+| 30/11 | Title delle pagine gestione social con "social media manager" (5 paesi del lotto 8) | Nei primi 10 in almeno 4 su 5 (partenza: 2 su 9) | 21-28/12 | Applicato dalla SEO il 30/11. Test: Tricase, Giovinazzo, Rutigliano, Maruggio, Irsina. Controllo: San Marzano, Oria, Bisceglie, Rotondella. Al 07/12 Google non ha ancora riletto le pagine: prima di rimisurare chiedere alla SEO se sono state riscansionate |
+| 30/11 | Santa Maria di Leuca: controllo dell'indicizzazione | Nei primi 10 per "agenzia di comunicazione Santa Maria di Leuca" | 14/12 | 07/12 (SEO): pagina agenzia indicizzata, gestione social non ancora |
+| 30/11 | San Marzano e Maruggio | Nei primi 3 per "agenzia di comunicazione {paese}" | Maruggio 14/12, San Marzano 28/12 | 07/12 (SEO): Maruggio indicizzata ma non nei primi 13 su Google (SerpApi, 06/12); San Marzano non ancora nota a Google |
