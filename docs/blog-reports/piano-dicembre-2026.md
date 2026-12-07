@@ -134,3 +134,26 @@ La SEO propone anche **"Cosa include la gestione social: cosa chiedere prima di 
 - un title con "cosa chiedere prima di firmare";
 - un elenco di domande per il contratto;
 - l'invito finale verso `/contatti?servizio=gestione-social`.
+
+## Modifiche del 07/12 (analisi SEO di Search Console e GA4, 90 giorni)
+
+Fonte: `docs/seo/analisi/2026-12-07-analisi-argomenti-e-parole-chiave.md`, sezione 2 (branch della SEO, commit 08fb642).
+
+**Cosa dicono i dati:**
+- il tema più cercato sono reel e contenuti (648 impressioni);
+- il CTR più alto va ai titoli che promettono una cosa concreta da fare: instagram-su-google al 10%, rebranding al 5%;
+- le novità legali fanno picchi brevi e non portano clienti locali;
+- le schede cliente sono le pagine più viste del sito.
+
+**Cosa cambia nel calendario:**
+1. **Martedì 15/12, se il giro non trova novità A o B:** esce "Reel per officine e autoricambi: idee da girare in provincia di Taranto" al posto di "Quanto costa un video promozionale", che passa a gennaio.
+   - Era già in lista per gennaio ("social per officine e ricambi") e ora prende il taglio del formato.
+   - Esempi: [Nunzio Putignano](/cliente/nunzio-putignano) e DIRAM, solo con le parole delle loro schede.
+   - **Rischio di sovrapposizione:** `idee-reel-ristoranti` e `reel-o-post` hanno già reel di Putignano. Il nuovo articolo parla solo di cosa girare in un'officina, va controllato con `blog_tools.py controlla` (sotto il 5%) e i due articoli esistenti linkano qui.
+2. **Gennaio: "Reel per pasticcerie e gelaterie: idee da girare".**
+   - **Rischio di sovrapposizione:** `social-pasticcerie-gelaterie-provincia-taranto` (25/11) ha già la sezione "Cosa mostrare: il laboratorio vale più della vetrina". Il nuovo articolo è un elenco di idee di reel per stagione e ricorrenza; quella sezione si accorcia e rimanda qui. Se la somiglianza resta sopra il 5%, si fa invece un aggiornamento dell'articolo del 25/11.
+3. **"Come far trovare il tuo profilo Instagram su Google Maps e nella Scheda Google":** il tema è troppo vicino a `instagram-su-google-seo-profilo`, quindi **non è un articolo nuovo**. Diventa l'aggiornamento di gennaio di quell'articolo, già in piano, con un title che promette la cosa da fare.
+4. **Ogni articolo linka almeno una scheda cliente pertinente** (§12, punto 3). Lo controllo prima di ogni pubblicazione.
+5. **Novità legali: al massimo 1 al mese.** A dicembre è l'articolo sui dentisti dell'11/12 (legge 145/2018). Le novità delle piattaforme (Google, Meta, TikTok) restano a 1 a settimana, come ha chiesto il Direttore il 24/11, sempre con il taglio locale.
+
+Gli aggiornamenti dell'11/12 (`sponsorizzate-instagram-attivita-locali` e `servizio-fotografico-ristoranti`) sono confermati dai dati.
