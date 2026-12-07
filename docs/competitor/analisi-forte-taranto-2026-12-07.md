@@ -37,7 +37,7 @@ Dati dalle loro pagine, lette il 07/12 [VERIFICATO salvo diversa indicazione].
 | Concorrente | Prove e fiducia | Contenuto della pagina | Contatti |
 |---|---|---|---|
 | **Luigi Massaro** | **Case study con numeri per ogni video** ("Refan · il parcheggio 86,2K visualizzazioni in organico", "Olindo 49,3K"…). Elenco "Con chi ho lavorato", con indirizzo dei clienti e **link alle loro recensioni su Google** | 1.327 parole, title con le parole esatte "Social Media Manager e Videomaker a Taranto" | form |
-| **Extra-web** | **Recensioni Google in pagina** (widget Trustindex, con nome e testo), sezione "casi studio" | 2.357 parole | WhatsApp (wa.me), telefono, form "richiesta gratuita" |
+| **Extra-web** (correzione 07/12: è un'**agenzia di Parma**, la sua pagina Taranto è in serie) | **Recensioni Google in pagina** (widget Trustindex, con nome e testo), sezione "casi studio" | 2.357 parole | WhatsApp (wa.me), telefono, form "richiesta gratuita" |
 | **Brain Computing** | Testimonianze con nome e data (per esempio "Nunzio G., 2 aprile 2026"), Google Partner, "+25 anni" | 2.985 parole, FAQ | form |
 | **Cristian Iovino** | Voto "4.7" in pagina (fonte non indicata) [SUPPOSTO: recensioni] | 1.080 parole, title esatto | WhatsApp, form; prezzo esposto (497 € l'ora) |
 | **KaleidoscopioLab** | Studio di Ginosa, cioè vicino a noi; "05 brand" | 1.540 parole, H1 "Gestione social a Taranto" | WhatsApp, telefono, form |
