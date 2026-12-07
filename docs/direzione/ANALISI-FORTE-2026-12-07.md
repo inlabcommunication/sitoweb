@@ -18,7 +18,7 @@
 | Analista (sola lettura) | Modulo, chatbot e WhatsApp funzionano da mobile? Gli eventi GA4 partono davvero (con consenso)? Errori, pagine rotte? | sua segnalazione |
 | Sito Inlab | Link rotti/404, dati strutturati, link interni verso /contatti da schede cliente e /clienti, verifica tecnica degli eventi GA4; proposte, non modifiche, finché il Direttore non valuta | messaggio al Direttore |
 | Blog | Articoli che portano a una scheda cliente e a un contatto, sugli argomenti che attirano (dati SEO) | suo piano |
-| Nicola | In GA4 segnare `generate_lead` e `social_click` come eventi chiave (2 minuti); richieste di indicizzazione a mano | — |
+| Nicola | In GA4 segnare come evento chiave SOLO `generate_lead` (non `social_click`: conta anche i link dei clienti, vedi resoconto 07/12); togliere in GA4 la spunta sulle modifiche di pagina in base alla cronologia (page_view doppio); richieste di indicizzazione a mano | — |
 
 ## Regole per tutti
 - Ogni compito: **misura prima, obiettivo, data di ricontrollo**. Dati, non opinioni.

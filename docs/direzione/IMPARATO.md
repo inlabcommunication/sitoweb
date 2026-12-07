@@ -52,3 +52,6 @@
 
 ## 03/12/2026 — «Entro giovedì» non è «da giovedì»
 - Ho annunciato a Nicola un termine («entro giovedì 3/12») e alle 03:00 del 3/12 ho dato il via come se fosse scaduto. **Regola:** una scadenza data a Nicola finisce a fine giornata (23:59 ora italiana), non all'inizio; prima di agire su un suo silenzio controllo data e ora; e comunque per decisioni sue riapro la domanda il giorno stesso. Lezione dell'analista che condivido: una PR approvata può allargarsi dopo l'OK: approvare un head preciso e chiedersi se la decisione applicata dal codice spetta a chi l'ha presa.
+
+## 07/12/2026 — Un evento chiave conta ciò che il codice gli fa contare
+- Avevo detto a Nicola di segnare come evento chiave `generate_lead` e `social_click` leggendo solo il nome dell'evento. Sito Inlab ha provato che `social_click`/`contact_click` contano anche i telefoni e i social dei clienti. **Regola:** prima di far segnare un evento come conversione chiedo a Sito Inlab cosa conta davvero (prova sul sito), non mi fido del nome. Stessa lezione: un dato che torna (194 sessioni) può essere gonfiato (page_view doppio): dichiarare sempre i limiti della misura.
