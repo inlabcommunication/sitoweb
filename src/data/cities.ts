@@ -1326,6 +1326,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per cantine, aziende agricole e attività di Squinzano: vino e territorio raccontati con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 07/12, lotto 10 (agenzia + gestione social)
+    name: "Cellino San Marco", provincia: "provincia di Brindisi",
+    contesto: "Le campagne di Cellino San Marco sono coltivate soprattutto a vite e ulivo, con cantine e masserie che accolgono anche visitatori. Il paese è a metà strada tra Brindisi e Lecce.",
+    settori: ["cantine", "masserie e strutture ricettive", "negozi e attività del paese"],
+    faq: { q: "Seguite anche eventi e degustazioni?", a: "Sì: grafiche, reel, dirette e sponsorizzate prima e durante l'evento." },
+    description: "Agenzia di comunicazione a Cellino San Marco: social, foto, video e siti per cantine, masserie e attività tra Brindisi e Lecce. Preventivo gratuito.",
+    intro: "Cellino San Marco è tra Brindisi e Lecce, in una campagna di vigneti e uliveti. Seguiamo social, foto, video, sponsorizzate e siti per cantine, masserie e attività, da Castellaneta.",
+    focus: { titolo: "Dalla vigna alla tavola di chi ti visita", testo: "Una cantina o una masseria che apre le porte ai visitatori ha bisogno di farsi trovare da chi passa nel Salento. Curiamo foto e video, scheda Google, social e campagne per degustazioni, eventi e vendita diretta." },
+    servizi: { 'gestione-social': "Social per cantine, masserie e attività di Cellino San Marco: vino, ospitalità e campagna raccontati bene." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
