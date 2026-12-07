@@ -476,7 +476,7 @@ const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progett
           <div style={{position:"relative",zIndex:1}}>
             <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2.5rem,5vw,5rem)",lineHeight:.9,marginBottom:"1rem"}}>{title}</h2>
             <p style={{fontSize:16,color:"var(--m)",marginBottom:"2rem"}}>{sub}</p>
-            <button className="btn btn-p" style={{fontSize:13,padding:"16px 36px"}} onClick={()=>go(to)}>{btn} <ArrowRight size={15}/></button>
+            <a href={to} className="btn btn-p" style={{fontSize:13,padding:"16px 36px"}} onClick={linkClick(()=>go(to))}>{btn} <ArrowRight size={15}/></a>
           </div>
         </div>
       </div>
