@@ -34,7 +34,7 @@ La pagina parla già di siti web (intro, focus "Un sito che lavora per te") e ha
 ## Per Nicola, fuori dal codice
 1. **GA4, 2 minuti:**
    - Amministrazione → Eventi;
-   - segna come "evento chiave" `generate_lead`, che vale sia per il modulo sia per il chatbot (parametro `method`), e `social_click`.
+   - segna come "evento chiave" SOLO `generate_lead`, che vale sia per il modulo sia per il chatbot. `social_click` no: oggi conta anche i link ai social dei clienti (correzione di Sito Inlab in arrivo).
    - Oggi GA4 non conta nessuna conversione.
 2. **Dashboard, scheda Pizzeria Hermitage, descrizione.**
    - **Oggi:** "Pizzeria di Laterza: abbiamo realizzato i video come professionisti esterni".

@@ -101,7 +101,8 @@ Sono i dati di Search Console per articolo, in 90 giorni.
 82 clic da Google e 194 sessioni in GA4 in 90 giorni hanno portato **1 modulo e 2 chat aperte**. L'obiettivo di Nicola è 5 richieste al mese.
 
 **Prima di cambiare pagine per convertire, serve misurare bene:**
-1. **GA4 → Amministrazione → Eventi:** segnare come "evento chiave" `generate_lead` (modulo e chatbot) e `social_click`. È un'operazione di Nicola, 2 minuti, nessun rischio.
+1. **GA4 → Amministrazione → Eventi:** segnare come "evento chiave" SOLO `generate_lead` (modulo e chatbot). `social_click` e `contact_click` contano anche i link dei clienti, quindi non sono contatti nostri finché Sito Inlab non li corregge.
+   - **Limite dei dati:** in GA4 la visualizzazione di pagina risulta doppia a ogni cambio di pagina interno (verifica di Sito Inlab). Le visualizzazioni della sezione 1 sono quindi gonfiate per le pagine raggiunte navigando nel sito; le proporzioni tra pagine restano indicative. È un'operazione di Nicola, 2 minuti, nessun rischio.
 2. **Analisi del percorso** (CRO, documento 6 del mandato), con il team:
    - le pagine più viste sono `/clienti` e le schede cliente;
    - va verificato con dati e prove se da lì si arriva facilmente al contatto.

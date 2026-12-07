@@ -109,7 +109,7 @@ Sono ordinate per testo unico, il più basso per primo.
 3. **CRO, con Sito Inlab:** quanti tocchi servono da mobile per arrivare dalla scheda cliente al modulo, e se in fondo alla scheda c'è un contatto diretto (WhatsApp o telefono). L'analisi del percorso è nel documento del 14/12.
 
 **Misura:**
-- prima: 7 clic in 90 giorni sulle schede cliente; contatti partiti da una scheda: non misurabili, perché in GA4 non ci sono eventi chiave;
+- prima: 7 clic in 90 giorni sulle schede cliente; contatti partiti da una scheda: non misurabili. In GA4 non ci sono eventi chiave, e `social_click`/`contact_click` contano anche i link dei clienti, quindi non sono contatti nostri. Da mobile, dalla scheda al modulo inviato servono 6 tocchi (2 per chiamare), dato di Sito Inlab;
 - obiettivo: almeno 10 clic sulle schede in 6 settimane, e i primi contatti misurati che partono da una scheda;
 - verifica: 18/01.
 
@@ -155,6 +155,33 @@ Si possono preparare pagine paese nuove **solo se, al controllo di inizio gennai
 4. almeno 1 richiesta di contatto arriva da una pagina paese, misurata con GA4 (evento chiave) o con il campo "Come ci hai conosciuto?".
 
 **Se anche una sola condizione non è soddisfatta, non si riparte.** Le pagine nuove eventuali si fanno solo in paesi dove c'è un cliente vero.
+
+## 6b. Precisazioni del Direttore (07/12)
+
+### Come si chiedono le recensioni
+- **Solo clienti veri**, a cui abbiamo fatto un lavoro.
+- **Mai:** compensi, sconti, scambi; recensioni scritte da noi; recensioni chieste solo a chi è contento escludendo gli altri. Sono vietate dalle norme di Google sui contenuti delle recensioni.
+- **Come:** un messaggio personale di Nicola o Ilaria, su WhatsApp o per email, con il link diretto alla recensione. Il link si trova nella Scheda Google, alla voce "Chiedi recensioni".
+- **Messaggio tipo**, da adattare ogni volta:
+  > "Ciao {nome}, grazie ancora per averci scelto per {lavoro fatto}. Se ti va, ci aiuterebbe molto una tua recensione su Google: bastano due righe su come ti sei trovato con noi. Ecco il link: {link}. Grazie, Nicola"
+- **Rispondere a ogni recensione** entro qualche giorno, con il nome della persona e il lavoro fatto. Niente risposte copiate.
+- **Dato nuovo (07/12):** nella mappa di Castellaneta è comparsa Uè Studio con 14 recensioni (4,9★); noi ne abbiamo 10. Vedi `analisi/2026-12-07-serp-taranto-castellaneta.md`.
+
+### R10: quali pagine tengono il blocco "lavori vicini" e cosa al suo posto
+- **Lo tengono così com'è:** le pagine dei 10 paesi con clienti (Castellaneta, Castellaneta Marina, Palagianello, Mottola, Palagiano, Laterza, Ginosa, Taranto, Massafra, Ferrara). Lì il blocco mostra lavori fatti nel paese.
+- **Pagine senza clienti, al posto dei 4 lavori uguali per i paesi vicini:**
+  - **1 lavoro vero** del comune con clienti più vicino, diverso da quello mostrato nella pagina più simile (vedi tabella §3);
+  - **1 frase vera generata dai dati**, per esempio: "Il nostro lavoro più vicino a {paese} è a {comune del cliente}: {nome del cliente}, {servizio}". Nome, comune e servizio vengono dalla scheda del cliente in dashboard, senza distanze o tempi non verificati.
+- Il resto della pagina (intro, contesto, focus, FAQ) è già scritto paese per paese e resta com'è.
+- Sito Inlab valuta il modo dopo la consegna di venerdì 11/12.
+
+### Le 88 pagine gestione social senza clienti: cosa fare se la regola non è soddisfatta al 18/01
+- **Nessuna azione prima del 18/01.**
+- **Se al 18/01 la regola di ripartenza non è soddisfatta,** le opzioni per Nicola, dalla più leggera, sono tre:
+  1. **Lasciarle così:** nessun rischio immediato, ma nessun valore (0 clic in 90 giorni).
+  2. **`noindex` sulle sole pagine gestione social senza clienti e senza impressioni negli ultimi 90 giorni.** Restano online e raggiungibili dal sito, ma escono dai risultati di Google. Riduce il numero di pagine simili che Google valuta. Le pagine agenzia degli stessi paesi restano indicizzate. Si può tornare indietro.
+  3. **Accorpamento:** le pagine gestione social di una provincia rimandano (redirect 301) alla pagina gestione social della città principale, per esempio Lecce o Bari. È più definitivo e va valutato con Sito Inlab.
+- **Il mio parere sui dati di oggi:** opzione 2, solo per le pagine che al 18/01 hanno ancora 0 impressioni in 90 giorni. La decisione è di Nicola.
 
 ## 7. Richieste per lo sviluppo
 Solo quelle necessarie:
