@@ -90,6 +90,8 @@ Tutti partono solo con il consenso ai cookie (`gaEvent` controlla `getConsent()`
 - `generate_lead` parte all'invio del modulo: OK;
 - `page_view` parte al consenso: OK.
 
+**Decisione del Direttore (07/12):** d1 sì; c sì (home invariata); b no; e ferma fino al CRO della SEO del 14/12; d2 la fa Nicola in GA4.
+
 **Problema 1 (alta):** `contact_click` e `social_click` contano anche i contatti **dei clienti**.
 - Sul sito ci sono **6 link `tel:` di clienti**, nelle schede DIRAM, Masseria Sacramento, Sottoscala, Studio Ricciardi, Sublime Tentazione e Villa Natia.
 - Ci sono anche **47 link social non InLab**, su 25 pagine (schede cliente, autori, articoli).
@@ -108,9 +110,14 @@ Tutti partono solo con il consenso ai cookie (`gaEvent` controlla `getConsent()`
 - Il sito manda la pagina vista a mano (`send_page_view: false` + `gaPageview` in `App.tsx:2480`). In più GA4 la manda da solo con la «misurazione avanzata → cambi di pagina in base alla cronologia del browser».
 - Le visualizzazioni di pagina sono quindi gonfiate dalla seconda pagina in poi; le sessioni no.
 
-**Proposta, senza codice:**
-- Nicola apre GA4 → Amministrazione → Stream di dati → Misurazione avanzata → Visualizzazioni di pagina → Impostazioni avanzate;
-- toglie la spunta a «Modifiche della pagina in base agli eventi della cronologia del browser».
+**Per Nicola, passo per passo (2 minuti, senza codice):**
+1. Apri Google Analytics (analytics.google.com) con l'account del sito.
+2. In basso a sinistra clicca l'ingranaggio **Amministrazione**.
+3. Nella colonna della proprietà apri **Raccolta e modifica dei dati → Stream di dati** e clicca lo stream del sito (www.inlab-communication.it).
+4. Nel riquadro **Misurazione avanzata** clicca l'ingranaggio a destra.
+5. Alla riga **Visualizzazioni di pagina** clicca **Mostra impostazioni avanzate**.
+6. Togli la spunta a **«Modifiche della pagina in base agli eventi della cronologia del browser»** e lascia tutto il resto com'è.
+7. Premi **Salva** in alto a destra e avvisa il Direttore.
 
 Rischio zero; lo verifico io dopo con la stessa prova.
 
