@@ -37,6 +37,8 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
 - **Extra-web sembrava di Taranto, è di Parma.** L'ho scoperto solo leggendo il title della sua home.
   - **Regola:** prima di dire "del posto" controllo il title e la sede nella home del concorrente, non solo la pagina che compare nella ricerca.
 
+- **DuckDuckGo e Google possono essere opposti:** per "agenzia di comunicazione castellaneta" DuckDuckGo mostrava la pagina Marina 1ª, Google mostra la home 6ª. Su "gestione social taranto" DuckDuckGo dava InLab 2°, Google fuori dai primi 9. Conferma la regola: le posizioni solo da SerpApi o screenshot.
+
 ## Esiti da rimisurare
 
 | Data proposta | Opportunità | Obiettivo misurabile | Quando rimisurare | Esito |
@@ -46,4 +48,5 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
 | 30/11 | Title delle pagine gestione social con "social media manager" (5 paesi del lotto 8) | Nei primi 10 in almeno 4 su 5 (partenza: 2 su 9) | 21-28/12 | Applicato dalla SEO il 30/11. Test: Tricase, Giovinazzo, Rutigliano, Maruggio, Irsina. Controllo: San Marzano, Oria, Bisceglie, Rotondella. Al 07/12 Google non ha ancora riletto le pagine: prima di rimisurare chiedere alla SEO se sono state riscansionate |
 | 30/11 | Santa Maria di Leuca: controllo dell'indicizzazione | Nei primi 10 per "agenzia di comunicazione Santa Maria di Leuca" | 14/12 | 07/12 (SEO): pagina agenzia indicizzata, gestione social non ancora |
 | 30/11 | San Marzano e Maruggio | Nei primi 3 per "agenzia di comunicazione {paese}" | Maruggio 14/12, San Marzano 28/12 | 07/12 (SEO): Maruggio indicizzata ma non nei primi 13 su Google (SerpApi, 06/12); San Marzano non ancora nota a Google |
-| 07/12 | Pagina giusta per "agenzia di comunicazione castellaneta" (oggi esce Castellaneta Marina) | Su Google la home o la pagina Castellaneta nei primi 3 | 21/12 | da misurare |
+| 07/12 | Pagina giusta per "agenzia di comunicazione castellaneta" | Su Google (SerpApi 07/12) esce già la home, 6ª. Obiettivo della SEO: una pagina nei primi 5 e restare nei primi 3 della mappa | 18/01 | da misurare |
+| 07/12 | Test T4 della SEO: title personalizzato su 6 pagine agenzia (Acquaviva, Cisternino, Trani, Polignano, Gioia del Colle, Altamura) | Da definire alla pubblicazione (SEO) | 18/01 | da rimisurare anche su DuckDuckGo |
