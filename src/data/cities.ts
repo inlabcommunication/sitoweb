@@ -1350,6 +1350,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per negozi, ristoranti e attività di Casamassima: il paese azzurro raccontato con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 07/12, lotto 10 (agenzia + gestione social)
+    name: "Terlizzi", provincia: "provincia di Bari",
+    contesto: "A Terlizzi la coltivazione di fiori e piante è un'attività importante, con molte aziende e un mercato dedicato. Il centro storico conserva chiese e palazzi antichi, a pochi chilometri da Molfetta e Bitonto.",
+    settori: ["aziende florovivaistiche e vivai", "fioristi e negozi", "attività e servizi del paese"],
+    faq: { q: "Lavorate con aziende che vendono ad altre aziende?", a: "Sì: sito, cataloghi, LinkedIn e foto della produzione per i clienti commerciali." },
+    description: "Agenzia di comunicazione a Terlizzi: social, foto, video e siti per aziende florovivaistiche, vivai, negozi e attività. Preventivo gratuito.",
+    intro: "Terlizzi è uno dei centri della floricoltura in Puglia, nel nord barese. Seguiamo social, foto, video, sponsorizzate e siti per aziende di fiori, vivai, negozi e attività, da Castellaneta.",
+    focus: { titolo: "Un prodotto che si vende con i colori", testo: "Fiori e piante si scelgono con gli occhi, anche dagli altri paesi e da fuori regione. Per le aziende di Terlizzi prepariamo foto e video di serre e prodotti, social costanti e un sito per farsi trovare da fioristi, rivenditori e privati." },
+    servizi: { 'gestione-social': "Social per aziende di fiori, vivai e negozi di Terlizzi: colori e produzione raccontati con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);

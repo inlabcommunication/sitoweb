@@ -104,6 +104,7 @@ export const MAP_CITIES: MapCity[] = [
   { name: "Squinzano", region: 'Puglia', lat: 40.436, lon: 18.04 },
   { name: "Cellino San Marco", region: 'Puglia', lat: 40.471, lon: 17.966 },
   { name: "Casamassima", region: 'Puglia', lat: 40.955, lon: 16.92 },
+  { name: "Terlizzi", region: 'Puglia', lat: 41.13, lon: 16.545 },
   { name: 'Ferrara', region: 'Emilia-Romagna', lat: 44.836, lon: 11.619 },
   { name: 'Bologna', region: 'Emilia-Romagna', lat: 44.494, lon: 11.343 },
   { name: 'Roma', region: 'Lazio', lat: 41.903, lon: 12.496 },
