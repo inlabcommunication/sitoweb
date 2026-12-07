@@ -1362,6 +1362,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per aziende di fiori, vivai e negozi di Terlizzi: colori e produzione raccontati con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 07/12, lotto 10 (agenzia + gestione social)
+    name: "Noicattaro", provincia: "provincia di Bari",
+    contesto: "Le campagne di Noicattaro sono coltivate soprattutto a uva da tavola, con molte aziende che lavorano e spediscono il prodotto. Il paese è a pochi chilometri da Bari.",
+    settori: ["aziende agricole e uva da tavola", "aziende di lavorazione e spedizione", "negozi e attività del paese"],
+    faq: { q: "Potete aiutarci a trovare clienti all'estero?", a: "Sì: sito anche in inglese, LinkedIn, foto e video della produzione e campagne per i contatti commerciali." },
+    description: "Agenzia di comunicazione a Noicattaro: social, foto, video e siti per aziende agricole, uva da tavola e attività del paese. Preventivo gratuito.",
+    intro: "Noicattaro è nel sud-est barese, tra campagne di uva da tavola e il mare di Torre a Mare. Seguiamo social, foto, video, sponsorizzate e siti per aziende agricole e attività, da Castellaneta.",
+    focus: { titolo: "Chi compra deve vedere da dove arriva", testo: "Grossisti, catene e clienti finali vogliono sapere chi coltiva quello che comprano. Per le aziende di Noicattaro mostriamo campi, raccolta e lavorazione con foto e video, e prepariamo un sito e LinkedIn per i contatti commerciali." },
+    servizi: { 'gestione-social': "Social e LinkedIn per aziende agricole e attività di Noicattaro: produzione e prodotti raccontati con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
