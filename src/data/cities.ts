@@ -1302,6 +1302,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per cantine, aziende agricole e attività di Carosino: il Primitivo e chi lo produce raccontati con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 07/12, lotto 10 (agenzia + gestione social)
+    name: "Porto Cesareo", provincia: "provincia di Lecce",
+    contesto: "Davanti a Porto Cesareo si trova un'area marina protetta, con isolotti e fondali molto conosciuti. Lungo la costa ci sono Torre Lapillo e Punta Prosciutto, che d'estate si riempiono di turisti.",
+    settori: ["lidi e strutture balneari", "hotel, B&B e case vacanza", "ristoranti di pesce e locali"],
+    faq: { q: "Lavorate anche fuori stagione?", a: "Sì: d'inverno prepariamo contenuti e campagne per la primavera, così la stagione parte con le prenotazioni già aperte." },
+    description: "Agenzia di comunicazione a Porto Cesareo: social, foto, video e campagne per lidi, hotel, ristoranti e attività di Torre Lapillo. Preventivo gratuito.",
+    intro: "Porto Cesareo è una delle località di mare più frequentate del Salento ionico. Seguiamo social, foto, video, sponsorizzate e siti per lidi, hotel, ristoranti e attività, da Castellaneta.",
+    focus: { titolo: "Farsi scegliere prima di partire", testo: "Chi va in vacanza a Porto Cesareo sceglie lido, ristorante e alloggio dal telefono, spesso settimane prima. Prepariamo foto e video del mare e dei locali, una scheda Google curata e campagne per chi sta organizzando l'estate." },
+    servizi: { 'gestione-social': "Social per lidi, hotel e ristoranti di Porto Cesareo: il mare raccontato per chi sta scegliendo dove andare." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
