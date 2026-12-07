@@ -1,5 +1,7 @@
 # Piano di espansione del territorio (pagine città)
 
+> **STOP dal 07/12/2026 (decisione di Nicola).** Niente pagine paese nuove fino al controllo di gennaio 2027. Le pagine esistenti restano e si ottimizzano. La ripartenza è possibile solo se i dati soddisfano la regola in `brief/2026-12-07-piano-dopo-stop-pagine-paese.md` §6; altrimenti non si riparte. La decisione è di Nicola.
+
 **Base:** Castellaneta (TA). **Richiesta di Nicola (10/10):** allargarsi in cinque direzioni: Taranto e poi Salento, Valle d'Itria, barese e poi BAT, Basilicata.
 
 ## Regole

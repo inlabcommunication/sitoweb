@@ -110,3 +110,9 @@ Inoltre: risposte alle 30 domande finali, con prove, limiti, decisione e risulta
 
 ## Stato
 - **12/11:** audit iniziale e prime 10 priorità in `docs/seo/audit/2026-11-12-audit-iniziale-prime-10-priorita.md`.
+
+- **07/12, stop alle pagine paese (Nicola):**
+  - niente lotti nuovi per un mese;
+  - le pagine esistenti non si cancellano e si ottimizzano;
+  - ripartenza solo con i dati (regola nel piano del 07/12), decisione di Nicola a gennaio;
+  - piano alternativo: Scheda Google e recensioni, schede cliente e portfolio, pagine principali.
