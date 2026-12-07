@@ -157,3 +157,11 @@ Fonte: `docs/seo/analisi/2026-12-07-analisi-argomenti-e-parole-chiave.md`, sezio
 5. **Novità legali: al massimo 1 al mese.** A dicembre è l'articolo sui dentisti dell'11/12 (legge 145/2018). Le novità delle piattaforme (Google, Meta, TikTok) restano a 1 a settimana, come ha chiesto il Direttore il 24/11, sempre con il taglio locale.
 
 Gli aggiornamenti dell'11/12 (`sponsorizzate-instagram-attivita-locali` e `servizio-fotografico-ristoranti`) sono confermati dai dati.
+
+**Risposta della SEO del 07/12:** piano approvato, compresi i due temi trasformati in aggiornamenti.
+- Le due regole sulle novità non sono in contrasto:
+  - novità legali (Garante, leggi): al massimo 1 al mese;
+  - novità delle piattaforme (Instagram, Meta, Google, TikTok): fino a 1 a settimana, sempre con una fonte ufficiale.
+- **Pagine paese:** Nicola ha fermato le pagine paese nuove per un mese.
+  - Nei link si usano solo quelle che esistono già.
+  - Si preferiscono quelle con clienti veri: Castellaneta, Palagianello, Mottola, Palagiano, Laterza, Ginosa, Taranto e Massafra.
