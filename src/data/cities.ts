@@ -1386,6 +1386,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per strutture, lidi e ristoranti di Margherita di Savoia: saline, mare e terme raccontati con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 07/12, lotto 10 (agenzia + gestione social)
+    name: "Rionero in Vulture", provincia: "provincia di Potenza (Basilicata)",
+    contesto: "Il territorio di Rionero è nella zona dell'Aglianico del Vulture e vicino alle sorgenti di acque minerali del monte. Poco lontano ci sono i laghi di Monticchio, meta di gite tutto l'anno.",
+    settori: ["cantine dell'Aglianico", "aziende alimentari e agricole", "attività e servizi del paese"],
+    faq: { q: "Venite anche in Basilicata per le riprese?", a: "Sì: organizziamo giornate di riprese sul posto e seguiamo il resto da remoto." },
+    description: "Agenzia di comunicazione a Rionero in Vulture: social, foto, video e siti per cantine, aziende e attività del Vulture. Preventivo gratuito.",
+    intro: "Rionero in Vulture è ai piedi del monte Vulture, tra vigneti di Aglianico e sorgenti di acque minerali. Seguiamo social, foto, video, sponsorizzate e siti per cantine, aziende e attività, da Castellaneta.",
+    focus: { titolo: "Prodotti di montagna da far scoprire", testo: "Vino, acqua e prodotti del Vulture hanno una qualità che va mostrata. Per cantine e aziende di Rionero creiamo foto e video di produzione, social costanti e un sito per vendere anche fuori dalla Basilicata." },
+    servizi: { 'gestione-social': "Social per cantine, aziende e attività di Rionero in Vulture: il Vulture e i suoi prodotti raccontati con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
