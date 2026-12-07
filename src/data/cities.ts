@@ -1374,6 +1374,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social e LinkedIn per aziende agricole e attività di Noicattaro: produzione e prodotti raccontati con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 07/12, lotto 10 (agenzia + gestione social)
+    name: "Margherita di Savoia", provincia: "provincia di Barletta-Andria-Trani",
+    contesto: "Le saline di Margherita di Savoia sono tra le più grandi d'Europa e ospitano molti uccelli, fenicotteri compresi. In città ci sono anche le terme, che attirano visitatori tutto l'anno.",
+    settori: ["strutture ricettive e terme", "lidi e ristoranti", "negozi e attività del paese"],
+    faq: { q: "Potete promuovere un'attività anche fuori stagione?", a: "Sì: terme e natura funzionano tutto l'anno, e prepariamo contenuti e campagne per ogni periodo." },
+    description: "Agenzia di comunicazione a Margherita di Savoia: social, foto, video e campagne per strutture, terme, lidi e attività. Preventivo gratuito.",
+    intro: "Margherita di Savoia è la città delle saline e delle terme, sulla costa della BAT. Seguiamo social, foto, video, sponsorizzate e siti per strutture, lidi, ristoranti e attività, da Castellaneta.",
+    focus: { titolo: "Un paesaggio unico da far conoscere", testo: "Saline, fenicotteri e terme sono immagini che restano in mente. Per strutture, lidi e ristoranti le usiamo in foto e video, curiamo la scheda Google e facciamo campagne per chi cerca mare, benessere o natura." },
+    servizi: { 'gestione-social': "Social per strutture, lidi e ristoranti di Margherita di Savoia: saline, mare e terme raccontati con immagini vere." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);
