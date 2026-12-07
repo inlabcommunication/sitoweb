@@ -469,7 +469,7 @@ const CONTACT_GS = "/contatti?servizio=gestione-social";
 const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progetto senza impegno.",btn="Richiedi un preventivo",to="/contatti"}) => {
   const {go}=useRouter();
   return (
-    <section style={{padding:"6rem 2rem"}}>
+    <section data-lastmod="ignore" style={{padding:"6rem 2rem"}}>
       <div style={{maxWidth:1280,margin:"0 auto"}}>
         <div className="glass" style={{borderRadius:40,padding:"4rem",textAlign:"center",position:"relative",overflow:"hidden"}}>
           <div style={{position:"absolute",top:0,right:0,width:400,height:400,background:"radial-gradient(closest-side, rgba(205,178,255,0.04) 0%, rgba(205,178,255,0.02) 45%, rgba(205,178,255,0) 100%)",borderRadius:"50%",pointerEvents:"none"}}/>

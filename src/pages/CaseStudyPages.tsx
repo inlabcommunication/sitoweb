@@ -521,7 +521,7 @@ export const CasePage: React.FC<CasePageProps> = ({ cs, onBack, onContact, onCli
 // ──────────────────────────────────────────────────────────────
 
 const CTABottom: React.FC<{ onClick: () => void }> = ({ onClick }) => (
-  <section style={{ padding: '7rem 2rem' }}>
+  <section data-lastmod="ignore" style={{ padding: '7rem 2rem' }}>
     <div style={{ maxWidth: 1120, margin: '0 auto' }}>
       <motion.div
         initial={{ opacity: 0, y: 30 }}

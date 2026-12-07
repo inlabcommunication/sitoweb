@@ -22,6 +22,7 @@ Questi blocchi sono uguali o quasi su molte pagine. Sono segnati nel codice con 
 - «Dal blog: idee per le attività di …» nelle pagine città;
 - i link alle altre città («Agenzia anche in queste città», «Operiamo anche nei paesi vicini»);
 - «Continua a leggere» in fondo agli articoli.
+- le call to action uguali su tante pagine: «Parliamone» / «Richiedi un preventivo» in fondo a schede cliente, servizi e città, e «Iniziamo insieme» in fondo ai casi studio (dal 07/12).
 
 Quindi:
 - un articolo nuovo non cambia la data delle pagine città, anche se compare nel loro blocco «Dal blog»;
