@@ -21,14 +21,19 @@ Da aggiornare a ogni misura. Il riferimento di ogni pagina è la sua ultima misu
 
 | Pagina | Data | Perf. mobile | LCP mobile (stimato) | Peso mobile | Perf. desktop |
 |---|---|---|---|---|---|
-| Home | 08/11 | 92 | 2,9 s | 454 KB | 96 |
-| /clienti | 08/11 | 93 | 2,8 s | 450 KB | 99 |
-| /cliente/nunzio-putignano | 08/11 | 95 | 2,4 s | 607 KB | 98 |
-| /casi-studio/paresteta | 24/11 dopo la correzione | 86 (85–87) | 3,6 s | 497 KB | 97 |
+| Home | 07/12 | 89 | 2,8 s | 475 KB | 96 (08/11) |
+| /clienti | 07/12 | 92 | 2,8 s | 475 KB | 99 (08/11) |
+| /cliente/nunzio-putignano | 07/12 | 92 | 2,8 s | 678 KB | 98 (08/11) |
+| /casi-studio/paresteta | 07/12 | 85 | 3,8 s | 506 KB | 97 (24/11) |
 | /gestione-social | 08/11 | 93 | 2,7 s | 421 KB | 99 |
 | /agenzia-comunicazione-sava | 08/11 | 93 | 2,7 s | 425 KB | 99 |
 | /blog | 08/11 | 91 | 2,9 s | 490 KB | 99 |
-| /contatti | 08/11 | 95 | 2,5 s | 419 KB | 99 |
+| /contatti | 07/12 | 92 | 2,8 s | 440 KB | 99 (08/11) |
+| /cliente/diram-autoricambi | 07/12 | 83 | 4,1 s | 672 KB | — |
+| /cliente/studio-dentistico-ricciardi | 07/12 | 92 | 2,8 s | 567 KB | 98 (08/11) |
+| /agenzia-comunicazione-castellaneta | 07/12 | 91 | 2,9 s | 442 KB | — |
+| /agenzia-comunicazione-massafra | 07/12 | 99 | 1,9 s | 444 KB | — |
+| /agenzia-comunicazione-taranto | 07/12 | 92 | 2,8 s | 443 KB | — |
 
 ## Storico dei peggioramenti
 
@@ -43,6 +48,7 @@ Da aggiornare a ogni misura. Il riferimento di ogni pagina è la sua ultima misu
 | 26/10 | 101 KB | 33 KB | |
 | 08/11 | 109 KB | 34 KB | |
 | 24/11 | 119 KB | 50 KB | 140 KB oppure 70 KB non usati |
+| 07/12 | 125 KB | — | sotto soglia |
 
 ## Frequenza
 

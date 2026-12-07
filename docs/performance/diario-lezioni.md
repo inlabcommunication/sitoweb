@@ -4,6 +4,7 @@ Da rileggere ogni settimana (Patto del team, 24/11/2026). Ogni lezione viene da 
 
 | Data | Lezione | Da dove viene |
 |---|---|---|
+| 07/12/2026 | Accessibilità 100 in Lighthouse non vuol dire modulo facile: Lighthouse non prova l'invio, gli errori e il focus. Il modulo va provato come un utente. | Modulo contatti da telefono |
 | 24/11/2026 | Per controllare le immagini scaricate si guardano solo `<img>` e `<link rel=preload>`: l'HTML contiene anche indirizzi nei dati della pagina che non vengono scaricati. | Falso allarme su `/casi-studio/ricciardi` |
 | 24/11/2026 | Un riferimento vale solo se la pagina era la stessa: con un'immagine di testata in più, 86 non è un calo rispetto al 94 senza immagine. | Rimisura di Paresteta |
 | 24/11/2026 | Un'immagine caricata dalla dashboard può far crollare una pagina se in quel punto del codice manca `cld()`. Bisogna controllare sempre che gli indirizzi Cloudinary abbiano `f_auto,q_auto,w_…`. | `/casi-studio/paresteta`: da 94 a 71, PNG da 2,3 MB |
