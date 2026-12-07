@@ -22,7 +22,7 @@ export const CLIENT_SEO: Record<string, { label: string; title: string }> = {
   'il-paradiso': { label: 'Food photography a Castellaneta Marina', title: 'Food photography a Castellaneta Marina: Il Paradiso' },
   'la-vela': { label: 'Grafiche eventi a Castellaneta Marina', title: 'Grafiche eventi a Castellaneta Marina: La Vela' },
   'emmesse': { label: 'Video promozionali a Taranto', title: 'Video promozionali a Taranto: Emmesse | InLab' },
-  'pizzeria-hermitage': { label: 'Video a Laterza', title: 'Video a Laterza: Pizzeria Hermitage | InLab' },
+  'pizzeria-hermitage': { label: 'Video a Laterza', title: 'Pizzeria Hermitage, Laterza: i video | InLab' },
   'splashcar': { label: 'Social media a Laterza', title: 'Social media a Laterza: Splashcar | InLab' },
   'pasticceria-naturale': { label: 'Gestione social a Ferrara', title: 'Gestione social a Ferrara: Pasticceria Naturale' },
   'inox-racing-puglia': { label: 'Strategia social', title: 'Strategia social: Inox Racing Puglia | InLab' },
