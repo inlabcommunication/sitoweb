@@ -1398,6 +1398,18 @@ export const CITY_INFO: CityInfo[] = [
     servizi: { 'gestione-social': "Social per cantine, aziende e attività di Rionero in Vulture: il Vulture e i suoi prodotti raccontati con immagini vere." },
     lavoriVicini: true,
   },
+  {
+    // brief SEO 07/12, lotto 10 (agenzia + gestione social); FAQ alternativa del brief (quella principale era quasi uguale a Irsina)
+    name: "Miglionico", provincia: "provincia di Matera (Basilicata)",
+    contesto: "Nel Castello del Malconsiglio, nel 1485, si riunirono i baroni che congiurarono contro il re di Napoli: da qui il suo nome. Il borgo è a breve distanza da Matera, meta di molti visitatori.",
+    settori: ["strutture ricettive", "ristoranti e prodotti tipici", "attività del borgo"],
+    faq: { q: "Seguite anche eventi nel borgo?", a: "Sì: grafiche, reel e sponsorizzate per feste, sagre ed eventi, prima e durante." },
+    description: "Agenzia di comunicazione a Miglionico: social, foto, video e siti per strutture, produttori e attività del borgo vicino a Matera. Preventivo gratuito.",
+    intro: "Miglionico è il borgo del Castello del Malconsiglio, a pochi chilometri da Matera. Seguiamo social, foto, video, sponsorizzate e siti per strutture, produttori e attività, da Castellaneta.",
+    focus: { titolo: "Un borgo a due passi da Matera", testo: "Molti turisti che visitano Matera cercano dove dormire o mangiare nei dintorni. Per strutture e ristoranti di Miglionico prepariamo foto e video, scheda Google e campagne per farsi trovare da chi organizza il viaggio." },
+    servizi: { 'gestione-social': "Social per strutture, ristoranti e produttori di Miglionico: il borgo del castello raccontato per chi visita Matera." },
+    lavoriVicini: true,
+  },
 ];
 
 export const cityInfo = (name: string): CityInfo | undefined => CITY_INFO.find((c) => c.name === name);

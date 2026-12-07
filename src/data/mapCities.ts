@@ -108,6 +108,7 @@ export const MAP_CITIES: MapCity[] = [
   { name: "Noicattaro", region: 'Puglia', lat: 41.035, lon: 16.989 },
   { name: "Margherita di Savoia", region: 'Puglia', lat: 41.373, lon: 16.148 },
   { name: "Rionero in Vulture", region: 'Basilicata', lat: 40.926, lon: 15.672 },
+  { name: "Miglionico", region: 'Basilicata', lat: 40.568, lon: 16.5 },
   { name: 'Ferrara', region: 'Emilia-Romagna', lat: 44.836, lon: 11.619 },
   { name: 'Bologna', region: 'Emilia-Romagna', lat: 44.494, lon: 11.343 },
   { name: 'Roma', region: 'Lazio', lat: 41.903, lon: 12.496 },
