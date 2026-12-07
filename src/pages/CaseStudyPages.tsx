@@ -9,6 +9,7 @@ import { cld } from '../lib/media';
 import { getAttribution } from '../lib/attribution';
 import { gaEvent } from '../lib/ga';
 import { CONTACTS, serverMessage } from '../lib/serverMessage';
+import { linkClick } from '../lib/router';
 
 // ──────────────────────────────────────────────────────────────
 // Componenti helper riutilizzabili tra le pagine caso studio
@@ -545,13 +546,14 @@ const CTABottom: React.FC<{ onClick: () => void }> = ({ onClick }) => (
         <p style={{ fontSize: 15, color: 'var(--m)', marginBottom: '2rem', maxWidth: 480, margin: '0 auto 2rem' }}>
           Raccontaci cosa vuoi ottenere. Costruiamo insieme la strategia giusta.
         </p>
-        <button
+        <a
+          href="/contatti"
           className="btn btn-p"
-          onClick={onClick}
+          onClick={linkClick(onClick)}
           style={{ fontSize: 13, padding: '16px 36px' }}
         >
           Iniziamo insieme <ArrowRight size={15} />
-        </button>
+        </a>
       </motion.div>
     </div>
   </section>
