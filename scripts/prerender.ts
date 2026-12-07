@@ -242,9 +242,30 @@ const imagesOf = (html: string): string[] => {
   return [...out];
 };
 
-// Impronta del contenuto di ogni pagina (title, description, testo): serve a IndexNow
-// per avvisare i motori solo delle pagine cambiate dall'ultimo deploy.
-const pageHash = new Map<string, string>();
+// Impronta del contenuto principale di ogni pagina (title, description, testo senza i blocchi marcati
+// data-lastmod="ignore": menu, piè di pagina, «Dal blog», link alle altre città). La usano la lastmod
+// (T3, analista 30/11) e IndexNow (Direttore 03/12): un articolo nuovo o un lotto di città non fanno
+// risultare cambiate tutte le pagine.
+const contentHash = new Map<string, string>();
+const stripIgnored = (html: string): string => {
+  let out = html;
+  for (let guard = 0; guard < 50; guard++) {
+    const m = /<([a-z]+)\b[^>]*\bdata-lastmod="ignore"[^>]*>/i.exec(out);
+    if (!m) break;
+    const tag = m[1].toLowerCase();
+    const open = new RegExp(`<${tag}\\b`, 'gi'), close = new RegExp(`</${tag}>`, 'gi');
+    let depth = 1, i = m.index + m[0].length, end = -1;
+    while (depth > 0) {
+      open.lastIndex = i; close.lastIndex = i;
+      const o = open.exec(out), c = close.exec(out);
+      if (!c) break;
+      if (o && o.index < c.index) { depth++; i = o.index + 1; } else { depth--; i = c.index + c[0].length; if (!depth) end = i; }
+    }
+    if (end < 0) break; // HTML non bilanciato: si lascia com'è (impronta completa)
+    out = out.slice(0, m.index) + out.slice(end);
+  }
+  return out;
+};
 const pageText = new Map<string, string>();
 
 const routes = listRoutes();
@@ -255,7 +276,7 @@ for (const path of routes) {
   const html = await body(path);
   pageImages.set(path, imagesOf(html));
   pageText.set(path, html);
-  pageHash.set(path, createHash('sha1').update(`${getSeo(path).title}\n${getSeo(path).description}\n${html}`).digest('hex').slice(0, 16));
+  contentHash.set(path, createHash('sha1').update(`${getSeo(path).title}\n${getSeo(path).description}\n${stripIgnored(html)}`).digest('hex').slice(0, 16));
   writeFileSync(file, render(path, html));
 }
 console.log(`[prerender] HTML statico: ${ssr ? routes.length - ssrFailed : 0}/${routes.length} pagine con testo`);
@@ -303,12 +324,76 @@ for (const p of getBlogPosts()) {
   }
 }
 
-// lastmod solo dove la data è reale (articoli del blog): Google ignora le date
-// che cambiano a ogni build senza che la pagina cambi.
+// lastmod solo dove la data è reale: Google ignora le date che cambiano a ogni build senza
+// che la pagina cambi. Articoli del blog: la loro data. Altre pagine (T3, brief SEO 30/11): la
+// data del deploy in cui l'impronta del contenuto (title, description, testo) è cambiata, presa
+// dal registro /lastmod-state.json del sito online. Una pagina mai vista cambiare non ha data
+// (al primo deploy nessuna: si registrano solo le impronte); una pagina nuova prende la data di oggi.
+type LastmodState = { pages: Record<string, { h: string; d?: string }> };
+const LASTMOD_SOURCE = IS_PROD ? `${SITE_URL}/lastmod-state.json` : process.env.LASTMOD_STATE_URL || '';
+let lastmodBefore: LastmodState | null = null;
+// L2 (audit 01/12): il primo registro parte dal riferimento di IndexNow SOLO se il registro non esiste
+// (404 vero). Con un altro errore (timeout, 5xx, risposta non valida) dopo due tentativi, in produzione il
+// deploy si ferma e Vercel tiene online quello precedente, con il suo registro: le date accumulate non si
+// perdono mai. Uscita d'emergenza: LASTMOD_ALLOW_RESET=1 (le date ripartono dal riferimento di IndexNow).
+let lastmodMissing = false;
+if (LASTMOD_SOURCE) {
+  const readRegistry = async (): Promise<LastmodState | 404> => {
+    const x = await fetch(LASTMOD_SOURCE, { signal: AbortSignal.timeout(8000) });
+    if (x.status === 404) return 404;
+    if (!x.ok) throw new Error(`HTTP ${x.status}`);
+    const j = await x.json() as Partial<LastmodState>;
+    if (!j || !j.pages || typeof j.pages !== 'object') throw new Error('registro non valido');
+    return { pages: j.pages as LastmodState['pages'] };
+  };
+  let lastErr = '';
+  for (let attempt = 1; attempt <= 2 && !lastmodBefore && !lastmodMissing; attempt++) {
+    try {
+      const r = await readRegistry();
+      if (r === 404) lastmodMissing = true; else lastmodBefore = r;
+    } catch (e) { lastErr = (e as Error).message; }
+  }
+  if (lastmodMissing) console.log('[prerender] lastmod: registro non trovato (404), primo registro');
+  else if (!lastmodBefore) {
+    if (IS_PROD && process.env.LASTMOD_ALLOW_RESET !== '1') {
+      console.error(`[prerender] lastmod: registro non letto dopo 2 tentativi (${lastErr}): build fermato per non perdere le date. Riprova il deploy; in emergenza LASTMOD_ALLOW_RESET=1.`);
+      process.exit(1);
+    }
+    console.warn(`[prerender] lastmod: registro non letto (${lastErr}): nessuna data in questo build`);
+    if (process.env.LASTMOD_ALLOW_RESET === '1') lastmodMissing = true;
+  }
+}
+// Primo registro (SEO 30/11): come riferimento le impronte dell'ultimo invio IndexNow. Le pagine diverse
+// da allora vanno online proprio con questo deploy, quindi la data di oggi è vera; le altre restano senza data.
+let lastmodBaseline: Record<string, string> | null = null;
+if (LASTMOD_SOURCE && lastmodMissing) {
+  try {
+    const r = await fetch(LASTMOD_SOURCE.replace(/lastmod-state\.json$/, 'indexnow-state.json'), { signal: AbortSignal.timeout(8000) });
+    const j = r.ok ? await r.json() as { pages?: Record<string, string> } : null;
+    if (j?.pages && typeof j.pages === 'object' && Object.keys(j.pages).length) lastmodBaseline = j.pages;
+  } catch { /* senza riferimento: nessuna data al primo registro */ }
+}
+const lastmodToday = new Date().toISOString().slice(0, 10);
+const lastmodNext: LastmodState = { pages: {} };
+const pageLastmod = (p: string, canonical: string): string | undefined => {
+  const h = contentHash.get(p) || '';
+  const prev = lastmodBefore?.pages[canonical];
+  // data valida solo nel formato AAAA-MM-GG e mai nel futuro
+  const okDate = (d?: string) => (d && /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= lastmodToday ? d : undefined);
+  const d = !lastmodBefore
+    ? (lastmodBaseline && lastmodBaseline[canonical] !== h ? lastmodToday : undefined)
+    : !prev ? lastmodToday : prev.h === h ? okDate(prev.d) : lastmodToday;
+  lastmodNext.pages[canonical] = d ? { h, d } : { h };
+  return d;
+};
 const urls = routes
   .map((p) => ({ p, seo: getSeo(p) }))
   .filter(({ seo }) => !seo.noindex && seo.sitemap)
-  .map(({ p, seo }) => `  <url>\n    <loc>${esc(seo.canonical)}</loc>\n${seo.lastmod ? `    <lastmod>${seo.lastmod}</lastmod>\n` : ''}    <changefreq>${seo.sitemap!.changefreq}</changefreq>\n    <priority>${seo.sitemap!.priority.toFixed(1)}</priority>\n${(pageImages.get(p) || []).map((u) => `    <image:image><image:loc>${esc(u)}</image:loc></image:image>\n`).join('')}  </url>`);
+  .map(({ p, seo }) => ({ p, seo, lastmod: seo.lastmod || pageLastmod(p, seo.canonical) }))
+  .map(({ p, seo, lastmod }) => `  <url>\n    <loc>${esc(seo.canonical)}</loc>\n${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ''}    <changefreq>${seo.sitemap!.changefreq}</changefreq>\n    <priority>${seo.sitemap!.priority.toFixed(1)}</priority>\n${(pageImages.get(p) || []).map((u) => `    <image:image><image:loc>${esc(u)}</image:loc></image:image>\n`).join('')}  </url>`);
+writeFileSync(join(DIST, 'lastmod-state.json'), JSON.stringify(lastmodNext));
+const withDate = Object.values(lastmodNext.pages).filter((x) => x.d).length;
+console.log(`[prerender] lastmod: ${withDate}/${Object.keys(lastmodNext.pages).length} pagine (non blog) con data${lastmodBefore ? '' : lastmodBaseline ? ' — primo registro: data solo alle pagine cambiate dall\'ultimo invio IndexNow' : ' — primo registro, nessuna data'}`);
 writeFileSync(join(DIST, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.join('\n')}\n</urlset>\n`);
 
@@ -421,7 +506,10 @@ const INDEXNOW_EVERY = 24 * 60 * 60 * 1000;
 // `esito`: l'ultimo risultato, leggibile da /indexnow-state.json senza aprire i log di Vercel
 type IndexNowState = { sentAt: number; pages: Record<string, string>; esito?: string };
 const sitemapPaths = routes.filter((p) => { const seo = getSeo(p); return !seo.noindex && seo.sitemap; });
-const current = Object.fromEntries(sitemapPaths.map((p) => [getSeo(p).canonical, pageHash.get(p) || '']));
+// Stessa impronta della lastmod (Direttore 03/12): solo il contenuto principale, senza menu, piè di pagina,
+// «Dal blog» e link alle altre città. Così un articolo nuovo non fa rimandare tutte le pagine. Al primo deploy
+// con questa impronta tutte le pagine risultano cambiate: un invio completo, una volta sola.
+const current = Object.fromEntries(sitemapPaths.map((p) => [getSeo(p).canonical, contentHash.get(p) || '']));
 let nextState: IndexNowState = { sentAt: 0, pages: {}, esito: `non inviato: build non di produzione (${ENV_INFO})` };
 if (IS_PROD && process.env.INDEXNOW_DISABLE !== '1') {
   try {

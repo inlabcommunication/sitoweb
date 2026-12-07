@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { MessageCircle, X, Send, Sparkles } from 'lucide-react';
 import { gaEvent } from '../lib/ga';
 import { getAttribution } from '../lib/attribution';
+import { newSessionId } from '../lib/sessionId';
 
 // ════════════════════════════════════════════════════════════════
 // CHATBOT v3 — Backend serverless /api/chat
@@ -26,12 +27,12 @@ const getSessionId = (): string => {
   try {
     let sid = sessionStorage.getItem(SESSION_KEY);
     if (!sid) {
-      sid = `${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 10)}`;
+      sid = newSessionId();
       sessionStorage.setItem(SESSION_KEY, sid);
     }
     return sid;
   } catch {
-    return memSid ||= `${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 10)}`;
+    return memSid ||= newSessionId();
   }
 };
 
@@ -141,7 +142,7 @@ export const Chatbot = () => {
       if (data.code) console.warn('[chatbot] errore server:', response.status, data.code);
 
       // Risposta del bot (sempre, anche in caso di errore mostra il messaggio fallback)
-      const reply = data.reply || 'Ops, problema tecnico. Scrivici a inlab.communication@gmail.com 🙂';
+      const reply = data.reply || 'Ops, problema tecnico. Scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319 🙂';
       setMessages([...newMessages, { role: 'assistant', content: reply, ts: Date.now() }]);
 
       // Email catturata? Mostra il badge di conferma
@@ -159,7 +160,7 @@ export const Chatbot = () => {
         ...newMessages,
         {
           role: 'assistant',
-          content: 'Problema di connessione. Riprova o scrivici a inlab.communication@gmail.com 🙂',
+          content: 'Problema di connessione. Riprova, oppure scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319 🙂',
           ts: Date.now(),
         },
       ]);

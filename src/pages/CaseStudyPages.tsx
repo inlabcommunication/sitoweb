@@ -8,6 +8,7 @@ import { workAlt } from '../lib/altText';
 import { cld } from '../lib/media';
 import { getAttribution } from '../lib/attribution';
 import { gaEvent } from '../lib/ga';
+import { CONTACTS, serverMessage } from '../lib/serverMessage';
 
 // ──────────────────────────────────────────────────────────────
 // Componenti helper riutilizzabili tra le pagine caso studio
@@ -183,7 +184,8 @@ const DownloadForm: React.FC<{ caseId: string; cta: string }> = ({ caseId, cta }
     try {
       const r = await fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ download: { caseId }, pass }) });
       if (r.status === 403) { dropPass(); setState({}); getToken(); return; } // pass non più valido: si torna al modulo
-      if (r.status === 429) return setState({ error: "Hai fatto troppe richieste. Riprova tra un'ora o scrivici a inlab.communication@gmail.com" });
+      // M1: con un errore si mostra il messaggio del server (con email e telefono)
+      if (!r.ok) return setState({ error: await serverMessage(r, `Download non disponibile in questo momento. Riprova tra poco, oppure ${CONTACTS}.`) });
       const d = await r.json().catch(() => ({}));
       const url = safeUrl(d?.url);
       if (!r.ok || !url) throw new Error(`HTTP ${r.status}`);
@@ -208,15 +210,14 @@ const DownloadForm: React.FC<{ caseId: string; cta: string }> = ({ caseId, cta }
         body: JSON.stringify({ name: f.nome, email: f.email, company: f.azienda, privacy: f.privacy, download: { caseId },
           website: hp, formToken: t, page: window.location.pathname, attribution: getAttribution() }),
       });
-      if (r.status === 429) return setState({ error: "Hai fatto troppe richieste. Riprova tra un'ora o scrivici a inlab.communication@gmail.com" });
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      if (!r.ok) return setState({ error: await serverMessage(r, `Invio non riuscito. Riprova tra qualche istante, oppure ${CONTACTS}.`) });
       const d = await r.json().catch(() => ({}));
       setState({ done: true, url: safeUrl(d?.url) });
       if (typeof d?.pass === 'string' && /^v1\./.test(d.pass)) { try { localStorage.setItem(passKey, d.pass); } catch { /* memoria non disponibile */ } }
       // GA4: evento a parte, non generate_lead, per non contare i download come richieste (Direttore 23/11)
       if (!hp) gaEvent('download_presentazione', { caso: caseId });
     } catch {
-      setState({ error: 'Invio non riuscito. Riprova tra qualche istante o scrivici a inlab.communication@gmail.com' });
+      setState({ error: 'Invio non riuscito. Riprova tra qualche istante, scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319' });
     }
   };
   const input: React.CSSProperties = { width: '100%', background: 'rgba(255,255,255,0.04)', border: '.5px solid var(--b)', borderRadius: 12, padding: '12px 16px', color: 'var(--t)', fontSize: 16, fontFamily: 'var(--fb)' };

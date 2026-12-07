@@ -139,13 +139,7 @@ Più le voci sono chiare, più è facile capire cosa stai comprando e confrontar
 
 ## Agenzia, freelance o fai-da-te: come scegliere
 
-Non esiste la scelta giusta per tutti. Dipende dal tempo che hai e da quanto contano i social per il tuo lavoro.
-
-**Fai-da-te.** Costa poco in denaro ma molto in tempo. Funziona se hai qualcuno in squadra che ama farlo e riesce a essere costante. Il rischio è fermarsi alla prima settimana piena.
-
-**Freelance.** Di solito costa meno di un'agenzia ed è un buon compromesso per chi ha esigenze semplici. Verifica chi produce foto e video e cosa succede quando il professionista è in ferie o malato.
-
-**Agenzia.** Ha un costo più alto, ma mette insieme più competenze: strategia, riprese, grafica, advertising, sito. Ha senso quando vuoi un unico referente per tutta la comunicazione, anche offline.
+Il fai-da-te costa poco in denaro ma molto in tempo, e funziona solo se qualcuno in squadra riesce a essere costante. Tra freelance e agenzia la scelta dipende da quante competenze ti servono insieme e da chi copre le ferie: le cinque domande per decidere sono nella guida [agenzia o freelance per i social](/blog/agenzia-o-freelance-social-attivita-locale).
 
 ![Confronto tra gestione social fai-da-te e gestione professionale per un'attività locale](/blog/gestione-social-attivita-locale-cosa-include/fai-da-te-agenzia.webp)
 
@@ -203,13 +197,15 @@ Vuoi capire come potrebbe funzionare per la tua attività? [Scopri il servizio d
     tags: ['reel', 'instagram', 'contenuti', 'video', 'caroselli'],
     author: 'Ilaria Gemma',
     date: '2026-09-28',
-    updated: '2026-11-03',
+    updated: '2026-11-25',
     cover: '/blog/reel-o-post-cosa-pubblicare-instagram/cover.jpg',
     coverAlt: 'Schermate di un reel, di un carosello e delle storie di Instagram affiancate',
     published: true,
     seoTitle: 'Differenza tra reel e post su Instagram: quale usare | InLab',
-    seoDescription: 'Differenza tra reel e post su Instagram: a cosa serve ogni formato, quanto dura un reel, chi lo vede e 10 idee per attività locali da copiare.',
-    content: `Qual è la differenza tra reel e post su Instagram, e quale conviene usare? È la domanda che ci fanno più spesso i titolari di attività locali che gestiscono Instagram da soli. In questa guida trovi a cosa serve ogni formato, quanto deve durare un reel, 10 idee concrete divise per settore e un piano settimanale da copiare.
+    seoDescription: 'Differenza tra reel e post su Instagram: il reel ti fa scoprire da chi non ti segue, il post convince chi ti segue già. Quale usare e 10 idee.',
+    content: `**La differenza tra reel e post su Instagram è questa: il reel è un video verticale che Instagram mostra anche a chi non ti segue, quindi serve a farti scoprire; il post (foto o carosello) arriva soprattutto a chi ti segue già, quindi serve a spiegare e convincere.**
+
+È la domanda che ci fanno più spesso i titolari di attività locali che gestiscono Instagram da soli. In questa guida trovi a cosa serve ogni formato, quanto deve durare un reel, 10 idee concrete divise per settore e un piano settimanale da copiare.
 
 **Risposta breve: i reel servono a farti scoprire da persone che non ti seguono ancora, i caroselli a spiegare e convincere, le storie a restare presenti ogni giorno con chi ti segue già. Per un'attività locale funziona un mix dei tre formati, non uno solo.**
 
@@ -219,7 +215,7 @@ Nessun formato è "il migliore" in assoluto. Ognuno ha un lavoro preciso da fare
 
 **La differenza principale sta in chi li vede e a cosa servono. Un reel è un video verticale che Instagram mostra spesso anche a chi non ti segue, quindi serve a farti scoprire da persone nuove. Un post (foto singola o carosello) arriva soprattutto a chi ti segue già e serve a spiegare, informare e convincere.**
 
-Le differenze punto per punto:
+Reel e post a confronto, punto per punto:
 
 - **Formato:** il reel è un video verticale a schermo intero (9:16). Il post è una foto o un carosello di più immagini, di solito in formato 4:5.
 - **Durata:** un reel può arrivare fino a qualche minuto, ma per farsi scoprire funzionano meglio quelli brevi, tra 7 e 30 secondi. Il post non ha durata: si guarda e si scorre al ritmo di chi legge.
@@ -336,11 +332,11 @@ Sono settori molto diversi, ma il principio è lo stesso: **meglio un video aute
 
 ## Domande frequenti
 
-### È meglio pubblicare reel o post?
+### Post o reel: qual è la differenza e quale è meglio pubblicare?
 
-Dipende dall'obiettivo. I reel servono soprattutto a raggiungere persone nuove, i post e i caroselli a spiegare e convincere chi è già interessato. Per un'attività locale conviene alternarli, con le storie ogni giorno.
+Il reel è un video che ti fa scoprire da persone nuove, il post è una foto o un carosello che parla soprattutto a chi ti segue già. Quale pubblicare dipende dall'obiettivo. I reel servono soprattutto a raggiungere persone nuove, i post e i caroselli a spiegare e convincere chi è già interessato. Per un'attività locale conviene alternarli, con le storie ogni giorno.
 
-### I reel arrivano a più persone dei post?
+### Reel o post: chi arriva a più persone?
 
 Di solito sì: Instagram mostra i reel anche a chi non ti segue, nella sezione Reel e tra i contenuti suggeriti. I post arrivano soprattutto a chi ti segue già. Per questo i reel sono il formato migliore per farsi scoprire, i post per farsi scegliere.
 
@@ -2166,6 +2162,8 @@ Qualche indicazione pratica:
 - **Considera la stagionalità.** D'estate un locale di Castellaneta Marina o Ginosa Marina parla anche a turisti e a chi ha una casa al mare.
 - **Non restringere troppo.** Un pubblico piccolissimo, con molti interessi combinati, rende la campagna più lenta a imparare.
 
+Se la tua attività è a Taranto o in provincia, nella pagina dedicata alle [campagne Facebook Ads e Instagram a Taranto](/meta-ads-taranto) trovi come impostiamo zona, obiettivo e contenuti per i clienti del territorio.
+
 Negli ultimi anni i sistemi di Meta sono diventati molto bravi a trovare le persone giuste da soli, dentro la zona che scegli. Per questo conta sempre di più il contenuto: ne abbiamo parlato nell'articolo su [Meta Ads 2026 e la creatività](/blog/meta-ads-creativita-advantage).
 
 ![I cinque passi per impostare una sponsorizzata Instagram per un'attività locale](/blog/sponsorizzate-instagram-attivita-locali/impostare-campagna.webp)
@@ -2255,18 +2253,19 @@ Se preferisci affidarti a chi lo fa ogni giorno, scopri il servizio di [campagne
   },
   {
     slug: 'idee-reel-ristoranti',
-    title: '15 idee di reel per ristoranti e bar (con esempi da girare subito)',
+    title: 'Reel per ristoranti e bar: 15 idee da girare subito, con esempi dalla provincia di Taranto',
     excerpt: 'Dalla cucina allo staff, dal locale pieno agli eventi: 15 idee di reel per ristoranti, bar e pizzerie, con le regole per girarle e come organizzare le riprese in mezza giornata.',
     category: 'Video & Reel',
     tags: ['reel', 'ristoranti', 'instagram', 'video', 'contenuti'],
     author: 'Ilaria Gemma',
     date: '2026-09-28',
+    updated: '2026-11-25',
     cover: '/blog/idee-reel-ristoranti/cover.jpg',
     coverAlt: 'Smartphone che mostra il reel di una pizza del giorno appena sfornata',
     published: true,
-    seoTitle: 'Idee reel per ristoranti e bar: 15 esempi da girare | InLab',
-    seoDescription: 'Idee reel per ristoranti e bar: 15 esempi da girare subito, come aprire il video nei primi 3 secondi e come organizzare le riprese in mezza giornata.',
-    content: `Cerchi **idee di reel per ristoranti** e bar che non siano il solito piatto ripreso dall'alto? Qui ne trovi 15, divise per tema, con come girarle e cosa mettere nei primi secondi. Sono pensate per chi ha poco tempo e uno smartphone, e funzionano anche per pizzerie, pasticcerie, pub e caffetterie.
+    seoTitle: 'Reel per ristoranti e bar: 15 idee da girare subito | InLab',
+    seoDescription: 'Reel per ristoranti, bar e pizzerie: 15 idee da girare subito, come aprire il video nei primi 3 secondi ed esempi di locali in provincia di Taranto.',
+    content: `Cerchi idee di **reel per ristoranti** e bar che non siano il solito piatto ripreso dall'alto? Qui ne trovi 15, divise per tema, con come girarle e cosa mettere nei primi secondi. Sono pensate per chi ha poco tempo e uno smartphone, e funzionano anche per pizzerie, pasticcerie, pub e caffetterie.
 
 **Risposta breve: i reel che portano clienti a un ristorante mostrano cose vere e riconoscibili: il piatto mentre nasce, le persone che ci lavorano, il locale pieno, le informazioni utili (menu, serate, orari). Si girano in verticale, con luce naturale, e fanno capire nei primi 3 secondi dove siamo e cosa si mangia.**
 
@@ -2324,6 +2323,8 @@ Un buon reel non deve per forza diventare virale. Deve far venire voglia a chi a
 
 ![Le 15 idee di reel per ristoranti e bar divise per tema](/blog/idee-reel-ristoranti/quindici-idee.webp)
 
+> **Il tuo locale ha bei piatti ma reel che non portano prenotazioni?** Organizziamo le riprese nel tuo ristorante e prepariamo i reel da pubblicare nelle settimane successive. [Chiedi un preventivo gratuito](/contatti?servizio=gestione-social): rispondiamo entro 24 ore.
+
 ## Come organizzare le riprese in mezza giornata
 
 Non serve girare tutti i giorni. Con un po' di organizzazione, una mattina di riprese può coprire due o tre settimane di contenuti.
@@ -2347,9 +2348,11 @@ Con i locali che seguiamo abbiamo visto che il contenuto più efficace è quello
 
 Per [Masseria Sacramento](/cliente/masseria-sacramento) a Palagianello la comunicazione accompagna ogni appuntamento del calendario, dalla festa della birra alle serate con musica live e al pranzo della domenica. Il reel non è mai isolato: annuncia, racconta e invita al prossimo evento.
 
+Per la [Pizzeria Hermitage](/cliente/pizzeria-hermitage) di Laterza ci hanno chiamati come professionisti esterni per la produzione video: riprese e montaggio di contenuti che raccontano il locale, la pizza e l'atmosfera della sala. È un esempio di come i reel di un ristorante possono essere girati in una sola sessione e poi pubblicati nel tempo.
+
 ## Domande frequenti
 
-### Che reel fare per un ristorante?
+### Che reel fare per un ristorante o una pizzeria?
 
 I più efficaci mostrano il piatto mentre nasce, le persone dello staff, il locale pieno e le informazioni utili come menu, serate e come prenotare. Scegli pochi format fissi e ripetili nel tempo, così il pubblico li riconosce.
 
@@ -2373,7 +2376,7 @@ Sì, se la tua clientela è anche lì. Molti usano TikTok per cercare dove mangi
 
 Scegli tre idee da questa lista, gira questa settimana e pubblica la prossima. Poi guarda quali reel portano messaggi, prenotazioni e commenti, e fai di più di quelli. Per il piano completo, dalle foto alle prenotazioni, leggi la guida ai [social media per ristoranti in provincia di Taranto](/blog/social-media-ristoranti-provincia-taranto).
 
-Se vuoi reel che raccontano davvero il tuo locale, scopri il nostro servizio di [video e reel per attività](/video). Oppure [raccontaci il tuo locale](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
+Giriamo reel per ristoranti e bar del territorio: guarda la nostra gestione social a [Castellaneta](/gestione-social-castellaneta), a [Mottola](/gestione-social-mottola) e a [Laterza](/gestione-social-laterza), e il servizio di [video e reel per attività](/video). Oppure [raccontaci il tuo locale](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
   },
   {
     slug: 'servizio-fotografico-ristoranti',
@@ -3011,7 +3014,7 @@ Sono uno dei segnali che Google considera, insieme alla pertinenza della scheda 
 
 ## Da dove partire
 
-Oggi stesso copia il link per chiedere recensioni dalla tua scheda Google, crea un QR code e mettilo dove i clienti lo vedono. Poi dedica mezz'ora a rispondere alle recensioni rimaste senza risposta, partendo da quelle negative. Le recensioni sono uno dei canali per farsi conoscere: gli altri li trovi nella guida su [come pubblicizzare un'attività locale in provincia di Taranto](/blog/pubblicizzare-attivita-locale-provincia-taranto).
+Oggi stesso copia il link per chiedere recensioni dalla tua scheda Google, crea un QR code e mettilo dove i clienti lo vedono. Poi dedica mezz'ora a rispondere alle recensioni rimaste senza risposta, partendo da quelle negative. Già che ci sei, controlla anche i pulsanti della scheda: leggi [cosa controllare dopo il core update di novembre 2026 e i link di prenotazione automatici](/blog/google-novembre-2026-core-update-scheda-attivita-locale). Le recensioni sono uno dei canali per farsi conoscere: gli altri li trovi nella guida su [come pubblicizzare un'attività locale in provincia di Taranto](/blog/pubblicizzare-attivita-locale-provincia-taranto).
 
 Se vuoi capire anche quanto ti porta la scheda in chiamate e visite, leggi la guida su [Google Business Profile e GA4](/blog/google-business-profile-ga4). Per una scheda e un sito che lavorano insieme, scopri i nostri [siti web per attività locali](/siti-web) oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.
 
@@ -3405,7 +3408,7 @@ Ringrazia i clienti, mostra i momenti più belli delle feste e, se le fai, comun
 - i dolci e le bevande del periodo;
 - le date e gli orari speciali, in una grafica semplice da salvare.
 
-Trovi altri spunti nelle [idee di reel per ristoranti](/blog/idee-reel-ristoranti).
+Trovi altri spunti nelle [idee di reel per ristoranti](/blog/idee-reel-ristoranti). Per il calendario completo di un ristorante, dal menu di Natale al cenone di Capodanno, leggi la guida ai [social per ristoranti a Natale e Capodanno](/blog/social-ristoranti-natale-capodanno-taranto).
 
 ### Negozi
 
@@ -3752,9 +3755,7 @@ Sono sei le voci che fanno cambiare di più il preventivo:
 
 ## Freelance, agenzia o interno: cosa cambia
 
-Un **freelance** può essere una buona scelta quando ti serve una competenza precisa, per esempio solo la pubblicazione o solo i testi. Un'**agenzia** mette insieme più persone, quindi strategia, foto, video, grafica e sponsorizzate sotto un unico riferimento. Una persona **interna** conosce bene l'azienda, ma spesso deve occuparsi anche di altro.
-
-Non esiste la scelta giusta in assoluto: conta quello che ti serve. Se vuoi capire meglio il ruolo, leggi la guida su cosa fa un [social media manager a Taranto](/blog/social-media-manager-taranto).
+La formula cambia il preventivo: un freelance copre una competenza precisa, un'agenzia ne mette insieme diverse, una persona interna è sempre presente ma spesso fa anche altro. Per scegliere, leggi la guida [agenzia o freelance per i social](/blog/agenzia-o-freelance-social-attivita-locale). Se vuoi capire meglio il ruolo, leggi la guida su cosa fa un [social media manager a Taranto](/blog/social-media-manager-taranto).
 
 > **Vuoi sapere quanto costerebbe seguire i tuoi social?** Ti mandiamo un preventivo su misura, con ogni voce spiegata: canali, contenuti, riprese e report. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
 
@@ -3914,7 +3915,7 @@ C'è un segnale che dice molto della fiducia costruita: Nunzio è stato contatta
 
 [Sublime Tentazione](/cliente/sublime-tentazione) è una gelateria e pasticceria artigianale di Palagianello. In pochi mesi le vendite sono aumentate. Secondo il titolare, l'estate con InLab ha venduto il 30% di gelato in più rispetto all'anno prima e oltre il 70% di torte in più durante la settimana.
 
-Quel "durante la settimana" è importante: non parliamo del sabato sera, quando il negozio è già pieno, ma dei giorni in cui una pasticceria di paese fatica di più. È lì che una presenza costante sui social fa la differenza.
+Quel "durante la settimana" è importante: non parliamo del sabato sera, quando il negozio è già pieno, ma dei giorni in cui una pasticceria di paese fatica di più. È lì che una presenza costante sui social fa la differenza. Se hai una pasticceria o una gelateria, trovi le idee per tutto l'anno nella guida ai [social per pasticcerie e gelaterie](/blog/social-pasticcerie-gelaterie-provincia-taranto).
 
 ## Masseria Sacramento: il 95% degli eventi sold out
 
@@ -3948,5 +3949,359 @@ Non con i soli follower. Conta quante persone ti scrivono, prenotano, chiamano o
 Scrivi su un foglio una sola frase: "Fra un anno vorrei che i social mi portassero…". Più clienti, più prenotazioni, più vendite in un giorno preciso della settimana. Quella frase è l'obiettivo da cui parte ogni piano che costruiamo.
 
 Seguiamo attività come queste a [Palagianello](/gestione-social-palagianello), a [Palagiano](/gestione-social-palagiano) e a [Taranto](/gestione-social-taranto). Scopri la nostra [gestione social](/gestione-social) oppure [mandaci la tua frase](/contatti?servizio=gestione-social): entro 24 ore ti diciamo come la trasformeremmo in un piano.`,
+  },
+  {
+    slug: 'social-pasticcerie-gelaterie-provincia-taranto',
+    title: 'Social media per pasticcerie e gelaterie in provincia di Taranto: cosa pubblicare tutto l\'anno',
+    excerpt: 'Come usare Instagram e Facebook per una pasticceria o una gelateria in provincia di Taranto: il calendario delle stagioni e delle ricorrenze, i video del laboratorio, gli ordini e le vetrine.',
+    category: 'Social media',
+    tags: ['pasticcerie', 'gelaterie', 'social media', 'taranto', 'instagram'],
+    author: 'Nicola Carpignano',
+    date: '2026-11-25',
+    cover: '/blog/social-pasticcerie-gelaterie-provincia-taranto/cover.jpg',
+    coverAlt: 'Calendario social di una pasticceria e gelateria in provincia di Taranto, dalle colombe al gelato ai panettoni',
+    published: true,
+    seoTitle: 'Social media per pasticcerie e gelaterie a Taranto | InLab',
+    seoDescription: 'Cosa pubblicare sui social per una pasticceria o gelateria in provincia di Taranto: stagioni, ricorrenze, video del laboratorio, ordini e torte su misura.',
+    content: `Una pasticceria ha un vantaggio che pochi altri negozi hanno: quello che fa è bello da guardare e fa venire voglia subito. Una gelateria ancora di più, almeno da maggio a settembre. Eppure molti profili di pasticcerie e gelaterie in provincia di Taranto pubblicano solo la foto della vetrina, a volte, quando c'è tempo. In questa guida vediamo **cosa pubblicare sui social per una pasticceria o una gelateria** durante tutto l'anno, così che i clienti si ricordino di te prima di ogni ricorrenza.
+
+**Risposta breve: segui il calendario del tuo laboratorio. Ogni stagione ha i suoi prodotti e ogni ricorrenza ha il suo picco di ordini: annunciali con qualche settimana di anticipo, mostra le mani e il laboratorio con video brevi, rendi semplice ordinare una torta su misura e rispondi in fretta ai messaggi.**
+
+## Il calendario di una pasticceria: stagioni e ricorrenze
+
+Il lavoro di una pasticceria segue l'anno, e i social devono seguirlo con un passo di anticipo:
+
+1. **Gennaio e febbraio**: dolci di Carnevale e San Valentino. È il momento delle prenotazioni per le coppie.
+2. **Marzo e aprile**: festa del papà e Pasqua, con colombe e uova. Gli ordini si raccolgono settimane prima.
+3. **Maggio e giugno**: festa della mamma, comunioni, cresime e matrimoni. Le torte su misura sono le protagoniste.
+4. **Estate**: il gelato, le granite, i gusti nuovi, le serate in piazza e i turisti in paese.
+5. **Autunno**: i dolci della tradizione, i biscotti, le prime prenotazioni per i panettoni.
+6. **Dicembre**: Natale, con panettoni, cesti e regali aziendali.
+
+Per Natale abbiamo scritto una guida a parte, valida per tutti i settori: [i social di Natale per le attività locali](/blog/social-natale-attivita-locali).
+
+![Il calendario social di una pasticceria e gelateria](/blog/social-pasticcerie-gelaterie-provincia-taranto/calendario-social-pasticceria.webp)
+
+## Cosa mostrare: il laboratorio vale più della vetrina
+
+La foto del vassoio pronto funziona, ma è uguale a quella di tutte le altre pasticcerie. Quello che ti distingue è il **come**: la crema che si monta, la glassa che cola, il gelato mantecato, le mani di chi lavora da anni. Sono video di pochi secondi che si girano con il telefono durante il lavoro, senza fermare il laboratorio.
+
+Alcune idee che funzionano bene:
+
+- il **gusto o il dolce del giorno**, sempre alla stessa ora, così le persone sanno quando guardare;
+- il **prima e dopo** di una torta su misura, dalla base alla decorazione;
+- le **persone**: chi impasta, chi decora, chi serve al banco;
+- le **domande dei clienti**, come "senza glutine?" o "si può avere più piccola?", con la risposta in un video.
+
+> **La tua pasticceria pubblica solo quando c'è tempo?** Ci occupiamo noi del piano, dei testi e della pubblicazione, seguendo le stagioni del tuo laboratorio. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
+
+## Gelateria: farsi trovare nei mesi giusti
+
+Per una gelateria la stagione è corta e va sfruttata tutta. Prima dell'apertura annuncia la data e i gusti che tornano. Durante l'estate pubblica spesso, anche nelle storie, perché le persone decidono all'ultimo dove fermarsi la sera. Aggiorna sempre orari e posizione sulla scheda Google: chi è in vacanza in zona cerca "gelateria" dal telefono e sceglie tra le prime che vede.
+
+Quando la stagione finisce, non sparire. Racconta cosa prepari in inverno, come i dolci, le torte gelato su ordinazione o i panettoni, così i clienti dell'estate restano in contatto con te.
+
+## Due esempi: Palagianello e Ferrara
+
+[Sublime Tentazione](/cliente/sublime-tentazione) è una gelateria e pasticceria artigianale di Palagianello. Per loro i contenuti seguono le stagioni del laboratorio, dal gelato d'estate ai panettoni di Natale, con una presenza costante e riconoscibile che fa venire voglia di passare in negozio.
+
+Con la [Pasticceria Naturale](/cliente/pasticceria-naturale) di Ferrara lavoriamo a distanza: strategia, idee e testi li curiamo noi, mentre foto e video li gira sul posto un videomaker che segue le nostre indicazioni. Lo stesso metodo funziona per una pasticceria del nostro territorio che non ha tempo di filmarsi da sola.
+
+## Ordini e torte su misura: dal messaggio al ritiro
+
+Molte richieste arrivano in privato su Instagram o su WhatsApp. Per non perderle:
+
+- scrivi nella bio **come si ordina** e con quanto anticipo;
+- tieni nelle storie in evidenza le torte su misura, i prodotti delle ricorrenze e le informazioni su allergeni e ritiro;
+- prepara risposte pronte per le domande più frequenti;
+- quando una ricorrenza si avvicina, ricorda la data ultima per ordinare.
+
+Se vuoi dare una mano anche con le foto dei prodotti, leggi la guida al [servizio fotografico per ristoranti](/blog/servizio-fotografico-ristoranti): i consigli su luce e piatti valgono anche per vassoi e torte.
+
+## Domande frequenti
+
+### Quante volte deve pubblicare una pasticceria?
+
+Più spesso prima delle ricorrenze e in stagione, meno nei periodi calmi. Conta la costanza: meglio tre contenuti curati a settimana che dieci in un mese e poi niente.
+
+### Servono le sponsorizzate per una gelateria?
+
+Non sempre. Diventano utili per l'apertura di stagione, per un gusto nuovo o per raggiungere chi è in vacanza nei paesi vicini, con una zona stretta intorno al negozio.
+
+## Da dove partire
+
+Prendi un calendario e segna le prossime tre ricorrenze importanti per il tuo laboratorio. Per ognuna scrivi la data in cui inizieresti a parlarne sui social e la data ultima per ordinare. È il primo piano editoriale della tua pasticceria. Se hai un negozio, trovi idee simili nella guida ai [social per negozi di ottica](/blog/social-negozi-ottica-provincia-taranto).
+
+Seguiamo pasticcerie e gelaterie del territorio: guarda la nostra gestione social a [Palagianello](/gestione-social-palagianello), a [Castellaneta](/gestione-social-castellaneta) e a [Taranto](/gestione-social-taranto), e i nostri [video per attività locali](/video). Se vuoi, [mandaci le tue tre date](/contatti?servizio=gestione-social): entro 24 ore ti proponiamo cosa pubblicare per la prima.`,
+  },
+  {
+    slug: 'social-negozi-ottica-provincia-taranto',
+    title: 'Social media per negozi di ottica in provincia di Taranto: far scegliere l\'occhiale prima di entrare',
+    excerpt: 'Come usare Instagram e Facebook per un negozio di ottica in provincia di Taranto: reel sulle montature, le persone del negozio, i brand, le lenti spiegate semplici e i messaggi per prenotare.',
+    category: 'Social media',
+    tags: ['ottica', 'negozi', 'social media', 'taranto', 'reel'],
+    author: 'Nicola Carpignano',
+    date: '2026-11-30',
+    cover: '/blog/social-negozi-ottica-provincia-taranto/cover.jpg',
+    coverAlt: 'Montature in vetrina e idee di reel per un negozio di ottica in provincia di Taranto',
+    published: true,
+    seoTitle: 'Social media per negozi di ottica a Taranto | InLab',
+    seoDescription: 'Social per un negozio di ottica in provincia di Taranto: reel sulle montature, ottici in primo piano, lenti spiegate semplici e messaggi per la prova.',
+    content: `Scegliere un paio di occhiali è un acquisto personale: si guarda, si prova, si chiede un parere. Proprio per questo i social sono utili a un negozio di ottica. Prima ancora di entrare, le persone possono vedere le montature, capire che stile ha il negozio e conoscere chi le servirà. In questa guida vediamo **come usare i social per un negozio di ottica** in provincia di Taranto, con idee concrete che non richiedono un set fotografico.
+
+**Risposta breve: mostra le montature indossate, non solo in vetrina. Metti in primo piano gli ottici e il clima del negozio, spiega lenti e servizi con parole semplici, presenta i brand quando arrivano novità e rendi facile scrivere per fissare una prova. Pochi reel curati al mese funzionano meglio di tante foto di prodotto tutte uguali.**
+
+## Montature indossate: il contenuto che fa decidere
+
+Una montatura appoggiata sul banco dice poco. La stessa montatura indossata da una persona, con un viso, un taglio di capelli e un sorriso, aiuta chi guarda a immaginarsi. Alcuni formati semplici:
+
+- il **prima e dopo**: lo stesso viso con tre montature diverse;
+- le **forme per tipo di viso**, raccontate in modo leggero;
+- i **colori della stagione** e le novità appena arrivate;
+- il **sole**: in Puglia gli occhiali da sole si vendono per molti mesi, e meritano contenuti propri da primavera a fine estate.
+
+![Le idee di contenuti per un negozio di ottica](/blog/social-negozi-ottica-provincia-taranto/idee-social-ottica.webp)
+
+## Le persone del negozio fanno la differenza
+
+In un paese le persone scelgono l'ottico anche per chi c'è dietro al banco. Per questo vale la pena farsi vedere: chi consiglia le montature, chi segue i bambini alla prima visita, chi sistema un occhiale rotto in pochi minuti. Non servono video costruiti: bastano momenti veri, con il permesso dei clienti quando compaiono.
+
+È quello che facciamo con [Vision Ottica Capone](/cliente/vision-ottica), con due sedi a Palagianello e a Mottola. Per loro curiamo la strategia, le idee e i testi dei reel e la pubblicazione, per raccontare online lo stesso clima che si respira in negozio, grazie agli ottici e al loro staff.
+
+> **Il tuo negozio di ottica ha bei prodotti ma pochi messaggi dai social?** Prepariamo idee, testi e reel che mostrano montature, persone e servizi. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
+
+## Spiegare lenti e servizi senza termini tecnici
+
+Molti clienti non sanno che differenza c'è tra due tipi di lenti, o quali servizi trovano in negozio. Un video di trenta secondi che risponde a una domanda frequente vale più di un volantino. Qualche esempio:
+
+- "Quanto tempo serve per avere gli occhiali nuovi?";
+- "Si possono cambiare solo le lenti tenendo la mia montatura?";
+- "Che cosa si fa durante il controllo della vista in negozio?".
+
+Usa un linguaggio semplice e lascia ai professionisti in negozio i consigli personali: sui social si spiega, la prova si fa di persona.
+
+[Ottica Occhi Blu](/cliente/ottica-occhiblu) a Castellaneta propone occhiali per tutti i budget. Con loro realizziamo video promozionali e contenuti simpatici che spiegano i servizi in modo chiaro, così il negozio si avvicina a un pubblico ampio.
+
+## Brand, offerte e momenti dell'anno
+
+I brand piacciono, ma un post con il solo logo passa inosservato. Presentali con le montature indossate e con una frase su per chi sono pensati. Per le offerte, scegli pochi momenti forti: il rientro a scuola, l'arrivo dell'estate per gli occhiali da sole, le feste per i regali. Ricorda sempre fino a quando vale l'offerta e come prenotare.
+
+Se vuoi far vedere questi contenuti anche a chi non ti segue ancora, una sponsorizzata su una zona stretta intorno al negozio può aiutare. Trovi come impostarla nella guida alle [sponsorizzate Instagram per attività locali](/blog/sponsorizzate-instagram-attivita-locali).
+
+## Domande frequenti
+
+### Un negozio di ottica deve essere anche su TikTok?
+
+Non è obbligatorio. Se hai già reel che funzionano su Instagram, puoi provarli anche su TikTok senza grandi costi in più. Prima conviene però fare bene un canale.
+
+### Come si gestiscono le foto dei clienti che provano gli occhiali?
+
+Si pubblicano solo con il loro consenso, meglio se scritto. In alternativa si usano lo staff o persone che collaborano con il negozio.
+
+## Da dove partire
+
+Questa settimana scegli le cinque montature che vendi di più e chiedi a qualcuno del negozio di indossarle davanti alla vetrina, con luce naturale. Sono il tuo primo reel e la base per capire cosa piace ai tuoi clienti.
+
+Seguiamo negozi di ottica e attività del territorio: guarda la nostra gestione social a [Mottola](/gestione-social-mottola), a [Castellaneta](/gestione-social-castellaneta) e a [Palagianello](/gestione-social-palagianello), e i nostri [video per attività locali](/video). Quando hai il primo video, [scrivici](/contatti?servizio=gestione-social): entro 24 ore ti diciamo come trasformarlo in un piano per il mese.`,
+  },
+  {
+    slug: 'google-novembre-2026-core-update-scheda-attivita-locale',
+    title: 'Google a novembre 2026: core update e link sulla scheda, cosa controllare per un\'attività in provincia di Taranto',
+    excerpt: 'Il core update di Google di novembre 2026 si è concluso il 24/11 e sulla scheda Google possono comparire link di prenotazione aggiunti da partner esterni. Cosa controllare oggi.',
+    category: 'SEO',
+    tags: ['google', 'core update', 'google business profile', 'seo locale', 'taranto'],
+    author: 'Nicola Carpignano',
+    date: '2026-11-30',
+    cover: '/blog/google-novembre-2026-core-update-scheda-attivita-locale/cover.jpg',
+    coverAlt: 'Le verifiche da fare su sito e scheda Google dopo il core update di novembre 2026',
+    published: true,
+    seoTitle: 'Core update Google novembre 2026: cosa controllare | InLab',
+    seoDescription: 'Core update di Google di novembre 2026 e link automatici sulla scheda Google: cosa controllare su sito e scheda per un\'attività in provincia di Taranto.',
+    content: `Se in questi giorni hai visto il tuo sito salire o scendere su Google senza aver cambiato nulla, non è un caso. Il 10 novembre 2026 Google ha avviato un **core update**, cioè un aggiornamento generale del modo in cui ordina i risultati di ricerca, e il rilascio si è concluso il 24 novembre. Nello stesso periodo molte attività stanno trovando sulla propria **scheda Google** link di prenotazione o di ordine che non hanno mai inserito. In questa guida vediamo cosa è successo e cosa controllare, senza allarmismi.
+
+**Risposta breve: il core update di novembre 2026 vale per tutte le lingue ed è durato dal 10 al 24 novembre, quindi oscillazioni di posizione in quei giorni sono normali. Non servono interventi d'urgenza: controlla che le pagine importanti rispondano davvero alle domande dei clienti. Sulla scheda Google, verifica i link di prenotazione e di ordine: alcuni possono essere aggiunti in automatico da partner esterni.**
+
+## Cos'è il core update di novembre 2026
+
+Google lo ha annunciato sul [Search Status Dashboard](https://status.search.google.com/): è partito il 10 novembre 2026, riguarda tutte le lingue e il rilascio si è concluso il 24 novembre, dopo circa due settimane. Sullo stesso dashboard Google ha già preannunciato un nuovo core update per dicembre 2026. Un core update non è una penalizzazione di un sito preciso: Google rivede in generale come valuta i contenuti, e alcune pagine guadagnano posizioni mentre altre ne perdono.
+
+Per questi aggiornamenti Google non dà istruzioni specifiche. Il consiglio resta quello della sua [guida ufficiale sui core update](https://developers.google.com/search/docs/appearance/core-updates): pubblicare contenuti utili, scritti per le persone e non solo per i motori di ricerca.
+
+## Cosa controllare sul sito
+
+Ora che il rilascio è finito, confronta in Search Console le settimane prima del 10 novembre con quelle dopo il 24, guardando le pagine più importanti. Poi parti da queste domande:
+
+1. **Le pagine dei servizi rispondono alle domande vere dei clienti?** Cosa fai, dove, per chi, come contattarti.
+2. **Ogni pagina ha un argomento chiaro**, senza testi copiati uguali su più pagine?
+3. **Il sito si apre bene dal telefono** e i contatti si trovano subito?
+4. **Le informazioni sono aggiornate**: orari, servizi, indirizzo, foto?
+
+Un esempio: per lo [Studio Dentistico Ricciardi](/casi-studio/ricciardi) di Palagiano il sito ha una pagina chiara per ogni trattamento, con i contatti sempre a portata di mano. È il tipo di struttura che aiuta sia le persone sia Google a capire subito di cosa parla ogni pagina.
+
+> **Il tuo sito ha perso posizioni o non sai se è a posto?** Controlliamo sito e scheda Google e ti diciamo cosa sistemare per primo. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
+
+## Scheda Google: i link di prenotazione che non hai messo tu
+
+Sulla scheda Google possono comparire link per prenotare un appuntamento o ordinare cibo. La [guida ufficiale di Google Business Profile](https://support.google.com/business/answer/6218037) spiega che questi link possono essere aggiunti **automaticamente da partner esterni**, cioè servizi di prenotazione collegati a Google. Nelle ultime settimane diversi titolari hanno segnalato link mai inseriti, e alcuni non portano alla pagina giusta.
+
+Per un ristorante, un centro estetico o uno studio è un dettaglio importante: se il pulsante "Prenota" manda a un servizio che non usi, il cliente si perde.
+
+![Le verifiche da fare su sito e scheda Google](/blog/google-novembre-2026-core-update-scheda-attivita-locale/verifiche-sito-scheda-google.webp)
+
+## Come verificare e togliere un link dalla scheda
+
+1. Apri la gestione della scheda Google dal tuo account.
+2. Cerca la sezione dei link per prenotazioni, appuntamenti od ordini.
+3. Controlla ogni link: deve portare al tuo sistema di prenotazione o al tuo sito.
+4. Se un link arriva da un partner esterno che non usi, segui l'opzione per rimuovere il fornitore indicata nella guida di Google.
+5. Aggiungi tu il link giusto, per esempio la pagina contatti del sito o il tuo sistema di prenotazione.
+
+Per capire quante chiamate e visite ti porta la scheda, leggi la guida su [Google Business Profile e GA4](/blog/google-business-profile-ga4). Per le recensioni, la guida su [come chiederle e rispondere](/blog/recensioni-google-come-chiederle-rispondere).
+
+## Domande frequenti
+
+### Devo cambiare il sito durante un core update?
+
+No. Durante il rilascio le posizioni possono oscillare. Meglio aspettare la fine, come quella del 24 novembre, guardare i dati e poi migliorare le pagine che rispondono peggio alle domande dei clienti.
+
+### Chi aggiunge i link di prenotazione sulla mia scheda Google?
+
+Possono arrivare da partner esterni collegati a Google. Se non li riconosci, verificali dalla gestione della scheda e rimuovi il fornitore che non usi.
+
+## Da dove partire
+
+Oggi stesso cerca la tua attività su Google dal telefono, come farebbe un cliente. Tocca ogni pulsante della scheda, "Prenota", "Ordina", "Sito", "Chiama", e annota quelli che non portano dove dovrebbero.
+
+Seguiamo sito e scheda Google di attività del territorio: guarda la nostra agenzia di comunicazione a [Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Massafra](/agenzia-comunicazione-massafra). Se trovi qualcosa che non va, [mandaci l'elenco](/contatti): entro 24 ore ti diciamo da dove partire.`,
+  },
+  {
+    slug: 'agenzia-o-freelance-social-attivita-locale',
+    title: 'Agenzia o freelance per i social: cosa conviene a un\'attività locale in provincia di Taranto',
+    excerpt: 'Agenzia, freelance o una persona interna per i social? Come scegliere in base a tempo, riprese, sponsorizzate e continuità, con esempi di attività in provincia di Taranto.',
+    category: 'Social media',
+    tags: ['gestione social', 'agenzia', 'freelance', 'social media manager', 'taranto'],
+    author: 'Nicola Carpignano',
+    date: '2026-12-01',
+    cover: '/blog/agenzia-o-freelance-social-attivita-locale/cover.jpg',
+    coverAlt: 'Agenzia, freelance o persona interna: le domande per scegliere chi segue i social di un\'attività locale',
+    published: true,
+    seoTitle: 'Agenzia o freelance per i social: cosa conviene | InLab',
+    seoDescription: 'Agenzia o freelance per i social di un\'attività locale? Come scegliere in base a tempo, riprese, sponsorizzate e continuità, con esempi da Taranto.',
+    content: `Chi decide di non gestire più i social da solo si trova davanti a una scelta: un'agenzia, un freelance o una persona interna. Non esiste una risposta valida per tutti. Conta che cosa ti serve davvero ogni mese. In questa guida trasformiamo la scelta in poche domande concrete, con esempi di attività in provincia di Taranto.
+
+**Risposta breve: un freelance conviene quando ti serve una competenza precisa e hai già foto, video e idee. Un'agenzia conviene quando servono più competenze insieme (strategia, riprese, grafica, sponsorizzate) e continuità anche quando qualcuno è in ferie. Una persona interna conviene quando i social sono una parte fissa del lavoro e c'è qualcuno che li può seguire ogni giorno.**
+
+## Le cinque domande per scegliere
+
+1. **Quanto tempo hai tu?** Se non hai nemmeno il tempo di mandare le foto, ti serve qualcuno che le produca.
+2. **Chi fa le riprese?** Se i contenuti vanno girati nella tua attività, serve qualcuno che venga sul posto o che coordini chi lo fa.
+3. **Ti servono le sponsorizzate?** Gestire le campagne è un mestiere diverso dal pubblicare post.
+4. **Cosa succede ad agosto o a Natale?** I social non vanno in ferie: chiedi chi pubblica quando la persona di riferimento non c'è.
+5. **Chi decide la strategia?** Pubblicare è l'ultimo passaggio. Prima vengono obiettivi, piano e misura dei risultati.
+
+![Agenzia, freelance o persona interna: le cinque domande](/blog/agenzia-o-freelance-social-attivita-locale/agenzia-freelance-interno.webp)
+
+## Quando conviene un freelance
+
+Un freelance bravo è una risorsa preziosa quando il lavoro è definito: scrivere i testi, montare i video che giri tu, pubblicare secondo un piano già deciso. Il rapporto è diretto e veloce. Il limite è la copertura: una persona sola non può fare bene strategia, riprese, grafica e campagne nello stesso momento, e quando si ferma si ferma tutto.
+
+## Quando conviene un'agenzia
+
+Un'agenzia ha senso quando servono più competenze insieme e quando i social devono portare risultati misurabili, non solo presenza. Con [Olio Vanessa](/cliente/olio-vanessa) di Castellaneta seguiamo tutto: strategia, foto, video e grafiche. Con [Inox Racing Puglia](/cliente/inox-racing-puglia) il lavoro è diverso: seguiamo la strategia e supportiamo il titolare nella pubblicazione dei contenuti. Un'agenzia può modulare il servizio in base a quello che l'attività sa già fare.
+
+> **Non sai se ti serve un'agenzia o una persona sola?** Ti diciamo con onestà cosa conviene alla tua attività, anche se la risposta non siamo noi. [Chiedi un preventivo gratuito](/contatti?servizio=gestione-social): rispondiamo entro 24 ore.
+
+## Quando conviene una persona interna
+
+Se pubblichi ogni giorno, rispondi a molti messaggi e hai bisogno di qualcuno sempre presente in negozio o in azienda, una persona interna può avere senso. Funziona meglio se ha una formazione specifica e se qualcuno le dà una strategia: spesso la soluzione più solida è una persona interna che produce i contenuti, affiancata da un'agenzia che costruisce il piano e segue le campagne.
+
+## Gli errori più comuni nella scelta
+
+- **Scegliere solo in base al preventivo**, senza confrontare cosa è incluso. Le voci da guardare sono nella guida su [quanto costa un social media manager in Puglia](/blog/quanto-costa-social-media-manager-puglia).
+- **Affidare tutto a chi "sa usare Instagram"**: usare un social da utente è diverso dal farlo lavorare per un'attività.
+- **Non chiedere come si misurano i risultati**: fin dal primo mese devi sapere cosa guarderete insieme.
+
+## Domande frequenti
+
+### Un freelance costa meno di un'agenzia?
+
+Non sempre, e non è la domanda giusta: conta cosa è incluso. Confronta riprese, sponsorizzate, risposte ai messaggi e report, non solo il totale.
+
+### Si può cambiare formula dopo qualche tempo?
+
+Sì. Molte attività partono con un servizio completo e poi passano a un affiancamento, quando hanno imparato a produrre i contenuti da sole. L'importante è che i profili e i materiali restino intestati a te.
+
+## Da dove partire
+
+Rispondi per iscritto alle cinque domande di questa guida. Le risposte ti diranno già quale formula cercare, e ti aiuteranno a confrontare le proposte che ricevi.
+
+Seguiamo attività del territorio con formule diverse: guarda la nostra gestione social a [Taranto](/gestione-social-taranto), a [Massafra](/gestione-social-massafra) e a [Ginosa](/gestione-social-ginosa). Se vuoi, [mandaci le tue cinque risposte](/contatti?servizio=gestione-social): entro 24 ore ti diciamo quale formula ti consiglieremmo.`,
+  },
+  {
+    slug: 'social-ristoranti-natale-capodanno-taranto',
+    title: 'Social per ristoranti a Natale e Capodanno: menu delle feste, prenotazioni e cenoni in provincia di Taranto',
+    excerpt: 'Come usare i social per riempire i tavoli delle feste: quando annunciare il menu di Natale e il cenone di Capodanno, come gestire le prenotazioni e cosa pubblicare dopo le feste.',
+    category: 'Social media',
+    tags: ['ristoranti', 'natale', 'capodanno', 'social media', 'taranto'],
+    author: 'Nicola Carpignano',
+    date: '2026-12-04',
+    cover: '/blog/social-ristoranti-natale-capodanno-taranto/cover.jpg',
+    coverAlt: 'Calendario delle feste per i social di un ristorante: menu di Natale, cenone di Capodanno e prenotazioni',
+    published: true,
+    seoTitle: 'Social per ristoranti a Natale e Capodanno | InLab',
+    seoDescription: 'Social per ristoranti a Natale e Capodanno: quando annunciare menu e cenone, come gestire le prenotazioni e cosa pubblicare dopo, con esempi da Taranto.',
+    content: `Per un ristorante le feste sono le settimane più piene dell'anno, ma anche quelle in cui si decide tutto in anticipo: chi prenota il pranzo di Natale lo fa spesso a inizio dicembre, chi cerca il cenone di Capodanno confronta i menu già a metà mese. In questa guida vediamo **come usare i social di un ristorante a Natale e Capodanno**, dal primo annuncio del menu all'ultimo tavolo libero.
+
+**Risposta breve: annuncia il menu di Natale e il cenone di Capodanno con largo anticipo, con foto vere dei piatti e una data entro cui prenotare. Rendi semplicissimo prenotare (messaggio, telefono o link), aggiorna i posti rimasti man mano e, dopo le feste, ringrazia e chiedi una recensione.**
+
+## Il calendario delle feste per un ristorante
+
+1. **Inizio dicembre:** annuncio del menu di Natale e delle date dei pranzi e delle cene aziendali.
+2. **Metà dicembre:** annuncio del cenone di Capodanno, con menu, orari e intrattenimento.
+3. **Ultime due settimane:** aggiornamenti sui posti rimasti, storie dalla cucina, promemoria con la data ultima per prenotare.
+4. **Dopo le feste:** ringraziamenti, foto delle serate e richiesta di recensione.
+
+Per il calendario di Natale valido per ogni tipo di attività, leggi la guida ai [social di Natale per le attività locali](/blog/social-natale-attivita-locali).
+
+![Il calendario delle feste per i social di un ristorante](/blog/social-ristoranti-natale-capodanno-taranto/calendario-feste-ristorante.webp)
+
+## Il menu delle feste: come presentarlo
+
+Un menu scritto su un'immagine si legge male dal telefono. Funziona meglio un carosello con una foto per ogni portata e il menu completo nell'ultima immagine, oppure un reel breve con i piatti che escono dalla cucina. Le foto devono essere quelle dei piatti veri: chi prenota vuole sapere cosa troverà in tavola.
+
+Con [Casa28](/cliente/casa28) di Castellaneta e con il ristorante del lido [Il Paradiso](/cliente/il-paradiso) a Castellaneta Marina abbiamo realizzato lo shooting fotografico dei piatti: è il tipo di materiale che, preparato prima delle feste, si usa poi per settimane su social, scheda Google e sito.
+
+> **I tavoli delle feste si riempiono tardi o all'ultimo minuto?** Prepariamo foto, menu e piano dei post per Natale e Capodanno del tuo locale. [Chiedi un preventivo gratuito](/contatti?servizio=gestione-social): rispondiamo entro 24 ore.
+
+## Prenotazioni: togliere ogni ostacolo
+
+- Scrivi in ogni post **come si prenota**: messaggio su Instagram, WhatsApp o telefono.
+- Indica una **data ultima** per prenotare il cenone: crea la giusta urgenza senza inventare scarsità.
+- Prepara **risposte pronte** alle domande frequenti: menu per bambini, opzioni vegetariane, allergie, orari.
+- Tieni aggiornata la **scheda Google** con gli orari delle feste e le chiusure.
+
+## Le storie nelle settimane più piene
+
+Nelle ultime due settimane le storie sono il formato più utile: la preparazione in cucina, la sala allestita, il conto alla rovescia, i posti rimasti. Per un locale con una proposta ampia, come [Sottoscala](/cliente/sottoscala) a Mottola, tra cocktail e cucina, sono il modo più veloce per dire ogni giorno cosa succede nel locale.
+
+## Dopo le feste: non sparire
+
+Il 2 gennaio molti locali smettono di pubblicare. È un errore: è il momento migliore per ringraziare, mostrare le foto delle serate e chiedere una recensione a chi ha festeggiato da te. Le recensioni di gennaio aiutano chi sceglierà il locale nei mesi successivi.
+
+## Domande frequenti
+
+### Quando annunciare il cenone di Capodanno sui social?
+
+Di solito a metà dicembre, dopo il menu di Natale, con una data ultima per prenotare e aggiornamenti sui posti rimasti.
+
+### Servono le sponsorizzate per il cenone?
+
+Possono aiutare se hai molti posti da riempire: una campagna su una zona stretta intorno al locale, con il menu e il modo per prenotare, può bastare.
+
+## Da dove partire
+
+Questa settimana fotografa i piatti del menu delle feste con luce naturale e decidi la data ultima per prenotare il cenone. Con questi due elementi il primo post è già pronto.
+
+Seguiamo i social di ristoranti e locali del territorio: guarda la nostra gestione social a [Castellaneta](/gestione-social-castellaneta), a [Mottola](/gestione-social-mottola) e a [Taranto](/gestione-social-taranto). Se vuoi una mano per le feste, [scrivici adesso](/contatti?servizio=gestione-social): entro 24 ore ti diciamo come impostare il calendario dei post fino all'Epifania.`,
   },
 ];

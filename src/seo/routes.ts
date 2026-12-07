@@ -27,8 +27,8 @@ export const BUSINESS = {
   name: BRAND,
   email: 'inlab.communication@gmail.com',
   telephone: '+393295654319',
-  // Indirizzo confermato da Nicola (via il 02/10, civico 26 il 03/10). Unica fonte: footer, Dove siamo, JSON-LD, llms.txt
-  street: 'Via Regina Margherita, 26',
+  // Indirizzo confermato da Nicola il 30/11 (nuova sede). Unica fonte: footer, Dove siamo, JSON-LD, llms.txt
+  street: 'Via Roma, 70',
   postalCode: '74011',
   city: 'Castellaneta',
   region: 'Puglia',
@@ -49,7 +49,7 @@ export const CITIES = ['Taranto', 'Palagiano', 'Palagianello', 'Mottola', 'Caste
 // solo la pagina /agenzia-comunicazione-{città}, nessuna pagina per servizio.
 // Le vecchie /{servizio}-massafra restano in redirect 301 (vercel.json): la
 // regola elenca solo gli slug dei servizi, quindi non tocca l'agenzia.
-export const EXTRA_AGENCY_CITIES = ['Massafra', 'Bari', 'Matera', 'Gioia del Colle', 'Castellaneta Marina', 'Ferrara', 'Crispiano', 'Statte', 'Noci', 'Martina Franca', 'Grottaglie', 'San Giorgio Ionico', 'Locorotondo', 'Alberobello', 'Santeramo in Colle', 'Altamura', 'Acquaviva delle Fonti', 'Polignano a Mare', 'Montescaglioso', 'Bernalda', 'Pulsano', 'Manduria', 'Cisternino', 'Ceglie Messapica', 'Ostuni', 'Putignano', 'Castellana Grotte', 'Conversano', 'Pisticci', 'Policoro', 'Francavilla Fontana', 'Lecce', 'Nardò', 'Gallipoli', 'Fasano', 'Monopoli', 'Turi', 'Molfetta', 'Scanzano Jonico', 'Ferrandina', 'Sava', 'Galatina', 'Otranto', 'Brindisi', 'Cassano delle Murge', 'Trani', 'Barletta', 'Andria', 'Nova Siri', 'Potenza', 'Leporano', 'Lizzano', 'Copertino', 'Maglie', 'Mesagne', 'Carovigno', 'Bitonto', 'Corato', 'Tursi', 'Montalbano Jonico', "San Marzano di San Giuseppe", "Maruggio", "Tricase", "Castrignano del Capo", "Oria", "Bisceglie", "Giovinazzo", "Rutigliano", "Rotondella", "Irsina"];
+export const EXTRA_AGENCY_CITIES = ['Massafra', 'Bari', 'Matera', 'Gioia del Colle', 'Castellaneta Marina', 'Ferrara', 'Crispiano', 'Statte', 'Noci', 'Martina Franca', 'Grottaglie', 'San Giorgio Ionico', 'Locorotondo', 'Alberobello', 'Santeramo in Colle', 'Altamura', 'Acquaviva delle Fonti', 'Polignano a Mare', 'Montescaglioso', 'Bernalda', 'Pulsano', 'Manduria', 'Cisternino', 'Ceglie Messapica', 'Ostuni', 'Putignano', 'Castellana Grotte', 'Conversano', 'Pisticci', 'Policoro', 'Francavilla Fontana', 'Lecce', 'Nardò', 'Gallipoli', 'Fasano', 'Monopoli', 'Turi', 'Molfetta', 'Scanzano Jonico', 'Ferrandina', 'Sava', 'Galatina', 'Otranto', 'Brindisi', 'Cassano delle Murge', 'Trani', 'Barletta', 'Andria', 'Nova Siri', 'Potenza', 'Leporano', 'Lizzano', 'Copertino', 'Maglie', 'Mesagne', 'Carovigno', 'Bitonto', 'Corato', 'Tursi', 'Montalbano Jonico', "San Marzano di San Giuseppe", "Maruggio", "Tricase", "Castrignano del Capo", "Oria", "Bisceglie", "Giovinazzo", "Rutigliano", "Rotondella", "Irsina", "Ugento", "Casarano", "Leverano", "San Vito dei Normanni", "Mola di Bari", "Ruvo di Puglia", "Modugno", "Canosa di Puglia", "Melfi", "Venosa", "Carosino", "Porto Cesareo", "Squinzano", "Cellino San Marco", "Casamassima", "Terlizzi", "Noicattaro", "Margherita di Savoia", "Rionero in Vulture", "Miglionico"];
 /** Parte dell'indirizzo della città: "Gravina in Puglia" → "gravina-in-puglia". */
 export const citySlug = (c: string) => c.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 /** Pagine "Agenzia di comunicazione e marketing a {città}": tutte le città,
@@ -58,7 +58,7 @@ export const AGENCY_CITIES = [...CITIES, ...EXTRA_AGENCY_CITIES];
 /** Pagine servizio in più fuori da CITIES (servizio → città). Brief SEO 05/10, decisione di
  *  Nicola: solo gestione social a Massafra, Gioia del Colle e Bari; gli altri servizi no. */
 export const EXTRA_SERVICE_CITIES: Record<string, string[]> = {
-  'gestione-social': ['Massafra', 'Gioia del Colle', 'Bari', 'Castellaneta Marina', 'Ferrara', 'Crispiano', 'Statte', 'Noci', 'Martina Franca', 'Grottaglie', 'San Giorgio Ionico', 'Locorotondo', 'Alberobello', 'Santeramo in Colle', 'Altamura', 'Acquaviva delle Fonti', 'Polignano a Mare', 'Montescaglioso', 'Bernalda', 'Pulsano', 'Manduria', 'Cisternino', 'Ceglie Messapica', 'Ostuni', 'Putignano', 'Castellana Grotte', 'Conversano', 'Pisticci', 'Policoro', 'Francavilla Fontana', 'Lecce', 'Nardò', 'Gallipoli', 'Fasano', 'Monopoli', 'Turi', 'Molfetta', 'Scanzano Jonico', 'Ferrandina', 'Sava', 'Galatina', 'Otranto', 'Brindisi', 'Cassano delle Murge', 'Trani', 'Barletta', 'Andria', 'Nova Siri', 'Potenza', 'Leporano', 'Lizzano', 'Copertino', 'Maglie', 'Mesagne', 'Carovigno', 'Bitonto', 'Corato', 'Tursi', 'Montalbano Jonico', "San Marzano di San Giuseppe", "Maruggio", "Tricase", "Castrignano del Capo", "Oria", "Bisceglie", "Giovinazzo", "Rutigliano", "Rotondella", "Irsina"],
+  'gestione-social': ['Massafra', 'Gioia del Colle', 'Bari', 'Castellaneta Marina', 'Ferrara', 'Crispiano', 'Statte', 'Noci', 'Martina Franca', 'Grottaglie', 'San Giorgio Ionico', 'Locorotondo', 'Alberobello', 'Santeramo in Colle', 'Altamura', 'Acquaviva delle Fonti', 'Polignano a Mare', 'Montescaglioso', 'Bernalda', 'Pulsano', 'Manduria', 'Cisternino', 'Ceglie Messapica', 'Ostuni', 'Putignano', 'Castellana Grotte', 'Conversano', 'Pisticci', 'Policoro', 'Francavilla Fontana', 'Lecce', 'Nardò', 'Gallipoli', 'Fasano', 'Monopoli', 'Turi', 'Molfetta', 'Scanzano Jonico', 'Ferrandina', 'Sava', 'Galatina', 'Otranto', 'Brindisi', 'Cassano delle Murge', 'Trani', 'Barletta', 'Andria', 'Nova Siri', 'Potenza', 'Leporano', 'Lizzano', 'Copertino', 'Maglie', 'Mesagne', 'Carovigno', 'Bitonto', 'Corato', 'Tursi', 'Montalbano Jonico', "San Marzano di San Giuseppe", "Maruggio", "Tricase", "Castrignano del Capo", "Oria", "Bisceglie", "Giovinazzo", "Rutigliano", "Rotondella", "Irsina", "Ugento", "Casarano", "Leverano", "San Vito dei Normanni", "Mola di Bari", "Ruvo di Puglia", "Modugno", "Canosa di Puglia", "Melfi", "Venosa", "Carosino", "Porto Cesareo", "Squinzano", "Cellino San Marco", "Casamassima", "Terlizzi", "Noicattaro", "Margherita di Savoia", "Rionero in Vulture", "Miglionico"],
 };
 /** Pagine servizio×città mai lette da Google: `noindex, follow` e fuori sitemap, restano
  *  online e raggiungibili dai link (analisi SEO 08/11, R2). Per annullare basta togliere
@@ -459,8 +459,12 @@ export const getSeo = (rawPath: string): Seo => {
       // Gestione social (brief SEO 12/11, GS-1): "Gestione social media a {Città} | InLab",
       // senza " | InLab" se supera i 60 caratteri; Taranto con title e description propri
       // Castrignano del Capo: title con Santa Maria di Leuca, il nome che la gente cerca (SEO 23/11, lotto 8)
+      // T1 (brief SEO 30/11): test del title su 5 pagine del lotto 8; San Marzano, Oria, Bisceglie e
+      // Rotondella restano come controllo. Si misura entro il 28/12: per annullare basta svuotare il set.
+      const GS_TITLE_TEST = new Set(['Tricase', 'Giovinazzo', 'Rutigliano', 'Maruggio', 'Irsina']);
       const gsTitle = (c: string) => c === 'Taranto' ? 'Gestione social media a Taranto | Agenzia InLab'
         : c === 'Castrignano del Capo' ? 'Gestione social media a Santa Maria di Leuca | InLab'
+        : GS_TITLE_TEST.has(c) ? `Social media manager ${aCity(c)}: gestione social | InLab`
         : [`Gestione social media ${aCity(c)} | InLab`, `Gestione social media ${aCity(c)}`].find((t) => t.length <= 60) || `Gestione social media ${aCity(c)}`;
       const gsTaranto = 'Gestione social media per aziende di Taranto: piano editoriale, reel, foto, community e sponsorizzate. Agenzia da Castellaneta, preventivo gratuito.';
       const isGs = s.slug === 'gestione-social';

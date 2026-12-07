@@ -45,6 +45,7 @@ import { DEFAULT_CASES, isPublishedCase, hasPublishedCase } from "./data/caseStu
 import { AnimatedStats, FinalCTA } from "./sections/StatsAndCTA";
 import { cld, cldVideo, cldVideoPoster } from "./lib/media";
 import { workAlt } from "./lib/altText";
+import { CONTACTS, serverMessage } from "./lib/serverMessage";
 // Pagine dei casi studio caricate solo quando servono (chunk separato)
 const CasePage = lazy(() => import("./pages/CaseStudyPages").then(m => ({ default: m.CasePage })));
 const PagePrivacy = lazy(() => import("./pages/PrivacyPage").then(m => ({ default: m.PagePrivacy })));
@@ -254,7 +255,7 @@ const Navbar = () => {
   ];
  
   return (
-    <nav className={scrolled ? "nb-touch nav-scrolled" : "nb-touch"} style={{
+    <nav data-lastmod="ignore" className={scrolled ? "nb-touch nav-scrolled" : "nb-touch"} style={{
       position:"fixed",top:0,left:0,right:0,zIndex:100,
       padding: scrolled ? "14px 0":"26px 0",
       transition:"padding .4s,background .4s,border-color .4s",
@@ -310,7 +311,7 @@ const Navbar = () => {
 const Footer = () => {
   const { go } = useRouter();
   return (
-    <footer style={{borderTop:".5px solid var(--b)",padding:"4rem 2rem 2.5rem"}}>
+    <footer data-lastmod="ignore" style={{borderTop:".5px solid var(--b)",padding:"4rem 2rem 2.5rem"}}>
       <div style={{maxWidth:1280,margin:"0 auto"}}>
         <div style={{display:"grid",gridTemplateColumns:"2fr 1fr 1fr",gap:"3rem",marginBottom:"3rem"}} className="grid-1-mob">
           <div>
@@ -819,7 +820,7 @@ const ServiceExamples = ({ slug }: { slug: string }) => {
               <h3 style={{fontFamily:"var(--fd)",fontSize:"clamp(1.8rem,3vw,2.6rem)",lineHeight:.95,marginBottom:"1rem",textTransform:"uppercase"}}>{site.title}</h3>
               <p style={{fontSize:15.5,color:"var(--m)",lineHeight:1.75,marginBottom:"1.6rem"}}>{site.desc}</p>
               <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
-                <a className="btn btn-p" href={site.url} target="_blank" rel="noreferrer">Visita il sito <ArrowUpRight size={14}/></a>
+                <a className="btn btn-p" href={/^https:\/\//i.test(site.url.trim()) ? site.url.trim() : undefined} target="_blank" rel="noreferrer">Visita il sito <ArrowUpRight size={14}/></a>
                 {site.caseStudy && cases.some((x: any)=>x.id===site.caseStudy) && <Link to={`/casi-studio/${site.caseStudy}`} className="btn btn-g">Leggi il caso studio</Link>}
               </div>
             </div>
@@ -1403,14 +1404,14 @@ const PageContatti = () => {
           website: honeypot, formToken: await tokenForSubmit(), page: window.location.pathname, attribution: getAttribution(),
         }),
       });
-      if (r.status === 429) { setError("Hai inviato troppe richieste. Riprova tra un'ora o scrivici a inlab.communication@gmail.com"); return; }
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      // M1: con un errore si mostra il messaggio del server (tetto pieno, database fermo: email e telefono)
+      if (!r.ok) { setError(await serverMessage(r, `Invio non riuscito. Riprova tra qualche istante, oppure ${CONTACTS}.`)); return; }
       setSent(true);
       // campo trappola pieno: il server ha scartato l'invio, quindi non è un lead (Direttore 23/11)
       if (!honeypot) gaEvent('generate_lead', { method: 'modulo_contatti', service: form.servizio || 'non indicato' });
     } catch(e){
       console.error('Save contact failed',e);
-      setError("Invio non riuscito. Riprova tra qualche istante o scrivici a inlab.communication@gmail.com");
+      setError("Invio non riuscito. Riprova tra qualche istante, scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319");
     } finally {
       setSending(false);
     }
@@ -1729,7 +1730,8 @@ const PageAgenziaCitta = ({city}: {city: string}) => {
 
       <BlogCityLinks city={city}/>
 
-      <section style={{padding:"5rem 2rem",borderBottom:".5px solid var(--b)"}}>
+      {/* data-lastmod="ignore": link alle altre città, fuori dall'impronta della lastmod (T3, analista 30/11) */}
+      <section data-lastmod="ignore" style={{padding:"5rem 2rem",borderBottom:".5px solid var(--b)"}}>
         <div style={{maxWidth:1280,margin:"0 auto"}}>
           <p className="section-label" style={{marginBottom:"1.5rem"}}>Agenzia anche in queste città</p>
           <div style={{display:"flex",flexWrap:"wrap",gap:8}}>
@@ -1817,7 +1819,7 @@ const BlogCityLinks = ({city}: {city: string}) => {
   const slugs=(BLOG_CITY_LINKS[city]||[]).filter(s=>BLOG_TITLES[s]);
   if(slugs.length<2) return null;
   return (
-    <section style={{padding:"4rem 2rem",borderBottom:".5px solid var(--b)"}}>
+    <section data-lastmod="ignore" style={{padding:"4rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto"}}>
         <h2 className="section-label" style={{marginBottom:"1.2rem"}}>Dal blog: idee per le attività di {city}</h2>
         <ul style={{listStyle:"none",padding:0,margin:0,display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(min(100%,320px),1fr))",gap:"0 2rem"}}>
@@ -2008,8 +2010,8 @@ const PageCittaSEO = ({city, service}) => {
 
       {svc.slug==="gestione-social" && <BlogCityLinks city={cityName}/>}
 
-      {/* Other cities */}
-      <section style={{padding:"5rem 2rem",borderBottom:".5px solid var(--b)"}}>
+      {/* Other cities (data-lastmod="ignore": fuori dall'impronta della lastmod, T3) */}
+      <section data-lastmod="ignore" style={{padding:"5rem 2rem",borderBottom:".5px solid var(--b)"}}>
         <div style={{maxWidth:1280,margin:"0 auto"}}>
           <p className="section-label" style={{marginBottom:"1.5rem"}}>Operiamo anche nei paesi vicini</p>
           {/* Solo le 8 città più vicine (prima: tutte, oltre 50 link uguali in ogni pagina; analisi SEO 08/11, R1).

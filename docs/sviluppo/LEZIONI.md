@@ -22,3 +22,16 @@ Ogni voce: cosa è successo, la regola che ne viene.
 
 ## Sicurezza
 - Le regole Firestore le pubblica Nicola a mano: prima va in produzione il client compatibile, poi si pubblicano le regole. Se l'ordine è invertito, le scritture si rompono.
+
+## API (25/11)
+- **Su Vercel `req.body` è letto la prima volta che lo si usa, e lancia un'eccezione se il JSON è malformato.** Va letto una volta sola dentro un `try` (`jsonBody()` in `api/_lib/security.ts`), altrimenti un JSON rotto diventa un 500.
+- **I limiti per IP vanno pensati anche per IPv6:** una connessione ha un intero /64. La chiave del limite è `ipKey()`.
+- **Le prove dei limiti si fanno sull'emulatore Firestore**, chiamando l'handler con richieste finte: si prova il caso «oltre il tetto» senza aspettare e senza toccare la produzione. Per simulare «database giù» basta una chiave di servizio non valida: `getAdminDb()` fallisce subito, invece di restare appeso.
+- **Mai far dipendere la sicurezza da un dato scritto dal browser:** per esempio le battute «assistant» della chat, o un id di sessione prevedibile.
+- **Una build senza `VITE_FIREBASE_API_KEY` toglie la dashboard dal bundle**, perché il codice admin risulta irraggiungibile. Per controllare l'admin in una build locale serve una chiave finta (lezione dell'Analista, 25/11).
+- **Una copia di sicurezza non deve mai contenere segreti:** prima di metterci un documento di configurazione, si tolgono i campi con nomi tipo key, secret, token o password.
+
+## Messaggi e stati di errore (01/12)
+- **Il client non deve tradurre i codici HTTP in testi fissi.** Il messaggio per il visitatore lo scrive il server (`message`), e il client lo mostra così com'è. Un 429 può voler dire «hai fatto troppo tu» oppure «il sito è pieno oggi», e solo il server sa quale dei due. Lezione dal caso «tetto pieno» (M1): un messaggio sbagliato fa perdere lead veri.
+- **Quando si controlla un percorso di errore, si legge anche cosa mostra il client**, non solo cosa risponde il server.
+- **Uno stato salvato tra un deploy e l'altro non si sovrascrive mai con dati incompleti.** Se non si riesce a leggere lo stato precedente, è meglio fermare il deploy (il sito resta quello di prima) che ripartire da zero. Un 404 vero e un errore temporaneo vanno distinti.
