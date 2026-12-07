@@ -78,7 +78,11 @@ export const gaEvent = (name: string, params: Record<string, unknown> = {}) => {
 const INLAB_PHONE = '3295654319';
 export const isInlabLink = (href: string): boolean => {
   const h = href.toLowerCase();
-  if (h.startsWith('tel:') || /wa\.me|whatsapp\.com/.test(h)) return h.replace(/\D/g, '').endsWith(INLAB_PHONE);
+  if (h.startsWith('tel:')) return h.replace(/\D/g, '').endsWith(INLAB_PHONE);
+  // WhatsApp: solo il numero (percorso di wa.me o parametro phone), mai il testo precompilato
+  if (/wa\.me|whatsapp\.com/.test(h)) {
+    try { const u = new URL(h); return (u.searchParams.get('phone') || u.pathname).replace(/\D/g, '').endsWith(INLAB_PHONE); } catch { return false; }
+  }
   if (h.startsWith('mailto:')) return /^mailto:[^@?]*inlab[^@?]*@/.test(h);
   try { return /^\/(company\/)?inlab[._-]?communication\b/.test(new URL(h).pathname); } catch { return false; }
 };
