@@ -664,6 +664,7 @@ Il 2026 porta novità anche su altri fronti, come gli [obblighi sui contenuti ge
     tags: ['intelligenza artificiale', 'ai act', 'legge 132/2025', 'deepfake', 'chatbot', 'contenuti ai'],
     author: 'Nicola Carpignano',
     date: '2026-09-28',
+    updated: '2026-12-08',
     cover: '/blog/contenuti-ai-obblighi-ai-act/cover.jpg',
     coverAlt: 'Post social con l\'etichetta "Creato con AI" su un\'immagine generata',
     published: true,
@@ -736,6 +737,8 @@ La [legge 23 settembre 2025, n. 132](https://www.gazzettaufficiale.it/eli/id/202
 Le sanzioni previste dall'AI Act per le violazioni della trasparenza arrivano fino a **15 milioni di euro o al 3% del fatturato mondiale**. Ma secondo noi il rischio più concreto per una PMI è un altro: la fiducia.
 
 Un cliente che scopre che la "recensione video" o il "prima e dopo" erano generati con l'AI senza dirlo difficilmente torna. La trasparenza, al contrario, può diventare un segno di serietà. E la tendenza delle piattaforme va nella stessa direzione, come mostra l'adesione annunciata da Meta al codice di condotta.
+
+**Aggiornamento di dicembre 2026.** La [pagina di Meta sulla trasparenza dei contenuti AI](https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media/), aggiornata il 2 dicembre 2026, dice cosa succede su Instagram e Facebook se non si dichiara un'immagine, un video o un audio realistico creato o modificato in modo sostanziale con l'AI. Quando i sistemi di Meta lo rilevano, il contenuto non viene più suggerito a chi non ti segue: niente Esplora, suggerimenti dei Reel o consigli nel feed. Resta visibile solo ai tuoi follower. Se succede più volte, le conseguenze possono riguardare tutto l'account. Per un'attività locale vuol dire perdere proprio i nuovi clienti della zona: conviene usare sempre lo strumento di dichiarazione dell'AI quando pubblichi.
 
 ### Esempi per settore: quando serve l'etichetta e quando no
 
@@ -810,6 +813,7 @@ Se hai una newsletter, dai un'occhiata anche alle nuove regole sui [tracking pix
 - [AI Omnibus enters into force – Commissione europea, 27 luglio 2026](https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force)
 - [Commission publishes Code of Practice on marking and labelling of AI-generated content – Commissione europea, 10 giugno 2026](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content)
 - [Legge 23 settembre 2025, n. 132 – Gazzetta Ufficiale, 25 settembre 2025](https://www.gazzettaufficiale.it/eli/id/2025/09/25/25G00143/sg)
+- [Transparency for AI-generated media – Meta Transparency Center, aggiornata il 2 dicembre 2026](https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media/)
 - [Meta is signing the EU AI Act Code of Practice on transparency of AI-generated content – Meta, 28 luglio 2026](https://about.fb.com/news/2026/07/meta-is-signing-the-eu-ai-act-code-of-practice-on-transparency-of-ai-generated-content/)`,
   },
   {
@@ -1087,7 +1091,7 @@ Prima di firmare, fai queste domande al fornitore:
 - **"Come misurerete i risultati?"** Una risposta seria parte da Search Console e dal report sulle prestazioni dell'AI generativa.
 - **"Chi scrive i contenuti?"** Se la risposta è "l'AI, in massa, anche tradotti", ripensaci.
 
-Il nostro consiglio: se un'offerta promette di "farti comparire su ChatGPT e Google AI in 30 giorni", è un campanello d'allarme. Nessuno può garantirlo.
+Il nostro consiglio: se un'offerta promette di "farti comparire su ChatGPT e Google AI in 30 giorni", è un campanello d'allarme. Nessuno può garantirlo. Per vedere come le AI descrivono oggi la tua attività, puoi fare tu stesso [il controllo con le domande giuste a ChatGPT e Gemini](/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita).
 
 ### Un esempio pratico (ipotetico)
 
@@ -4303,5 +4307,81 @@ Possono aiutare se hai molti posti da riempire: una campagna su una zona stretta
 Questa settimana fotografa i piatti del menu delle feste con luce naturale e decidi la data ultima per prenotare il cenone. Con questi due elementi il primo post è già pronto.
 
 Seguiamo i social di ristoranti e locali del territorio: guarda la nostra gestione social a [Castellaneta](/gestione-social-castellaneta), a [Mottola](/gestione-social-mottola) e a [Taranto](/gestione-social-taranto). Se vuoi una mano per le feste, [scrivici adesso](/contatti?servizio=gestione-social): entro 24 ore ti diciamo come impostare il calendario dei post fino all'Epifania.`,
+  },
+  {
+    slug: 'come-sapere-se-chatgpt-conosce-la-tua-attivita',
+    title: 'Come sapere se ChatGPT conosce la tua attività: il controllo da fare in provincia di Taranto',
+    excerpt: 'Come controllare se ChatGPT, Gemini e le risposte AI di Google citano la tua attività: le domande da fare, cosa guardare nelle risposte e cosa sistemare su scheda Google e sito.',
+    category: 'SEO',
+    tags: ['geo', 'chatgpt', 'risposte ai', 'google', 'attività locali'],
+    author: 'Nicola Carpignano',
+    date: '2026-12-08',
+    cover: '/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita/cover.jpg',
+    coverAlt: 'Le domande da fare a ChatGPT e Gemini per controllare se citano un\'attività in provincia di Taranto',
+    published: true,
+    seoTitle: 'Come sapere se ChatGPT conosce la tua attività | InLab',
+    seoDescription: 'Come sapere se ChatGPT, Gemini e le risposte AI di Google citano la tua attività: le domande da fare, cosa guardare e cosa sistemare su scheda e sito.',
+    content: `Sempre più persone, prima di scegliere un ristorante, uno studio o un negozio, fanno una domanda a ChatGPT, a Gemini o alla ricerca di Google, che ora risponde anche con un testo scritto dall'intelligenza artificiale. Viene spontaneo chiedersi: **la mia attività compare in quelle risposte?** In questa guida vediamo come controllarlo in dieci minuti, cosa guardare e cosa sistemare, senza trucchi e senza promesse.
+
+**Risposta breve: fai alle AI le stesse domande che farebbe un cliente, per esempio "dove posso fare X a Castellaneta", e guarda se la tua attività compare, con quali informazioni e da quali fonti le prende. Se non compari o le informazioni sono sbagliate, la soluzione è quasi sempre la stessa della SEO: scheda Google completa, sito chiaro con una pagina per ogni servizio, recensioni e informazioni uguali ovunque.**
+
+## Perché controllare le risposte delle AI
+
+Le risposte delle AI non sono una vetrina a parte: si basano su quello che trovano sul web, cioè sul tuo sito, sulla scheda Google, sulle recensioni e su ciò che altri scrivono di te. Google lo dice chiaramente nella sua guida su [AI Overviews e AI Mode per chi ha un sito](https://developers.google.com/search/docs/appearance/ai-features): per comparire non servono accorgimenti speciali, valgono le stesse buone pratiche della ricerca normale.
+
+Per questo, controllare le AI è prima di tutto un modo veloce per vedere come appare la tua attività online, con gli occhi di chi non ti conosce.
+
+## Le domande da fare (come farebbe un cliente)
+
+Apri ChatGPT, Gemini e la ricerca Google dal telefono e prova domande come queste, cambiando servizio e paese:
+
+1. "Dove posso [servizio] a [paese]?", per esempio "dove posso fare lo sbiancamento dei denti a Palagiano".
+2. "Qual è un buon [tipo di attività] a [paese] o nei dintorni?".
+3. "Cosa offre [nome della tua attività]?".
+4. "Che orari ha [nome della tua attività]?".
+
+Annota per ogni risposta: se compari, cosa viene detto di te, se ci sono errori (orari, indirizzo, servizi) e quali siti vengono citati come fonte.
+
+![Le domande da fare alle AI e cosa annotare](/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita/domande-ai-attivita-locale.webp)
+
+## Cosa guardare nelle risposte
+
+- **Se compari:** bene, ma controlla che i dettagli siano giusti.
+- **Se compari con informazioni vecchie:** di solito arrivano da una scheda Google non aggiornata o da un sito che non dice chiaramente cosa fai.
+- **Se compaiono solo i concorrenti:** guarda quali siti vengono citati. Spesso hanno una pagina per ogni servizio, più recensioni e informazioni più complete.
+- **Se la risposta cita fonti:** apri quelle fonti. Ti dicono dove l'AI ha trovato le informazioni, e quindi dove intervenire.
+
+> **Vuoi sapere come appare la tua attività su Google e nelle risposte AI?** Facciamo il controllo per te e ti diciamo cosa sistemare per primo su sito e scheda. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
+
+## Cosa sistemare se non compari
+
+1. **Scheda Google completa e aggiornata:** categoria giusta, orari, servizi, foto recenti, risposte alle recensioni.
+2. **Un sito con una pagina chiara per ogni servizio**, che dice cosa fai, dove e per chi. Un esempio: se chiedi di un trattamento dentale a Palagiano, una risposta ben fatta ha bisogno di una fonte che spieghi quel trattamento. Il sito che abbiamo realizzato per lo [Studio Dentistico Ricciardi](/casi-studio/ricciardi) dedica a ciascuno la propria pagina, con i contatti per prenotare.
+3. **Informazioni uguali ovunque:** nome, indirizzo, telefono e orari identici su sito, scheda e social.
+4. **Profili social curati e collegati:** anche i contenuti di Instagram possono comparire nei risultati, come spieghiamo nella guida su [Instagram su Google](/blog/instagram-su-google-seo-profilo).
+
+Per l'approccio completo, leggi la nostra guida su [SEO per AI Overviews e GEO](/blog/seo-ai-overviews-geo-google): GEO vuol dire SEO fatta bene, anche per le AI, non trucchi nuovi.
+
+## Cosa non fare
+
+- **Non fidarti di chi promette di "metterti dentro ChatGPT".** Nessuno può garantire cosa risponderà un'AI.
+- **Non riempire il sito di testi scritti solo per le AI.** Le pagine devono servire prima di tutto alle persone.
+- **Non guardare una sola risposta.** Le risposte cambiano da una volta all'altra: ripeti il controllo ogni mese con le stesse domande e confronta.
+
+## Domande frequenti
+
+### ChatGPT usa la mia scheda Google?
+
+Non sempre in modo diretto, ma le informazioni pubbliche su di te, come sito, recensioni e directory, sono ciò che le AI trovano e riassumono. Tenerle complete e coerenti è il modo più concreto per farti descrivere bene.
+
+### Ogni quanto ripetere il controllo?
+
+Una volta al mese, con le stesse domande, è sufficiente per capire se le modifiche a sito e scheda stanno cambiando le risposte.
+
+## Da dove partire
+
+Oggi stesso fai le quattro domande di questa guida a ChatGPT, a Gemini e alla ricerca Google, e annota le risposte su un foglio. È la tua fotografia di partenza.
+
+Lavoriamo su come le attività della provincia vengono trovate e descritte online, dalla ricerca classica alle AI: trovi come nelle pagine della nostra agenzia a [Taranto](/agenzia-comunicazione-taranto), [Castellaneta](/agenzia-comunicazione-castellaneta) e [Massafra](/agenzia-comunicazione-massafra), e nel servizio di [siti web](/siti-web). Se vuoi, [mandaci il tuo foglio](/contatti): entro 24 ore ti diciamo cosa sistemare per primo.`,
   },
 ];
