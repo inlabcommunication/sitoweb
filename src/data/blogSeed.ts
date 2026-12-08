@@ -4356,7 +4356,7 @@ Annota per ogni risposta: se compari, cosa viene detto di te, se ci sono errori 
 ## Cosa sistemare se non compari
 
 1. **Scheda Google completa e aggiornata:** categoria giusta, orari, servizi, foto recenti, risposte alle recensioni.
-2. **Un sito con una pagina chiara per ogni servizio**, che dice cosa fai, dove e per chi. Un esempio: se chiedi di un trattamento dentale a Palagiano, una risposta ben fatta ha bisogno di una fonte che spieghi quel trattamento. Il sito che abbiamo realizzato per lo [Studio Dentistico Ricciardi](/casi-studio/ricciardi) dedica a ciascuno la propria pagina, con i contatti per prenotare.
+2. **Un sito con una pagina chiara per ogni servizio**, che dice cosa fai, dove e per chi. Un esempio: se chiedi di un trattamento dentale a Palagiano, una risposta ben fatta ha bisogno di una fonte che spieghi quel trattamento. Il sito che abbiamo realizzato per lo [Studio Dentistico Ricciardi](/casi-studio/ricciardi) ha pagine chiare per ogni trattamento e contatti sempre a portata di mano per prenotare una visita.
 3. **Informazioni uguali ovunque:** nome, indirizzo, telefono e orari identici su sito, scheda e social.
 4. **Profili social curati e collegati:** anche i contenuti di Instagram possono comparire nei risultati, come spieghiamo nella guida su [Instagram su Google](/blog/instagram-su-google-seo-profilo).
 
