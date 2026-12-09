@@ -32,6 +32,12 @@ Patto del team del 24/11/2026: dati, non opinioni. Si aggiunge una lezione ogni 
 - **04/12, la cartella temporanea non è un posto sicuro.** Gli script di pubblicazione erano nella cartella temporanea della sessione e si sono persi.
   - **Regola:** gli strumenti vanno nel repository, in `tools/blog-images/blog_tools.py`.
 
+- **04/12, l'analista ha corretto due frasi dell'articolo di Natale.** Sottoscala era descritto con "aperitivi e serate", parole che nella sua scheda non ci sono. La chiusura invece prometteva un piano gratuito invece di una risposta.
+  - **Regola:** un cliente si descrive solo con le parole della sua scheda pubblicata. Le chiusure promettono una risposta entro 24 ore, mai un lavoro gratuito.
+
+- **09/12, mi è sfuggito l'arrivo di Muse in Europa.** Nicola l'ha visto prima di me: la ricerca sul gruppo Meta cercava solo novità di Instagram.
+  - **Regola:** nel giro del martedì, la ricerca Meta include sempre "Meta AI" e i nuovi prodotti AI di Meta, non solo Instagram e Facebook.
+
 ## Lezioni da passare ai colleghi
 
 - **Alla SEO:**
