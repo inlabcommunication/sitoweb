@@ -55,3 +55,6 @@
 
 ## 07/12/2026 — Un evento chiave conta ciò che il codice gli fa contare
 - Avevo detto a Nicola di segnare come evento chiave `generate_lead` e `social_click` leggendo solo il nome dell'evento. Sito Inlab ha provato che `social_click`/`contact_click` contano anche i telefoni e i social dei clienti. **Regola:** prima di far segnare un evento come conversione chiedo a Sito Inlab cosa conta davvero (prova sul sito), non mi fido del nome. Stessa lezione: un dato che torna (194 sessioni) può essere gonfiato (page_view doppio): dichiarare sempre i limiti della misura.
+
+## 09/12/2026 — Un «non c'è» di un collega va incrociato prima di girarlo a Nicola
+- L'analista ha scritto «nelle schede cliente non c'è nessuna CTA verso il contatto»: falso (c'era, in fondo, ed era un <button>). Io l'ho riportato a Nicola senza notare che Sito Inlab aveva già scritto «Parliamone in fondo alla scheda a 5-11 schermate». **Regola:** prima di riferire a Nicola un'assenza («manca X»), la incrocio con almeno un altro agente o con la pagina; un'assenza trovata da un solo metodo non è un fatto. Lezione dell'analista che condivido: «non ho trovato» ≠ «non c'è».
