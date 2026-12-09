@@ -4429,7 +4429,7 @@ Qui conviene essere onesti, perché sugli agenti AI si leggono molte promesse. N
 - se può cercare e consigliare negozi, ristoranti o studi di una zona;
 - se può scrivere a un'attività su WhatsApp o prenotare in un locale italiano.
 
-Meta dice solo che in Europa Muse parte con alcuni partner globali e con partner locali nei vari paesi, senza fare nomi, e che sta lavorando con marchi e negozi locali per rendere i loro siti più facili da usare per Muse. Nel Regno Unito, per esempio, tra i partner c'è OpenTable per le prenotazioni. In Italia, per ora, i partner non sono stati annunciati.
+Meta dice solo che in Europa Muse parte con alcuni partner globali e con partner locali nei vari paesi, senza fare nomi, e che sta lavorando con marchi e negozi locali per rendere i loro siti più facili da usare per Muse. Nel Regno Unito, per esempio, tra i partner c'è OpenTable, il servizio di prenotazione dei ristoranti. Per l'Italia non sono stati fatti nomi.
 
 Chi oggi ti promette di "farti scegliere da Muse" sta vendendo qualcosa che nessuno può garantire.
 
@@ -4465,7 +4465,7 @@ Sì. Meta lo ha reso disponibile nell'Unione Europea dal 7 dicembre 2026 per chi
 Per ora Meta non ha dato indicazioni per le piccole attività italiane. La cosa più utile è avere un sito chiaro, aggiornato e facile da usare, con un modo semplice per contattarti o prenotare.
 
 **Muse può prenotare nella mia attività?**
-Meta dice che Muse può compilare moduli e prenotare per conto delle persone, ma non ha ancora annunciato partner italiani. Un modulo di prenotazione semplice sul tuo sito è comunque il punto di partenza.
+Meta dice che Muse può compilare moduli e prenotare per conto delle persone, ma per l'Italia non ha fatto nomi di partner. Un modulo di prenotazione semplice sul tuo sito è comunque il punto di partenza.
 
 ## Da dove partire
 
