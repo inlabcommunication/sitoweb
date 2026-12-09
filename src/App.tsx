@@ -1474,6 +1474,13 @@ const PageContatti = () => {
             {!sent ? (
               <>
                 <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,3.5vw,3rem)",lineHeight:.9,marginBottom:"2rem"}}>RACCONTACI<br/><span className="stroke">IL PROGETTO</span></h2>
+                {/* campo trappola anti-bot: invisibile alle persone. Nome senza significato
+                    apposta: con "website" la compilazione automatica (es. Safari) lo riempiva
+                    e il server scartava in silenzio richieste vere. Sta FUORI dal <form>
+                    (Analista 09/12): la compilazione automatica lavora sui campi del form */}
+                <input type="text" name="inlab_hp_field" value={honeypot} onChange={e=>setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true"
+                  data-1p-ignore="" data-lpignore="true"
+                  style={{position:"absolute",left:"-10000px",width:1,height:1,opacity:0}}/>
                 {/* Performance 07/12: <form> vero (Invio dalla tastiera, compilazione automatica); noValidate per tenere i nostri messaggi */}
                 <form noValidate onSubmit={e=>{e.preventDefault();submit();}} style={{display:"flex",flexDirection:"column",gap:"1rem"}}>
                   {[
@@ -1511,11 +1518,6 @@ const PageContatti = () => {
                   </div>
                   <div>
                     <label htmlFor="f-msg" style={{fontSize:12,fontWeight:500,letterSpacing:".13em",textTransform:"uppercase",color:"var(--m)",display:"block",marginBottom:6}}>Raccontaci il progetto *</label>
-                    {/* campo trappola anti-bot: invisibile alle persone. Nome senza significato
-                        apposta: con "website" la compilazione automatica (es. Safari) lo riempiva
-                        e il server scartava in silenzio richieste vere */}
-                    <input type="text" name="inlab_hp_field" value={honeypot} onChange={e=>setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true"
-                      style={{position:"absolute",left:"-10000px",width:1,height:1,opacity:0}}/>
                     <textarea id="f-msg" className="form-field" required aria-required="true" {...errProps("msg","f-msg")} rows={4} placeholder="Cosa stai cercando? Qual è il tuo obiettivo?" value={form.msg} onChange={e=>edit("msg",e.target.value)}
                       style={{width:"100%",background:"rgba(255,255,255,0.04)",border:border("msg"),borderRadius:12,padding:"12px 16px",color:"var(--t)",fontSize:16,fontFamily:"var(--fb)",resize:"vertical",transition:"border-color .2s"}}
                       onFocus={e=>e.target.style.borderColor="rgba(205,178,255,.4)"}
