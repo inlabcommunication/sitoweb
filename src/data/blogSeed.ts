@@ -4368,6 +4368,8 @@ Per l'approccio completo, leggi la nostra guida su [SEO per AI Overviews e GEO](
 - **Non riempire il sito di testi scritti solo per le AI.** Le pagine devono servire prima di tutto alle persone.
 - **Non guardare una sola risposta.** Le risposte cambiano da una volta all'altra: ripeti il controllo ogni mese con le stesse domande e confronta.
 
+Da dicembre 2026 in Italia c'è anche Muse, l'agente AI di Meta che apre i siti e compila i moduli al posto delle persone: ne parliamo nell'articolo su [cosa cambia con Muse per un'attività locale](/blog/muse-meta-agente-ai-attivita-locale).
+
 ## Domande frequenti
 
 ### ChatGPT usa la mia scheda Google?
@@ -4383,5 +4385,97 @@ Una volta al mese, con le stesse domande, è sufficiente per capire se le modifi
 Oggi stesso fai le quattro domande di questa guida a ChatGPT, a Gemini e alla ricerca Google, e annota le risposte su un foglio. È la tua fotografia di partenza.
 
 Lavoriamo su come le attività della provincia vengono trovate e descritte online, dalla ricerca classica alle AI: trovi come nelle pagine della nostra agenzia a [Taranto](/agenzia-comunicazione-taranto), [Castellaneta](/agenzia-comunicazione-castellaneta) e [Massafra](/agenzia-comunicazione-massafra), e nel servizio di [siti web](/siti-web). Se vuoi, [mandaci il tuo foglio](/contatti): entro 24 ore ti diciamo cosa sistemare per primo.`,
+  },
+  {
+    slug: 'muse-meta-agente-ai-attivita-locale',
+    title: 'Muse, l\'agente AI di Meta, arriva in Italia: cosa cambia per un\'attività in provincia di Taranto',
+    excerpt: 'Dal 7 dicembre Muse, l\'agente AI personale di Meta, è disponibile anche in Italia: apre siti, compila moduli, prenota e acquista per conto delle persone. Cosa sappiamo e cosa conviene controllare sul sito della tua attività.',
+    category: 'Strategia',
+    tags: ['muse', 'meta', 'agenti ai', 'intelligenza artificiale', 'siti web', 'attività locali'],
+    author: 'Nicola Carpignano',
+    date: '2026-12-09',
+    cover: '/blog/muse-meta-agente-ai-attivita-locale/cover.jpg',
+    coverAlt: 'Muse, l\'agente AI di Meta: un utente chiede di prenotare e l\'agente apre il sito dell\'attività e compila il modulo',
+    published: true,
+    seoTitle: 'Muse di Meta in Italia: cosa cambia per le attività | InLab',
+    seoDescription: 'Muse, l\'agente AI di Meta, è arrivato in Italia il 7 dicembre: prenota, compila moduli e acquista sui siti. Cosa cambia per un\'attività locale.',
+    content: `Dal 7 dicembre 2026 è disponibile anche in Italia **Muse**, l'agente di intelligenza artificiale personale di Meta. Non è un semplice chatbot che risponde alle domande: secondo Meta, può aprire un browser, compilare moduli, prenotare un viaggio, mandare un'email e fare acquisti per conto di chi lo usa. In questo articolo vediamo cosa sappiamo con certezza, cosa non sappiamo ancora e cosa può fare oggi un'attività della provincia di Taranto per non farsi trovare impreparata.
+
+**Risposta breve: Muse è un agente AI che agisce sui siti al posto delle persone. Per un'attività locale non cambia tutto subito, ma cambia una cosa importante: il sito deve essere chiaro e facile da usare anche per un programma, con informazioni aggiornate, servizi spiegati bene e un modo semplice per contattarti o prenotare. Sono le stesse cose che servono già ai clienti in carne e ossa.**
+
+## Cos'è Muse e da quando si può usare in Italia
+
+Meta ha annunciato l'arrivo di Muse nell'Unione Europea il 7 dicembre 2026, nel suo [comunicato ufficiale](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/). Ecco i punti confermati:
+- lo possono usare i maggiori di 18 anni;
+- funziona con l'app per iPhone e Android, sul sito muse.ai e direttamente in WhatsApp;
+- è gratuito per la maggior parte degli usi, con abbonamenti facoltativi per chi vuole fare di più;
+- arriverà sugli occhiali AI di Meta nei prossimi mesi.
+
+Negli Stati Uniti era partito a settembre e nel Regno Unito a fine novembre. L'Europa arriva per ultima, come succede spesso con i servizi di intelligenza artificiale.
+
+## Cosa può fare un agente AI come Muse
+
+La differenza rispetto a un assistente come ChatGPT è che Muse non si limita a rispondere: **fa delle azioni**. Meta, nei suoi annunci, porta esempi come prenotare un weekend sulla neve, fare la spesa della settimana, cercare regali artigianali ai mercatini di Natale, chiedere un rimborso o abbassare una bolletta. Per farlo può aprire un browser e compilare moduli.
+
+Prima delle azioni delicate, come mandare un'email o fare un acquisto, Muse chiede il permesso alla persona. Meta precisa anche che le conversazioni con Muse non vengono condivise con i suoi sistemi pubblicitari e che ognuno può decidere se le proprie conversazioni possono servire ad addestrare l'AI.
+
+![Cosa può fare Muse secondo Meta e cosa non è ancora confermato in Italia](/blog/muse-meta-agente-ai-attivita-locale/muse-cosa-sappiamo.webp)
+
+## Cosa non sappiamo ancora
+
+Qui conviene essere onesti, perché sugli agenti AI si leggono molte promesse. Nei comunicati ufficiali di Meta **non c'è scritto**:
+- se Muse parla italiano e come se la cava con le richieste in italiano;
+- da quali fonti prende le informazioni quando cerca un'attività, per esempio se usa un motore di ricerca o una mappa;
+- se può cercare e consigliare negozi, ristoranti o studi di una zona;
+- se può scrivere a un'attività su WhatsApp o prenotare in un locale italiano.
+
+Meta dice solo che in Europa Muse parte con alcuni partner globali e con partner locali nei vari paesi, senza fare nomi, e che sta lavorando con marchi e negozi locali per rendere i loro siti più facili da usare per Muse. Nel Regno Unito, per esempio, tra i partner c'è OpenTable per le prenotazioni. In Italia, per ora, i partner non sono stati annunciati.
+
+Chi oggi ti promette di "farti scegliere da Muse" sta vendendo qualcosa che nessuno può garantire.
+
+> **Vuoi sapere se il sito della tua attività è pronto per i clienti e per gli agenti AI?** Lavoriamo su informazioni, pagine dei servizi e moduli di contatto, perché siano chiari per tutti. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
+
+## Cosa cambia per un'attività in provincia di Taranto
+
+Facciamo un esempio ipotetico. Una persona di Massafra chiede a Muse di prenotare una visita da un dentista della zona per la settimana prossima. Se l'agente arriva al tuo sito, deve capire in pochi secondi cosa offri, dove sei, quando sei aperto e come si prenota. Se le informazioni sono sparse, vecchie o nascoste in un'immagine, l'agente fa fatica come farebbe una persona con poca pazienza.
+
+Per questo le cose che contano sono sempre le stesse:
+- **una pagina chiara per ogni servizio**, con testo vero e non solo immagini;
+- **indirizzo, orari e contatti uguali ovunque**: sito, scheda Google, Facebook, Instagram;
+- **un modulo di contatto o di prenotazione semplice**, con pochi campi e senza passaggi inutili;
+- **informazioni aggiornate**: chiusure per le feste, nuovi servizi, numeri di telefono.
+
+Un esempio è il sito che abbiamo realizzato per lo [Studio Dentistico Ricciardi](/casi-studio/ricciardi) di Palagiano: pagine chiare per ogni trattamento e contatti sempre a portata di mano per prenotare una visita. È il tipo di struttura che aiuta le persone, ed è quella che ha più senso preparare anche per gli agenti AI.
+
+## Cosa fare adesso, senza inseguire le mode
+
+1. **Prova tu stesso.** Se hai più di 18 anni puoi scaricare Muse o usarlo da muse.ai. Chiedigli di trovare un'attività come la tua nel tuo paese e guarda cosa succede. È lo stesso controllo che spieghiamo nella guida su [come sapere se ChatGPT conosce la tua attività](/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita).
+2. **Rileggi il sito con gli occhi di un estraneo.** Si capisce subito cosa fai, dove e come contattarti? Se la risposta è no, il problema c'è già con i clienti, non solo con l'AI.
+3. **Controlla i moduli.** Compila tu il modulo di contatto o di prenotazione dal telefono. Se è lento o confuso, va semplificato.
+4. **Non comprare scorciatoie.** Come spieghiamo nell'articolo su [SEO e risposte AI di Google](/blog/seo-ai-overviews-geo-google), non esistono trucchi per farsi scegliere dalle AI: valgono le buone pratiche di sempre.
+
+Seguiamo siti e comunicazione per attività di tutta la provincia, con l'[agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Massafra](/agenzia-comunicazione-massafra).
+
+## Domande frequenti
+
+**Muse è già disponibile in Italia?**
+Sì. Meta lo ha reso disponibile nell'Unione Europea dal 7 dicembre 2026 per chi ha almeno 18 anni, con l'app, sul sito muse.ai e in WhatsApp.
+
+**Devo fare qualcosa di speciale sul sito per Muse?**
+Per ora Meta non ha dato indicazioni per le piccole attività italiane. La cosa più utile è avere un sito chiaro, aggiornato e facile da usare, con un modo semplice per contattarti o prenotare.
+
+**Muse può prenotare nella mia attività?**
+Meta dice che Muse può compilare moduli e prenotare per conto delle persone, ma non ha ancora annunciato partner italiani. Un modulo di prenotazione semplice sul tuo sito è comunque il punto di partenza.
+
+## Da dove partire
+
+Gli agenti AI come Muse sono appena arrivati e cambieranno ancora molto. Non serve rincorrerli: serve un sito che funzioni bene per chi lo visita, persona o programma che sia.
+
+Se vuoi capire se il sito della tua attività è chiaro e facile da usare, [scrivici dalla pagina contatti](/contatti): raccontaci la tua attività e ti rispondiamo entro 24 ore.
+
+**Fonti:**
+- [Meet Muse: Your Personal AI Agent, Now in the EU – Meta, 7 dicembre 2026](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/)
+- [Introducing Muse in the UK – Meta, 23 novembre 2026](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/)
+- [Introducing Muse – Meta, 8 settembre 2026](https://about.fb.com/news/2026/09/introducing-muse)`,
   },
 ];
