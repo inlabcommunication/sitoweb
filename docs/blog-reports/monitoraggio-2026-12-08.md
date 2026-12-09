@@ -61,3 +61,11 @@ Ho fatto 5 ricerche, una per gruppo, tutte in modalità extended e limitate ai d
 
 - Partenza del core update di dicembre: venerdì 11/12.
 - Storie di Instagram modificabili: fonte ufficiale.
+
+## Aggiunta del 09/12 (segnalata da Nicola)
+
+- **Muse, l'agente AI personale di Meta, disponibile nell'UE dal 7/12/2026 (A, confermata).**
+  - Fonte: [Meta Newsroom, "Meet Muse: Your Personal AI Agent, Now in the EU"](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/).
+  - È per i maggiori di 18 anni, su iOS, Android e muse.ai. È gratuito, con abbonamenti facoltativi per chi lo usa di più.
+  - **Mi era sfuggita:** la ricerca del gruppo Meta era centrata su Instagram, e Muse non usciva tra i risultati.
+  - **Decisione:** articolo di novità con taglio locale. Prima di scriverlo verifico sulla pagina ufficiale cosa può fare Muse per chi cerca un'attività: prenotare, scrivere, cercare.
