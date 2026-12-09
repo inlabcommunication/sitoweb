@@ -664,6 +664,7 @@ Il 2026 porta novità anche su altri fronti, come gli [obblighi sui contenuti ge
     tags: ['intelligenza artificiale', 'ai act', 'legge 132/2025', 'deepfake', 'chatbot', 'contenuti ai'],
     author: 'Nicola Carpignano',
     date: '2026-09-28',
+    updated: '2026-12-08',
     cover: '/blog/contenuti-ai-obblighi-ai-act/cover.jpg',
     coverAlt: 'Post social con l\'etichetta "Creato con AI" su un\'immagine generata',
     published: true,
@@ -736,6 +737,8 @@ La [legge 23 settembre 2025, n. 132](https://www.gazzettaufficiale.it/eli/id/202
 Le sanzioni previste dall'AI Act per le violazioni della trasparenza arrivano fino a **15 milioni di euro o al 3% del fatturato mondiale**. Ma secondo noi il rischio più concreto per una PMI è un altro: la fiducia.
 
 Un cliente che scopre che la "recensione video" o il "prima e dopo" erano generati con l'AI senza dirlo difficilmente torna. La trasparenza, al contrario, può diventare un segno di serietà. E la tendenza delle piattaforme va nella stessa direzione, come mostra l'adesione annunciata da Meta al codice di condotta.
+
+**Aggiornamento di dicembre 2026.** La [pagina di Meta sulla trasparenza dei contenuti AI](https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media/), aggiornata il 2 dicembre 2026, dice cosa succede su Instagram e Facebook se non si dichiara un'immagine, un video o un audio realistico creato o modificato in modo sostanziale con l'AI. Quando i sistemi di Meta lo rilevano, il contenuto non viene più suggerito a chi non ti segue: niente Esplora, suggerimenti dei Reel o consigli nel feed. Resta visibile solo ai tuoi follower. La limitazione dura finché non si aggiunge l'etichetta: se succede, aggiungila e il contenuto può tornare nei suggerimenti. Se succede più volte, le conseguenze possono riguardare tutto l'account. Per un'attività locale vuol dire perdere proprio i nuovi clienti della zona: conviene usare sempre lo strumento di dichiarazione dell'AI quando pubblichi.
 
 ### Esempi per settore: quando serve l'etichetta e quando no
 
@@ -810,6 +813,7 @@ Se hai una newsletter, dai un'occhiata anche alle nuove regole sui [tracking pix
 - [AI Omnibus enters into force – Commissione europea, 27 luglio 2026](https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force)
 - [Commission publishes Code of Practice on marking and labelling of AI-generated content – Commissione europea, 10 giugno 2026](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content)
 - [Legge 23 settembre 2025, n. 132 – Gazzetta Ufficiale, 25 settembre 2025](https://www.gazzettaufficiale.it/eli/id/2025/09/25/25G00143/sg)
+- [Transparency for AI-generated media – Meta Transparency Center, aggiornata il 2 dicembre 2026](https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media/)
 - [Meta is signing the EU AI Act Code of Practice on transparency of AI-generated content – Meta, 28 luglio 2026](https://about.fb.com/news/2026/07/meta-is-signing-the-eu-ai-act-code-of-practice-on-transparency-of-ai-generated-content/)`,
   },
   {
@@ -1087,7 +1091,7 @@ Prima di firmare, fai queste domande al fornitore:
 - **"Come misurerete i risultati?"** Una risposta seria parte da Search Console e dal report sulle prestazioni dell'AI generativa.
 - **"Chi scrive i contenuti?"** Se la risposta è "l'AI, in massa, anche tradotti", ripensaci.
 
-Il nostro consiglio: se un'offerta promette di "farti comparire su ChatGPT e Google AI in 30 giorni", è un campanello d'allarme. Nessuno può garantirlo.
+Il nostro consiglio: se un'offerta promette di "farti comparire su ChatGPT e Google AI in 30 giorni", è un campanello d'allarme. Nessuno può garantirlo. Per vedere come le AI descrivono oggi la tua attività, puoi fare tu stesso [il controllo con le domande giuste a ChatGPT e Gemini](/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita).
 
 ### Un esempio pratico (ipotetico)
 
@@ -4303,5 +4307,175 @@ Possono aiutare se hai molti posti da riempire: una campagna su una zona stretta
 Questa settimana fotografa i piatti del menu delle feste con luce naturale e decidi la data ultima per prenotare il cenone. Con questi due elementi il primo post è già pronto.
 
 Seguiamo i social di ristoranti e locali del territorio: guarda la nostra gestione social a [Castellaneta](/gestione-social-castellaneta), a [Mottola](/gestione-social-mottola) e a [Taranto](/gestione-social-taranto). Se vuoi una mano per le feste, [scrivici adesso](/contatti?servizio=gestione-social): entro 24 ore ti diciamo come impostare il calendario dei post fino all'Epifania.`,
+  },
+  {
+    slug: 'come-sapere-se-chatgpt-conosce-la-tua-attivita',
+    title: 'Come sapere se ChatGPT conosce la tua attività: il controllo da fare in provincia di Taranto',
+    excerpt: 'Come controllare se ChatGPT, Gemini e le risposte AI di Google citano la tua attività: le domande da fare, cosa guardare nelle risposte e cosa sistemare su scheda Google e sito.',
+    category: 'SEO',
+    tags: ['geo', 'chatgpt', 'risposte ai', 'google', 'attività locali'],
+    author: 'Nicola Carpignano',
+    date: '2026-12-08',
+    cover: '/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita/cover.jpg',
+    coverAlt: 'Le domande da fare a ChatGPT e Gemini per controllare se citano un\'attività in provincia di Taranto',
+    published: true,
+    seoTitle: 'Come sapere se ChatGPT conosce la tua attività | InLab',
+    seoDescription: 'Come sapere se ChatGPT, Gemini e le risposte AI di Google citano la tua attività: le domande da fare, cosa guardare e cosa sistemare su scheda e sito.',
+    content: `Sempre più persone, prima di scegliere un ristorante, uno studio o un negozio, fanno una domanda a ChatGPT, a Gemini o alla ricerca di Google, che ora risponde anche con un testo scritto dall'intelligenza artificiale. Viene spontaneo chiedersi: **la mia attività compare in quelle risposte?** In questa guida vediamo come controllarlo in dieci minuti, cosa guardare e cosa sistemare, senza trucchi e senza promesse.
+
+**Risposta breve: fai alle AI le stesse domande che farebbe un cliente, per esempio "dove posso fare X a Castellaneta", e guarda se la tua attività compare, con quali informazioni e da quali fonti le prende. Se non compari o le informazioni sono sbagliate, la soluzione è quasi sempre la stessa della SEO: scheda Google completa, sito chiaro con una pagina per ogni servizio, recensioni e informazioni uguali ovunque.**
+
+## Perché controllare le risposte delle AI
+
+Le risposte delle AI non sono una vetrina a parte: si basano su quello che trovano sul web, cioè sul tuo sito, sulla scheda Google, sulle recensioni e su ciò che altri scrivono di te. Google lo dice chiaramente nella sua guida su [AI Overviews e AI Mode per chi ha un sito](https://developers.google.com/search/docs/appearance/ai-features): per comparire non servono accorgimenti speciali, valgono le stesse buone pratiche della ricerca normale.
+
+Per questo, controllare le AI è prima di tutto un modo veloce per vedere come appare la tua attività online, con gli occhi di chi non ti conosce.
+
+## Le domande da fare (come farebbe un cliente)
+
+Apri ChatGPT, Gemini e la ricerca Google dal telefono e prova domande come queste, cambiando servizio e paese:
+
+1. "Dove posso [servizio] a [paese]?", per esempio "dove posso fare lo sbiancamento dei denti a Palagiano".
+2. "Qual è un buon [tipo di attività] a [paese] o nei dintorni?".
+3. "Cosa offre [nome della tua attività]?".
+4. "Che orari ha [nome della tua attività]?".
+
+Annota per ogni risposta: se compari, cosa viene detto di te, se ci sono errori (orari, indirizzo, servizi) e quali siti vengono citati come fonte.
+
+![Le domande da fare alle AI e cosa annotare](/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita/domande-ai-attivita-locale.webp)
+
+## Cosa guardare nelle risposte
+
+- **Se compari:** bene, ma controlla che i dettagli siano giusti.
+- **Se compari con informazioni vecchie:** di solito arrivano da una scheda Google non aggiornata o da un sito che non dice chiaramente cosa fai.
+- **Se compaiono solo i concorrenti:** guarda quali siti vengono citati. Spesso hanno una pagina per ogni servizio, più recensioni e informazioni più complete.
+- **Se la risposta cita fonti:** apri quelle fonti. Ti dicono dove l'AI ha trovato le informazioni, e quindi dove intervenire.
+
+> **Vuoi sapere come appare la tua attività su Google e nelle risposte AI?** Facciamo il controllo per te e ti diciamo cosa sistemare per primo su sito e scheda. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
+
+## Cosa sistemare se non compari
+
+1. **Scheda Google completa e aggiornata:** categoria giusta, orari, servizi, foto recenti, risposte alle recensioni.
+2. **Un sito con una pagina chiara per ogni servizio**, che dice cosa fai, dove e per chi. Un esempio: se chiedi di un trattamento dentale a Palagiano, una risposta ben fatta ha bisogno di una fonte che spieghi quel trattamento. Il sito che abbiamo realizzato per lo [Studio Dentistico Ricciardi](/casi-studio/ricciardi) ha pagine chiare per ogni trattamento e contatti sempre a portata di mano per prenotare una visita.
+3. **Informazioni uguali ovunque:** nome, indirizzo, telefono e orari identici su sito, scheda e social.
+4. **Profili social curati e collegati:** anche i contenuti di Instagram possono comparire nei risultati, come spieghiamo nella guida su [Instagram su Google](/blog/instagram-su-google-seo-profilo).
+
+Per l'approccio completo, leggi la nostra guida su [SEO per AI Overviews e GEO](/blog/seo-ai-overviews-geo-google): GEO vuol dire SEO fatta bene, anche per le AI, non trucchi nuovi.
+
+## Cosa non fare
+
+- **Non fidarti di chi promette di "metterti dentro ChatGPT".** Nessuno può garantire cosa risponderà un'AI.
+- **Non riempire il sito di testi scritti solo per le AI.** Le pagine devono servire prima di tutto alle persone.
+- **Non guardare una sola risposta.** Le risposte cambiano da una volta all'altra: ripeti il controllo ogni mese con le stesse domande e confronta.
+
+Da dicembre 2026 in Italia c'è anche Muse, l'agente AI di Meta che apre i siti e compila i moduli al posto delle persone: ne parliamo nell'articolo su [cosa cambia con Muse per un'attività locale](/blog/muse-meta-agente-ai-attivita-locale).
+
+## Domande frequenti
+
+### ChatGPT usa la mia scheda Google?
+
+Non sempre in modo diretto, ma le informazioni pubbliche su di te, come sito, recensioni e directory, sono ciò che le AI trovano e riassumono. Tenerle complete e coerenti è il modo più concreto per farti descrivere bene.
+
+### Ogni quanto ripetere il controllo?
+
+Una volta al mese, con le stesse domande, è sufficiente per capire se le modifiche a sito e scheda stanno cambiando le risposte.
+
+## Da dove partire
+
+Oggi stesso fai le quattro domande di questa guida a ChatGPT, a Gemini e alla ricerca Google, e annota le risposte su un foglio. È la tua fotografia di partenza.
+
+Lavoriamo su come le attività della provincia vengono trovate e descritte online, dalla ricerca classica alle AI: trovi come nelle pagine della nostra agenzia a [Taranto](/agenzia-comunicazione-taranto), [Castellaneta](/agenzia-comunicazione-castellaneta) e [Massafra](/agenzia-comunicazione-massafra), e nel servizio di [siti web](/siti-web). Se vuoi, [mandaci il tuo foglio](/contatti): entro 24 ore ti diciamo cosa sistemare per primo.`,
+  },
+  {
+    slug: 'muse-meta-agente-ai-attivita-locale',
+    title: 'Muse, l\'agente AI di Meta, arriva in Italia: cosa cambia per un\'attività in provincia di Taranto',
+    excerpt: 'Dal 7 dicembre Muse, l\'agente AI personale di Meta, è disponibile anche in Italia: apre siti, compila moduli, prenota e acquista per conto delle persone. Cosa sappiamo e cosa conviene controllare sul sito della tua attività.',
+    category: 'Strategia',
+    tags: ['muse', 'meta', 'agenti ai', 'intelligenza artificiale', 'siti web', 'attività locali'],
+    author: 'Nicola Carpignano',
+    date: '2026-12-09',
+    cover: '/blog/muse-meta-agente-ai-attivita-locale/cover.jpg',
+    coverAlt: 'Muse, l\'agente AI di Meta: un utente chiede di prenotare e l\'agente apre il sito dell\'attività e compila il modulo',
+    published: true,
+    seoTitle: 'Muse di Meta in Italia: cosa cambia per le attività | InLab',
+    seoDescription: 'Muse, l\'agente AI di Meta, è arrivato in Italia il 7 dicembre: prenota, compila moduli e acquista sui siti. Cosa cambia per un\'attività locale.',
+    content: `Dal 7 dicembre 2026 è disponibile anche in Italia **Muse**, l'agente di intelligenza artificiale personale di Meta. Non è un semplice chatbot che risponde alle domande: secondo Meta, può aprire un browser, compilare moduli, prenotare un viaggio, mandare un'email e fare acquisti per conto di chi lo usa. In questo articolo vediamo cosa sappiamo con certezza, cosa non sappiamo ancora e cosa può fare oggi un'attività della provincia di Taranto per non farsi trovare impreparata.
+
+**Risposta breve: Muse è un agente AI che agisce sui siti al posto delle persone. Per un'attività locale non cambia tutto subito, ma cambia una cosa importante: il sito deve essere chiaro e facile da usare anche per un programma, con informazioni aggiornate, servizi spiegati bene e un modo semplice per contattarti o prenotare. Sono le stesse cose che servono già ai clienti in carne e ossa.**
+
+## Cos'è Muse e da quando si può usare in Italia
+
+Meta ha annunciato l'arrivo di Muse nell'Unione Europea il 7 dicembre 2026, nel suo [comunicato ufficiale](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/). Ecco i punti confermati:
+- lo possono usare i maggiori di 18 anni;
+- funziona con l'app per iPhone e Android, sul sito muse.ai e direttamente in WhatsApp;
+- è gratuito per la maggior parte degli usi, con abbonamenti facoltativi per chi vuole fare di più;
+- arriverà sugli occhiali AI di Meta nei prossimi mesi.
+
+Negli Stati Uniti era partito a settembre e nel Regno Unito a fine novembre. L'Europa arriva per ultima, come succede spesso con i servizi di intelligenza artificiale.
+
+## Cosa può fare un agente AI come Muse
+
+La differenza rispetto a un assistente come ChatGPT è che Muse non si limita a rispondere: **fa delle azioni**. Meta, nei suoi annunci, porta esempi come prenotare un weekend sulla neve, fare la spesa della settimana, cercare regali artigianali ai mercatini di Natale, chiedere un rimborso o abbassare una bolletta. Per farlo può aprire un browser e compilare moduli.
+
+Prima delle azioni delicate, come mandare un'email o fare un acquisto, Muse chiede il permesso alla persona. Meta precisa anche che le conversazioni con Muse non vengono condivise con i suoi sistemi pubblicitari e che ognuno può decidere se le proprie conversazioni possono servire ad addestrare l'AI.
+
+![Cosa può fare Muse secondo Meta e cosa non è ancora confermato in Italia](/blog/muse-meta-agente-ai-attivita-locale/muse-cosa-sappiamo.webp)
+
+## Cosa non sappiamo ancora
+
+Qui conviene essere onesti, perché sugli agenti AI si leggono molte promesse. Nei comunicati ufficiali di Meta **non c'è scritto**:
+- se Muse parla italiano e come se la cava con le richieste in italiano;
+- da quali fonti prende le informazioni quando cerca un'attività, per esempio se usa un motore di ricerca o una mappa;
+- se può cercare e consigliare negozi, ristoranti o studi di una zona;
+- se può scrivere a un'attività su WhatsApp o prenotare in un locale italiano.
+
+Meta dice solo che in Europa Muse parte con alcuni partner globali e con partner locali nei vari paesi, senza fare nomi, e che sta lavorando con marchi e negozi locali per rendere i loro siti più facili da usare per Muse. Nel Regno Unito, per esempio, tra i partner c'è OpenTable, il servizio di prenotazione dei ristoranti. Per l'Italia non sono stati fatti nomi.
+
+Chi oggi ti promette di "farti scegliere da Muse" sta vendendo qualcosa che nessuno può garantire.
+
+> **Vuoi sapere se il sito della tua attività è pronto per i clienti e per gli agenti AI?** Lavoriamo su informazioni, pagine dei servizi e moduli di contatto, perché siano chiari per tutti. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
+
+## Cosa cambia per un'attività in provincia di Taranto
+
+Facciamo un esempio ipotetico. Una persona di Massafra chiede a Muse di prenotare una visita da un dentista della zona per la settimana prossima. Se l'agente arriva al tuo sito, deve capire in pochi secondi cosa offri, dove sei, quando sei aperto e come si prenota. Se le informazioni sono sparse, vecchie o nascoste in un'immagine, l'agente fa fatica come farebbe una persona con poca pazienza.
+
+Per questo le cose che contano sono sempre le stesse:
+- **una pagina chiara per ogni servizio**, con testo vero e non solo immagini;
+- **indirizzo, orari e contatti uguali ovunque**: sito, scheda Google, Facebook, Instagram;
+- **un modulo di contatto o di prenotazione semplice**, con pochi campi e senza passaggi inutili;
+- **informazioni aggiornate**: chiusure per le feste, nuovi servizi, numeri di telefono.
+
+Un esempio è il sito che abbiamo realizzato per lo [Studio Dentistico Ricciardi](/casi-studio/ricciardi) di Palagiano: pagine chiare per ogni trattamento e contatti sempre a portata di mano per prenotare una visita. È il tipo di struttura che aiuta le persone, ed è quella che ha più senso preparare anche per gli agenti AI.
+
+## Cosa fare adesso, senza inseguire le mode
+
+1. **Prova tu stesso.** Se hai più di 18 anni puoi scaricare Muse o usarlo da muse.ai. Chiedigli di trovare un'attività come la tua nel tuo paese e guarda cosa succede. È lo stesso controllo che spieghiamo nella guida su [come sapere se ChatGPT conosce la tua attività](/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita).
+2. **Rileggi il sito con gli occhi di un estraneo.** Si capisce subito cosa fai, dove e come contattarti? Se la risposta è no, il problema c'è già con i clienti, non solo con l'AI.
+3. **Controlla i moduli.** Compila tu il modulo di contatto o di prenotazione dal telefono. Se è lento o confuso, va semplificato.
+4. **Non comprare scorciatoie.** Come spieghiamo nell'articolo su [SEO e risposte AI di Google](/blog/seo-ai-overviews-geo-google), non esistono trucchi per farsi scegliere dalle AI: valgono le buone pratiche di sempre.
+
+Seguiamo siti e comunicazione per attività di tutta la provincia, con l'[agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Massafra](/agenzia-comunicazione-massafra).
+
+## Domande frequenti
+
+**Muse è già disponibile in Italia?**
+Sì. Meta lo ha reso disponibile nell'Unione Europea dal 7 dicembre 2026 per chi ha almeno 18 anni, con l'app, sul sito muse.ai e in WhatsApp.
+
+**Devo fare qualcosa di speciale sul sito per Muse?**
+Per ora Meta non ha dato indicazioni per le piccole attività italiane. La cosa più utile è avere un sito chiaro, aggiornato e facile da usare, con un modo semplice per contattarti o prenotare.
+
+**Muse può prenotare nella mia attività?**
+Meta dice che Muse può compilare moduli e prenotare per conto delle persone, ma per l'Italia non ha fatto nomi di partner. Un modulo di prenotazione semplice sul tuo sito è comunque il punto di partenza.
+
+## Da dove partire
+
+Gli agenti AI come Muse sono appena arrivati e cambieranno ancora molto. Non serve rincorrerli: serve un sito che funzioni bene per chi lo visita, persona o programma che sia.
+
+Se vuoi capire se il sito della tua attività è chiaro e facile da usare, [scrivici dalla pagina contatti](/contatti): raccontaci la tua attività e ti rispondiamo entro 24 ore.
+
+**Fonti:**
+- [Meet Muse: Your Personal AI Agent, Now in the EU – Meta, 7 dicembre 2026](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/)
+- [Introducing Muse in the UK – Meta, 23 novembre 2026](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/)
+- [Introducing Muse – Meta, 8 settembre 2026](https://about.fb.com/news/2026/09/introducing-muse)`,
   },
 ];
