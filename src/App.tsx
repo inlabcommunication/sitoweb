@@ -469,14 +469,14 @@ const CONTACT_GS = "/contatti?servizio=gestione-social";
 const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progetto senza impegno.",btn="Richiedi un preventivo",to="/contatti"}) => {
   const {go}=useRouter();
   return (
-    <section style={{padding:"6rem 2rem"}}>
+    <section data-lastmod="ignore" style={{padding:"6rem 2rem"}}>
       <div style={{maxWidth:1280,margin:"0 auto"}}>
         <div className="glass" style={{borderRadius:40,padding:"4rem",textAlign:"center",position:"relative",overflow:"hidden"}}>
           <div style={{position:"absolute",top:0,right:0,width:400,height:400,background:"radial-gradient(closest-side, rgba(205,178,255,0.04) 0%, rgba(205,178,255,0.02) 45%, rgba(205,178,255,0) 100%)",borderRadius:"50%",pointerEvents:"none"}}/>
           <div style={{position:"relative",zIndex:1}}>
             <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2.5rem,5vw,5rem)",lineHeight:.9,marginBottom:"1rem"}}>{title}</h2>
             <p style={{fontSize:16,color:"var(--m)",marginBottom:"2rem"}}>{sub}</p>
-            <button className="btn btn-p" style={{fontSize:13,padding:"16px 36px"}} onClick={()=>go(to)}>{btn} <ArrowRight size={15}/></button>
+            <a href={to} className="btn btn-p" style={{fontSize:13,padding:"16px 36px"}} onClick={linkClick(()=>go(to))}>{btn} <ArrowRight size={15}/></a>
           </div>
         </div>
       </div>
@@ -2241,7 +2241,7 @@ const PageCasiStudio = () => {
       <ClientsWall showHeader={false} onClientClick={(id) => go(`/cliente/${id}`)} />
       <CaseStudiesSection onCaseClick={(id) => go("/casi-studio/" + id)} />
       <OtherClients />
-      <FinalCTA onClick={() => go("/contatti")} />
+      <FinalCTA href="/contatti" onClick={() => go("/contatti")} />
     </>
   );
 };
