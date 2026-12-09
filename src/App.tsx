@@ -1479,7 +1479,7 @@ const PageContatti = () => {
                   {[
                     {id:"nome",label:"Nome e cognome *",type:"text",ph:"Mario Rossi",ac:"name",req:true},
                     {id:"email",label:"Email *",type:"email",ph:"mario@azienda.it",ac:"email",req:true},
-                    {id:"tel",label:"Telefono",type:"tel",ph:"+39 329 565 4319",ac:"tel",req:false},
+                    {id:"tel",label:"Telefono",type:"tel",ph:"Il tuo numero (facoltativo)",ac:"tel",req:false},
                     {id:"azienda",label:"Azienda / Brand",type:"text",ph:"Nome della tua attività",ac:"organization",req:false},
                   ].map(f=>(
                     <div key={f.id}>
