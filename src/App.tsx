@@ -1388,6 +1388,7 @@ const PageContatti = () => {
   const [error,setError]=useState("");
   const [sending,setSending]=useState(false);
   const submit=async()=>{
+    if(sending) return; // un solo invio alla volta (anche con Invio dalla tastiera)
     if(!form.nome||!form.email||!form.msg){setError("Compila i campi obbligatori (nome, email, messaggio)."); return;}
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)){setError("Inserisci un indirizzo email valido."); return;}
     if(!form.privacy){setError("Accetta la privacy policy per inviare."); return;}
@@ -1461,7 +1462,8 @@ const PageContatti = () => {
             {!sent ? (
               <>
                 <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,3.5vw,3rem)",lineHeight:.9,marginBottom:"2rem"}}>RACCONTACI<br/><span className="stroke">IL PROGETTO</span></h2>
-                <div style={{display:"flex",flexDirection:"column",gap:"1rem"}}>
+                {/* Performance 07/12: <form> vero (Invio dalla tastiera, compilazione automatica); noValidate per tenere i nostri messaggi */}
+                <form noValidate onSubmit={e=>{e.preventDefault();submit();}} style={{display:"flex",flexDirection:"column",gap:"1rem"}}>
                   {[
                     {id:"nome",label:"Nome e cognome *",type:"text",ph:"Mario Rossi",ac:"name",req:true},
                     {id:"email",label:"Email *",type:"email",ph:"mario@azienda.it",ac:"email",req:true},
@@ -1515,10 +1517,10 @@ const PageContatti = () => {
                     </label>
                   </div>
                   {error && <div role="alert" style={{fontSize:12,color:"#ff8888",padding:"10px 14px",background:"rgba(255,100,100,0.08)",borderRadius:10,border:".5px solid rgba(255,100,100,0.2)"}}>{error}</div>}
-                  <button className="btn btn-p" style={{width:"100%",justifyContent:"center",padding:"16px",fontSize:12,marginTop:"0.5rem",opacity:sending?0.6:1,pointerEvents:sending?"none":"auto"}} onClick={submit} disabled={sending}>
+                  <button type="submit" className="btn btn-p" style={{width:"100%",justifyContent:"center",padding:"16px",fontSize:12,marginTop:"0.5rem",opacity:sending?0.6:1,pointerEvents:sending?"none":"auto"}} disabled={sending}>
                     {sending ? "Invio in corso…" : <>Invia messaggio <ArrowRight size={15}/></>}
                   </button>
-                </div>
+                </form>
               </>
             ) : (
               <motion.div initial={{opacity:0,y:16}} animate={{opacity:1,y:0}} style={{textAlign:"center",padding:"2rem 0"}}>
