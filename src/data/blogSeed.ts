@@ -358,7 +358,7 @@ Se vuoi reel che raccontano davvero la tua attività, dai un'occhiata al nostro 
     tags: ['sito web', 'seo locale', 'google business profile', 'lead generation'],
     author: 'Nicola Carpignano',
     date: '2026-09-28',
-    updated: '2026-09-28',
+    updated: '2026-12-10',
     cover: '/blog/sito-web-o-solo-social-attivita-locale/cover.jpg',
     coverAlt: 'Un sito web, un profilo social e la scheda Google di un\'attività collegati tra loro',
     published: true,
@@ -474,7 +474,7 @@ Un sito nuovo viene di solito indicizzato in qualche giorno o settimana, ma per 
 
 Se hai già social attivi, il passo successivo è dare loro una "casa": un sito semplice, veloce, con i tuoi servizi ben spiegati e collegato alla scheda Google. Per capire da cosa dipende il preventivo, leggi [quanto costa un sito web per un'attività locale](/blog/quanto-costa-sito-web-attivita-locale-puglia). Per curare anche la parte social, leggi [cosa include una gestione social per attività locali](/blog/gestione-social-attivita-locale-cosa-include). Se produci vino, olio o altri prodotti del territorio, trovi come venderli online nella guida ai [prodotti tipici pugliesi online](/blog/vendere-prodotti-tipici-pugliesi-online).
 
-Se la tua attività è in provincia di Taranto, trovi come lavoriamo nella pagina della nostra [agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto). Oppure scopri il servizio [Siti Web & Web App](/siti-web) e [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
+Se la tua attività è in provincia di Taranto, trovi come lavoriamo nella pagina per chi cerca un'[agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto). Oppure scopri il servizio [Siti Web & Web App](/siti-web) e [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
   },
   {
     slug: 'tracking-pixel-email-garante',
@@ -664,7 +664,7 @@ Il 2026 porta novità anche su altri fronti, come gli [obblighi sui contenuti ge
     tags: ['intelligenza artificiale', 'ai act', 'legge 132/2025', 'deepfake', 'chatbot', 'contenuti ai'],
     author: 'Nicola Carpignano',
     date: '2026-09-28',
-    updated: '2026-12-08',
+    updated: '2026-12-10',
     cover: '/blog/contenuti-ai-obblighi-ai-act/cover.jpg',
     coverAlt: 'Post social con l\'etichetta "Creato con AI" su un\'immagine generata',
     published: true,
@@ -770,9 +770,9 @@ Il contenuto somiglia a una persona reale e può sembrare autentico: rientra nel
 
 Il nostro consiglio: per le testimonianze, usa clienti veri con il loro consenso. Riserva l'AI a contenuti in cui l'origine sintetica è evidente o dichiarata.
 
-## Come usiamo l'AI in agenzia
+## Come usiamo l'AI nel nostro studio
 
-Anche noi usiamo strumenti di AI generativa: per esplorare idee, preparare bozze, varianti di testo o mockup. La regola che ci siamo dati è semplice: l'AI accelera il lavoro, ma le scelte creative e la verifica finale restano a una persona del team.
+Anche noi usiamo strumenti di AI generativa: per esplorare idee, preparare bozze, varianti di testo o mockup. La regola che ci siamo dati è semplice: l'AI accelera il lavoro, ma le scelte creative e la verifica finale restano sempre a uno di noi.
 
 Per un'attività locale la trasparenza è anche una questione di fiducia. Facciamo un esempio: un ristorante di Castellaneta Marina che pubblica foto dei piatti generate con l'AI rischia di deludere il cliente quando il piatto arriva al tavolo. Per questo, quando possibile, preferiamo [shooting fotografici](/shooting) reali per prodotti e locali. Teniamo l'AI per grafiche e usi dove è chiaro che non si tratta di una foto.
 
@@ -2658,7 +2658,7 @@ Scopri il nostro servizio di [branding e identità visiva](/branding) oppure [ra
     tags: ['agenzia di comunicazione', 'Taranto', 'attività locali', 'marketing locale', 'social media'],
     author: 'Nicola Carpignano',
     date: '2026-10-03',
-    updated: '2026-11-23',
+    updated: '2026-12-10',
     cover: '/blog/agenzia-comunicazione-taranto-come-scegliere/cover.jpg',
     coverAlt: 'Checklist con le domande per scegliere un\'agenzia di comunicazione a Taranto',
     published: true,
@@ -2773,7 +2773,7 @@ Sì, se viene sul posto per riprese e incontri e ha un referente sempre raggiung
 
 Prima del primo incontro scrivi su un foglio tre cose: cosa vendi, a chi, e cosa vorresti che succedesse tra sei mesi. Porta il foglio all'incontro insieme alle 7 domande: capirai in pochi minuti se l'agenzia che hai davanti fa per te.
 
-Se hai un'attività a Taranto o in provincia, scopri come lavoriamo come [agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto) e cosa include la nostra [gestione social a Taranto](/gestione-social-taranto). Oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
+Se hai un'attività a Taranto o in provincia, scopri come lavoriamo per chi cerca un'[agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto) e cosa include la nostra [gestione social a Taranto](/gestione-social-taranto). Oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
   },
   {
     slug: 'social-media-manager-taranto',
@@ -2783,7 +2783,7 @@ Se hai un'attività a Taranto o in provincia, scopri come lavoriamo come [agenzi
     tags: ['social media manager', 'Taranto', 'gestione social', 'instagram', 'attività locali'],
     author: 'Nicola Carpignano',
     date: '2026-10-03',
-    updated: '2026-11-23',
+    updated: '2026-12-10',
     cover: '/blog/social-media-manager-taranto/cover.jpg',
     coverAlt: 'Social media manager a Taranto che pianifica contenuti, riprese e report per un\'attività',
     published: true,
@@ -2895,7 +2895,7 @@ No. Su Instagram e Facebook si può aggiungere il social media manager come coll
 
 Prendi le ultime dieci pubblicazioni sui tuoi profili e segna quante ti hanno portato un messaggio, una chiamata o una visita. Se la risposta è "quasi nessuna" o "non lo so", il problema non è quanto pubblichi, ma il metodo. Se stai valutando di affidarti a qualcuno, leggi anche [quanto costa un social media manager in Puglia](/blog/quanto-costa-social-media-manager-puglia) e da cosa dipende il preventivo.
 
-Scopri come lavoriamo come [social media manager a Taranto](/gestione-social-taranto) e cosa facciamo come [agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto). Oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
+Scopri come lavoriamo come [social media manager a Taranto](/gestione-social-taranto) e cosa facciamo per chi cerca un'[agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto). Oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
   },
   {
     slug: 'recensioni-google-come-chiederle-rispondere',
@@ -3657,7 +3657,7 @@ Seguiamo ristoranti e bar in tutta la provincia: vedi la nostra gestione social 
     tags: ['pubblicità locale', 'attività locali', 'taranto', 'google', 'social media'],
     author: 'Nicola Carpignano',
     date: '2026-11-10',
-    updated: '2026-11-23',
+    updated: '2026-12-10',
     cover: '/blog/pubblicizzare-attivita-locale-provincia-taranto/cover.jpg',
     coverAlt: 'Mappa della provincia di Taranto con i canali per pubblicizzare un\'attività locale',
     published: true,
@@ -3723,7 +3723,7 @@ Le sponsorizzate possono dare i primi contatti in poche settimane, e già dopo i
 
 Fai una prova: cerca su Google la tua categoria e il tuo paese, come farebbe un cliente. Compari? Le foto e le recensioni ti rappresentano? Da quella ricerca capisci subito cosa sistemare per primo.
 
-Seguiamo attività in tutta la provincia: vedi come lavoriamo come agenzia a [Taranto](/agenzia-comunicazione-taranto), a [Massafra](/agenzia-comunicazione-massafra) e a [Castellaneta](/agenzia-comunicazione-castellaneta). Scopri le nostre [campagne Meta Ads](/meta-ads) e la [gestione social](/gestione-social), oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
+Seguiamo attività in tutta la provincia: vedi come lavoriamo a [Taranto](/agenzia-comunicazione-taranto), a [Massafra](/agenzia-comunicazione-massafra) e a [Castellaneta](/agenzia-comunicazione-castellaneta). Scopri le nostre [campagne Meta Ads](/meta-ads) e la [gestione social](/gestione-social), oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
   },
   {
     slug: 'quanto-costa-social-media-manager-puglia',
@@ -3811,6 +3811,7 @@ Seguiamo attività in tutta la Puglia: vedi la nostra gestione social a [Taranto
     tags: ['sito web', 'preventivo', 'attività locali', 'puglia', 'e-commerce'],
     author: 'Nicola Carpignano',
     date: '2026-11-17',
+    updated: '2026-12-10',
     cover: '/blog/quanto-costa-sito-web-attivita-locale-puglia/cover.jpg',
     coverAlt: 'Le voci che fanno cambiare il prezzo di un sito web per un\'attività locale in Puglia',
     published: true,
@@ -3881,7 +3882,7 @@ Il progetto sì, ma dominio, hosting e manutenzione hanno costi che continuano n
 
 Apri il telefono e cerca la tua attività su Google come farebbe un cliente: cosa trova? Annota cosa manca (orari, servizi, foto, un modo per prenotare) e quali siti dei concorrenti ti sembrano più chiari. Quella lista è già una traccia per il tuo futuro sito, e la base per chiedere preventivi confrontabili.
 
-Realizziamo siti per attività in tutta la Puglia: vedi la nostra agenzia di comunicazione a [Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Bari](/agenzia-comunicazione-bari). Scopri il servizio di [siti web](/siti-web) oppure [mandaci la tua lista](/contatti): ti rispondiamo entro 24 ore con le pagine che faremmo per prime.`,
+Realizziamo siti per attività in tutta la Puglia: vedi come lavoriamo a [Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Bari](/agenzia-comunicazione-bari). Scopri il servizio di [siti web](/siti-web) oppure [mandaci la tua lista](/contatti): ti rispondiamo entro 24 ore con le pagine che faremmo per prime.`,
   },
   {
     slug: 'social-investimento-risultati-clienti',
@@ -4116,6 +4117,7 @@ Seguiamo negozi di ottica e attività del territorio: guarda la nostra gestione 
     tags: ['google', 'core update', 'google business profile', 'seo locale', 'taranto'],
     author: 'Nicola Carpignano',
     date: '2026-11-30',
+    updated: '2026-12-10',
     cover: '/blog/google-novembre-2026-core-update-scheda-attivita-locale/cover.jpg',
     coverAlt: 'Le verifiche da fare su sito e scheda Google dopo il core update di novembre 2026',
     published: true,
@@ -4176,7 +4178,7 @@ Possono arrivare da partner esterni collegati a Google. Se non li riconosci, ver
 
 Oggi stesso cerca la tua attività su Google dal telefono, come farebbe un cliente. Tocca ogni pulsante della scheda, "Prenota", "Ordina", "Sito", "Chiama", e annota quelli che non portano dove dovrebbero.
 
-Seguiamo sito e scheda Google di attività del territorio: guarda la nostra agenzia di comunicazione a [Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Massafra](/agenzia-comunicazione-massafra). Se trovi qualcosa che non va, [mandaci l'elenco](/contatti): entro 24 ore ti diciamo da dove partire.`,
+Seguiamo sito e scheda Google di attività del territorio: guarda come lavoriamo a [Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Massafra](/agenzia-comunicazione-massafra). Se trovi qualcosa che non va, [mandaci l'elenco](/contatti): entro 24 ore ti diciamo da dove partire.`,
   },
   {
     slug: 'agenzia-o-freelance-social-attivita-locale',
@@ -4186,6 +4188,7 @@ Seguiamo sito e scheda Google di attività del territorio: guarda la nostra agen
     tags: ['gestione social', 'agenzia', 'freelance', 'social media manager', 'taranto'],
     author: 'Nicola Carpignano',
     date: '2026-12-01',
+    updated: '2026-12-10',
     cover: '/blog/agenzia-o-freelance-social-attivita-locale/cover.jpg',
     coverAlt: 'Agenzia, freelance o persona interna: le domande per scegliere chi segue i social di un\'attività locale',
     published: true,
@@ -4211,7 +4214,7 @@ Un freelance bravo è una risorsa preziosa quando il lavoro è definito: scriver
 
 ## Quando conviene un'agenzia
 
-Un'agenzia ha senso quando servono più competenze insieme e quando i social devono portare risultati misurabili, non solo presenza. Con [Olio Vanessa](/cliente/olio-vanessa) di Castellaneta seguiamo tutto: strategia, foto, video e grafiche. Con [Inox Racing Puglia](/cliente/inox-racing-puglia) il lavoro è diverso: seguiamo la strategia e supportiamo il titolare nella pubblicazione dei contenuti. Un'agenzia può modulare il servizio in base a quello che l'attività sa già fare.
+Un'agenzia, o uno studio creativo con più professionisti, ha senso quando servono più competenze insieme e quando i social devono portare risultati misurabili, non solo presenza. Noi siamo uno studio creativo di due liberi professionisti: con [Olio Vanessa](/cliente/olio-vanessa) di Castellaneta seguiamo tutto: strategia, foto, video e grafiche. Con [Inox Racing Puglia](/cliente/inox-racing-puglia) il lavoro è diverso: seguiamo la strategia e supportiamo il titolare nella pubblicazione dei contenuti. Chi mette insieme più competenze può modulare il servizio in base a quello che l'attività sa già fare.
 
 > **Non sai se ti serve un'agenzia o una persona sola?** Ti diciamo con onestà cosa conviene alla tua attività, anche se la risposta non siamo noi. [Chiedi un preventivo gratuito](/contatti?servizio=gestione-social): rispondiamo entro 24 ore.
 
@@ -4316,6 +4319,7 @@ Seguiamo i social di ristoranti e locali del territorio: guarda la nostra gestio
     tags: ['geo', 'chatgpt', 'risposte ai', 'google', 'attività locali'],
     author: 'Nicola Carpignano',
     date: '2026-12-08',
+    updated: '2026-12-10',
     cover: '/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita/cover.jpg',
     coverAlt: 'Le domande da fare a ChatGPT e Gemini per controllare se citano un\'attività in provincia di Taranto',
     published: true,
@@ -4384,7 +4388,7 @@ Una volta al mese, con le stesse domande, è sufficiente per capire se le modifi
 
 Oggi stesso fai le quattro domande di questa guida a ChatGPT, a Gemini e alla ricerca Google, e annota le risposte su un foglio. È la tua fotografia di partenza.
 
-Lavoriamo su come le attività della provincia vengono trovate e descritte online, dalla ricerca classica alle AI: trovi come nelle pagine della nostra agenzia a [Taranto](/agenzia-comunicazione-taranto), [Castellaneta](/agenzia-comunicazione-castellaneta) e [Massafra](/agenzia-comunicazione-massafra), e nel servizio di [siti web](/siti-web). Se vuoi, [mandaci il tuo foglio](/contatti): entro 24 ore ti diciamo cosa sistemare per primo.`,
+Lavoriamo su come le attività della provincia vengono trovate e descritte online, dalla ricerca classica alle AI: trovi come nelle pagine dedicate a [Taranto](/agenzia-comunicazione-taranto), [Castellaneta](/agenzia-comunicazione-castellaneta) e [Massafra](/agenzia-comunicazione-massafra), e nel servizio di [siti web](/siti-web). Se vuoi, [mandaci il tuo foglio](/contatti): entro 24 ore ti diciamo cosa sistemare per primo.`,
   },
   {
     slug: 'muse-meta-agente-ai-attivita-locale',
@@ -4394,6 +4398,7 @@ Lavoriamo su come le attività della provincia vengono trovate e descritte onlin
     tags: ['muse', 'meta', 'agenti ai', 'intelligenza artificiale', 'siti web', 'attività locali'],
     author: 'Nicola Carpignano',
     date: '2026-12-09',
+    updated: '2026-12-10',
     cover: '/blog/muse-meta-agente-ai-attivita-locale/cover.jpg',
     coverAlt: 'Muse, l\'agente AI di Meta: un utente chiede di prenotare e l\'agente apre il sito dell\'attività e compila il modulo',
     published: true,
@@ -4454,7 +4459,7 @@ Un esempio è il sito che abbiamo realizzato per lo [Studio Dentistico Ricciardi
 3. **Controlla i moduli.** Compila tu il modulo di contatto o di prenotazione dal telefono. Se è lento o confuso, va semplificato.
 4. **Non comprare scorciatoie.** Come spieghiamo nell'articolo su [SEO e risposte AI di Google](/blog/seo-ai-overviews-geo-google), non esistono trucchi per farsi scegliere dalle AI: valgono le buone pratiche di sempre.
 
-Seguiamo siti e comunicazione per attività di tutta la provincia, con l'[agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Massafra](/agenzia-comunicazione-massafra).
+Come studio creativo seguiamo siti e comunicazione per attività di tutta la provincia: trovi come lavoriamo a [Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Massafra](/agenzia-comunicazione-massafra).
 
 ## Domande frequenti
 
