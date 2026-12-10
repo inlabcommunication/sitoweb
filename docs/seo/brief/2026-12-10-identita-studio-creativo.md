@@ -62,3 +62,39 @@
 | Testi che dicono "InLab è un'agenzia" (sito, llms.txt, JSON-LD) | 8 punti | 0 | dopo il deploy |
 | Posizione "agenzia di comunicazione castellaneta" | home 6ª, mappa 2ª | invariata o migliore | 18/01 |
 | Risposta di ChatGPT a "cos'è InLab Communication" | da registrare prima del deploy | "studio creativo" | 18/01 |
+
+---
+
+## Aggiornamento del 10/12 (Nicola): niente "fondatori", "soci", "team" o "co-fondatrice"
+**Regola:** InLab è il **nome commerciale** sotto cui collaborano **due liberi professionisti** con partite IVA distinte. Mai "fondatori", "fondato da", "soci", "cofondatore/co-fondatrice" o "team" riferiti a InLab.
+
+**Definizione unica**, che sostituisce i testi della Fase 1 dove compariva "fondato da":
+> "InLab Communication è il nome con cui collaborano due liberi professionisti di Castellaneta (TA): Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa. Insieme seguono social, video, foto, siti e branding per attività locali e PMI."
+
+### Dicitura legale (testo di Nicola, numeri di partita IVA in arrivo)
+> "InLab è un nome commerciale utilizzato da Nicola Carpignano, Social Media Manager (P. IVA …), e Ilaria Gemma, fotografa (P. IVA …), professionisti autonomi titolari di distinte partite IVA, che collaborano nella realizzazione di progetti di comunicazione e servizi creativi. Ciascun professionista opera in autonomia e risponde delle proprie prestazioni professionali."
+
+**Dove va:**
+1. piè di pagina di tutte le pagine, in piccolo, sotto la descrizione;
+2. pagina "Chi siamo";
+3. informativa privacy;
+4. llms.txt.
+
+### Richieste per lo sviluppo: Sito Inlab (righe di `origin/main` del 10/12)
+| # | File e riga | Oggi | Nuovo |
+|---|---|---|---|
+| F1 | `src/App.tsx` r.397 (`AGENCY_DEFINITION`) e `scripts/prerender.ts` r.443 (llms.txt) | "…fondata da Nicola Carpignano e Ilaria Gemma" (e il testo della Fase 1 "fondato da…") | la definizione unica qui sopra |
+| F2 | `src/seo/routes.ts` r.264 (`disambiguatingDescription`) | "…fondata da Nicola Carpignano e Ilaria Gemma. Non è collegata…" | "InLab Communication è il nome commerciale con cui collaborano due liberi professionisti di Castellaneta (TA), Nicola Carpignano e Ilaria Gemma. Non è collegato…" |
+| F3 | `src/seo/routes.ts` r.265 (JSON-LD `founder`) | `founder: AUTHORS.map(personRef)` | `member: AUTHORS.map(personRef)`. Proprietà schema.org valida per le persone che fanno parte di un'organizzazione, senza dire "fondatore". Va aggiornato anche il commento alle righe 174-175. |
+| F4 | `src/seo/routes.ts` r.188 (scheda autore Nicola) | "…cofondatore di InLab Communication, l'agenzia di comunicazione…" | "…libero professionista: lavora con Ilaria Gemma sotto il nome InLab Communication, a Castellaneta (TA)." |
+| F5 | `src/seo/routes.ts` r.212 (scheda autore Ilaria) | "Ilaria Gemma, content creator e co-fondatrice di InLab Communication a Castellaneta (TA): …" | "Ilaria Gemma, fotografa e content creator a Castellaneta (TA), lavora con Nicola Carpignano sotto il nome InLab Communication: foto, video, reel e comunicazione visiva per i brand locali." |
+| F6 | `src/data/gsFaq.ts` r.17 (FAQ "Chi segue i miei social?") | "Nicola Carpignano e Ilaria Gemma, i fondatori di InLab. Hai sempre…" | "Nicola Carpignano e Ilaria Gemma, i due professionisti che lavorano come InLab. Hai sempre…" |
+| F7 | `src/App.tsx` r.1304 (H2 in Chi siamo) | "IL TEAM / INLAB" | "CHI C'È / DIETRO INLAB". Stesso spazio, stessa grafica. |
+| F8 | `src/pages/BlogPages.tsx` r.314 (box autore) | "Lavora in InLab Communication, …" | "Lavora come InLab Communication, studio creativo di comunicazione con sede a Castellaneta (TA)." |
+| F9 | title e description di `/chi-siamo` (in `src/seo/routes.ts`) | description "Nicola Carpignano e Ilaria Gemma, i fondatori di InLab Communication: …" | "Nicola Carpignano e Ilaria Gemma, due liberi professionisti che lavorano insieme come InLab Communication: comunicazione, social media, foto e video per le attività di Castellaneta (TA)." |
+| F10 | dicitura legale (vedi sopra) | — | piè di pagina, Chi siamo, privacy, llms.txt, con le partite IVA appena Nicola le manda |
+
+**Nota di controllo:** dopo la build, nessun "fondat", "socio/soci", "cofondat" o "co-fondat" riferito a InLab in `dist/`, compresi llms.txt e llms-full.txt. "Team" resta solo dove parla dei team dei clienti.
+
+### Per Nicola (dashboard, non è nel codice)
+Nei testi salvati in dashboard per "Chi siamo" c'è "Le persone dietro InLab" e un titolo "IL TEAM INLAB". Se ci sono altre frasi con "team", "fondatori" o "soci", vanno cambiate dalla dashboard.
