@@ -125,3 +125,53 @@ Cambia solo il modo di descrivere Nicola: niente "cofondatore" o "fondatori". I 
 | 327 (intro Bari) | "A Bari Nicola Carpignano, cofondatore di InLab, ha studiato Psicologia…" | "A Bari Nicola Carpignano, social media manager di InLab, ha studiato Psicologia…" |
 
 **Nota SEO:** la pagina di Palagianello è una delle poche con clic (4 in 90 giorni, posizione 6,9). Le modifiche toccano solo la parola "cofondatore": la parola chiave e la struttura restano uguali, quindi il rischio è minimo.
+
+---
+
+## Correzione completa di tutto il sito (Nicola, 10/12 sera: "correggi bene tutto il sito, se no rischiamo una multa")
+**Controllo fatto da me sul sito online, 10/12:** 288 file scaricati, cioè tutta la sitemap più llms.txt e llms-full.txt.
+- **Piè di pagina "Agenzia di comunicazione con sede a Castellaneta":** su tutte le 287 pagine.
+- **Title con "agenzia":** 102. Sono le 98 pagine agenzia, la home, 2 articoli e 1 pagina gestione social.
+- **H1 con "agenzia":** 101.
+- **Description con "agenzia":** 207.
+- **"Fondatore", "cofondatore" o "fondata da":** 9 pagine (Chi siamo, Palagianello, Bari, autore Nicola, llms).
+- **"IL TEAM INLAB":** solo Chi siamo. Le altre 7 pagine con "team" parlano dei team dei clienti e vanno bene così.
+
+**Regola unica:**
+- **InLab non si definisce mai** "agenzia", "società", "team", né parla di "fondatori" o "soci".
+- InLab si definisce "**studio creativo**" e "**due liberi professionisti**".
+- "**Agenzia di comunicazione**" può comparire solo come **ricerca del cliente**, in forma di domanda, per esempio "Cerchi un'agenzia di comunicazione a …?", oppure come **argomento** di un articolo, per esempio "come scegliere un'agenzia".
+- **Gli URL `/agenzia-comunicazione-*` restano:** un indirizzo non è una dichiarazione, e cambiarli con i redirect farebbe perdere il posizionamento di quasi 100 pagine.
+
+### Richieste per lo sviluppo: Sito Inlab (in aggiunta a F1-F12)
+| # | Dove | Oggi | Nuovo |
+|---|---|---|---|
+| G1 | `src/seo/routes.ts` r.486-488 (title delle pagine agenzia, 3 varianti per lunghezza) | "Agenzia di comunicazione e marketing {a città} \| InLab" | 1ª scelta: "Agenzia di comunicazione {a città}? Studio creativo InLab". Se troppo lungo: "Agenzia di comunicazione {a città}? InLab". Se ancora troppo lungo: "Comunicazione e marketing {a città} \| InLab". I title personalizzati (Castellaneta T2, T4) restano, tranne Castellaneta: "Agenzia di comunicazione a Castellaneta? Studio InLab". |
+| G2 | `src/App.tsx` r.1584 (H1 delle pagine agenzia) e i campi `h1` in `cities.ts` | "Agenzia di comunicazione e marketing / a {città}" | "Comunicazione e marketing / a {città}". Stesso spazio e stessa grafica; nella riga piccola sopra l'H1, se c'è: "Cerchi un'agenzia di comunicazione a {città}?" |
+| G3 | `src/seo/routes.ts` r.491-495 (description automatiche) | "Agenzia di comunicazione e marketing per attività di {c}: …" | "Comunicazione e marketing per attività di {c}, con uno studio creativo di Castellaneta (TA): social, video, Meta Ads, siti web e branding. Preventivo gratuito." Accorciare come oggi se supera i 160 caratteri. |
+| G4 | `src/data/cities.ts`: le 95 `description` che iniziano con "Agenzia di comunicazione a {X}…" | "Agenzia di comunicazione a {X}: …" | solo l'inizio diventa "Comunicazione e marketing a {X}: …"; il resto della frase non cambia. Dove la frase dice "agenzia" altrove, vale la stessa regola. |
+| G5 | `src/seo/routes.ts` r.394 (description della home) | "Agenzia di comunicazione a Castellaneta (TA): social media, reel e video, …" | "Studio creativo di comunicazione a Castellaneta (TA): social media, reel e video, siti web, branding e Meta Ads per aziende in provincia di Taranto e in Puglia." |
+| G6 | title della home | "InLab Communication Castellaneta \| Agenzia di comunicazione" | "InLab Communication Castellaneta \| Studio creativo e comunicazione". È la richiesta più delicata: la home porta metà dei clic. La decide Nicola, ed è lui a chiedere la correzione completa. |
+| G7 | `src/constants.ts` r.21 e `src/sections/HeroFlow.tsx` r.301 (riga piccola sopra il titolo della home, valore di riserva) e **dashboard** (campo "tag" della home) | "Agenzia di comunicazione a Castellaneta (TA): social, video, siti e Meta Ads" | "Studio creativo a Castellaneta (TA): social, video, siti e Meta Ads". Il testo che si vede online è quello della dashboard, che cambia Nicola; il codice cambia il valore di riserva e il suggerimento in `ContentEditor.tsx` r.79. |
+| G8 | `src/App.tsx` r.348 (menu del piè di pagina) e r.2005 (pulsante) | "Agenzia a Taranto" | "Comunicazione a Taranto". Il link resta uguale. |
+| G9 | `src/App.tsx` r.1633 (link "vicini") e il link "Lavoriamo a …" delle schede cliente | "Agenzia di comunicazione a Bari e provincia" / "Agenzia di comunicazione a {città}" | "Comunicazione a Bari e provincia" / "Comunicazione a {città}" |
+| G10 | `src/App.tsx` r.1262 (etichetta di sezione) | "Agenzia di comunicazione e marketing nella tua città" | "Comunicazione e marketing nella tua città" |
+| G11 | piè di pagina (F11) | "… — Agenzia di comunicazione — …" | dicitura legale di Nicola (vedi F11) |
+| G12 | ricerca finale | — | dopo la build, cercare in `dist/` le frasi "agenzia di comunicazione con sede", "siamo un'agenzia", "è un'agenzia", "l'agenzia", "nostra agenzia", "fondat", "cofondat", "soci", "team InLab". Restano ammessi solo: URL, domande "Cerchi un'agenzia…?", articoli che parlano di agenzie come argomento, e i "team" dei clienti. |
+
+**Ordine:** G1-G12 insieme a F1-F12, in un'unica PR, perché la correzione chiesta da Nicola è completa.
+- **Lastmod:** a scelta di Sito Inlab. Qui cambiano davvero title e H1 di molte pagine, quindi una data nuova è vera.
+
+### Blog (lo avviso io)
+Controllare negli articoli le frasi in cui InLab si definisce "agenzia" o parla di "fondatori", "soci" o "team InLab", per esempio "la nostra agenzia", "come agenzia", "i fondatori di InLab", e sostituirle con "studio creativo" o "Nicola e Ilaria".
+- Restano gli articoli che parlano di agenzie come argomento: `agenzia-comunicazione-taranto-come-scegliere`, `agenzia-o-freelance-…`.
+
+### Rischio SEO e misura
+- **Rischio:** perdere un po' di posizione su "agenzia di comunicazione {paese}". La parola resta nel title in forma di domanda, quindi il rischio è contenuto.
+- Nei paesi senza clienti queste ricerche valgono poco: 25 impressioni in 90 giorni.
+
+| Ricerca | Prima (10/12) | Obiettivo | Ricontrollo |
+|---|---|---|---|
+| "agenzia di comunicazione castellaneta" | home 6ª, mappa 2ª | home nei primi 10, mappa nei primi 3 | 18/01 |
+| impressioni delle pagine agenzia, 28 giorni | da misurare il giorno del deploy | calo non oltre il 20% | 18/01 |
+| frasi vietate nel sito online | 287 pagine con il piè di pagina, 9 con "fondat" | 0 | subito dopo il deploy, ricontrollo io |
