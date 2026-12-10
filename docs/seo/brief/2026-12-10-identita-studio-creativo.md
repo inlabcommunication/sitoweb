@@ -98,3 +98,11 @@
 
 ### Per Nicola (dashboard, non è nel codice)
 Nei testi salvati in dashboard per "Chi siamo" c'è "Le persone dietro InLab" e un titolo "IL TEAM INLAB". Se ci sono altre frasi con "team", "fondatori" o "soci", vanno cambiate dalla dashboard.
+
+### Completamento F10 e F11 (10/12)
+- **Partite IVA:** sono già nel sito, in `src/seo/routes.ts` r.186 e r.213 (`AUTHORS[].vatID`): Nicola 03411970738, Ilaria 03476860733. La dicitura le prende da lì, senza scriverle a mano.
+- **F11: piè di pagina, `src/App.tsx` r.356.**
+  - **Oggi:** "© {anno} InLab Communication di Nicola Carpignano (P.IVA 03411970738) e Ilaria Gemma (P.IVA 03476860733) — Agenzia di comunicazione — Castellaneta (TA), 74011".
+  - **Nuovo:** "© {anno} InLab è un nome commerciale utilizzato da Nicola Carpignano, Social Media Manager (P.IVA 03411970738), e Ilaria Gemma, fotografa (P.IVA 03476860733), professionisti autonomi titolari di distinte partite IVA, che collaborano nella realizzazione di progetti di comunicazione e servizi creativi. Ciascun professionista opera in autonomia e risponde delle proprie prestazioni professionali. — Castellaneta (TA), 74011".
+  - Così sparisce anche "Agenzia di comunicazione". Il testo è più lungo: Sito Inlab verifica che su mobile stia bene nello stesso spazio, eventualmente su due righe.
+- **Privacy, `src/pages/PrivacyPage.tsx` r.26:** oggi come titolare compare solo "InLab Communication di Nicola Carpignano — P.IVA 03411970738". La correzione la decide il Direttore con chi ha scritto l'informativa, perché riguarda il titolare dei dati.
