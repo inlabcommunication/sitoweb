@@ -116,3 +116,9 @@ Inoltre: risposte alle 30 domande finali, con prove, limiti, decisione e risulta
   - le pagine esistenti non si cancellano e si ottimizzano;
   - ripartenza solo con i dati (regola nel piano del 07/12), decisione di Nicola a gennaio;
   - piano alternativo: Scheda Google e recensioni, schede cliente e portfolio, pagine principali.
+
+- **10/12, identità (Nicola):**
+  - InLab sono due freelance (Nicola e Ilaria), non una società;
+  - nei testi ci definiamo "studio creativo di comunicazione", non "agenzia";
+  - "agenzia di comunicazione" resta come ricerca del cliente ("Cerchi un'agenzia…?") e negli URL;
+  - piano a fasi in `brief/2026-12-10-identita-studio-creativo.md`.

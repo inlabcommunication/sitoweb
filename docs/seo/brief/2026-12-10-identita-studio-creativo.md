@@ -1,0 +1,64 @@
+# Identità: da "agenzia" a "studio creativo" senza perdere le ricerche (10/12/2026)
+
+**Richiesta di Nicola (10/12):**
+- InLab non deve definirsi "agenzia di comunicazione": Nicola e Ilaria sono **due freelance, non una società**;
+- la descrizione giusta è "studio creativo";
+- però InLab deve continuare a uscire su Google per "agenzia", perché le persone cercano "agenzia".
+
+## Dati (Google Trends Italia, 12 mesi, SerpApi, 10/12)
+| Ricerca | Interesse settimanale (0-100) |
+|---|---|
+| agenzia di comunicazione | 46-72 |
+| studio di comunicazione | 21-31 |
+| agenzia social media | 0-17 |
+| studio creativo | 0-6 |
+
+**Search Console, 90 giorni:**
+- ricerche con "agenzia": 131 impressioni;
+- con "studio": 100, quasi tutte "studio di comunicazione ferrara";
+- con "creativo": 0.
+
+## Principio
+**"Agenzia di comunicazione" resta la ricerca del cliente, non la nostra definizione.** Nei testi:
+- **noi siamo** "studio creativo di comunicazione", con Nicola e Ilaria;
+- **il cliente cerca** "un'agenzia di comunicazione", per esempio "Cerchi un'agenzia di comunicazione a {paese}?".
+
+**Restano uguali:**
+- gli indirizzi `/agenzia-comunicazione-*`: un URL non è una dichiarazione, e cambiarli farebbe perdere il posizionamento;
+- i title delle pagine e la home, in questa fase.
+
+## Fase 1: come ci descriviamo (nessun rischio per il posizionamento)
+**Richieste per lo sviluppo: Sito Inlab** (righe di `origin/main` del 10/12). Un commit solo, perché è un unico cambio di identità.
+
+| # | File e riga | Oggi | Nuovo |
+|---|---|---|---|
+| 1 | `src/App.tsx` r.397 (`AGENCY_DEFINITION`, in "Chi siamo") | "InLab Communication è un'agenzia di comunicazione e digital marketing con sede a Castellaneta, in provincia di Taranto, fondata da Nicola Carpignano e Ilaria Gemma." | "InLab Communication è uno studio creativo di comunicazione e digital marketing con sede a Castellaneta, in provincia di Taranto, fondato da Nicola Carpignano e Ilaria Gemma, due professionisti che seguono di persona ogni cliente." |
+| 2 | `scripts/prerender.ts` r.443 (llms.txt) | "InLab Communication è un'agenzia di comunicazione e digital marketing con sede in …, fondata da …" | "InLab Communication è uno studio creativo di comunicazione e digital marketing con sede in …, fondato da Nicola Carpignano e Ilaria Gemma, due professionisti freelance." |
+| 3 | `src/seo/routes.ts` r.261 (description del JSON-LD) | "Agenzia di comunicazione con sede a Castellaneta (Taranto): …" | "Studio creativo di comunicazione con sede a Castellaneta (Taranto): …" (il resto uguale) |
+| 4 | `src/seo/routes.ts` r.264 (`disambiguatingDescription`) | "InLab Communication è l'agenzia di comunicazione e marketing di Castellaneta, …, fondata da … Non è collegata ad altre realtà …" | "InLab Communication è lo studio creativo di comunicazione e marketing di Castellaneta, …, fondato da … Non è collegato ad altre realtà …" |
+| 5 | `src/seo/routes.ts` r.188 (scheda autore Nicola) | "…cofondatore di InLab Communication, l'agenzia di comunicazione con sede a Castellaneta." | "…cofondatore di InLab Communication, lo studio creativo di comunicazione con sede a Castellaneta." |
+| 6 | `src/pages/BlogPages.tsx` r.314 (box autore negli articoli) | "Lavora in InLab Communication, agenzia di comunicazione con sede a Castellaneta (TA)." | "Lavora in InLab Communication, studio creativo di comunicazione con sede a Castellaneta (TA)." |
+| 7 | `src/App.tsx` r.324 (footer, su tutte le pagine) | "Agenzia di comunicazione con sede a Castellaneta (TA). Strategia, creatività e tecnologia…" | "Studio creativo di comunicazione con sede a Castellaneta (TA). Strategia, creatività e tecnologia…" (il resto uguale) |
+| 8 | `src/data/cities.ts` r.120 (intro Castellaneta) | "…per le attività del paese siamo l'agenzia sotto casa." | "…per le attività del paese siamo lo studio creativo sotto casa." |
+
+**Note:**
+- Il punto 7 è un testo visibile anche sulla home. Cambia solo una parola nello stesso spazio, ed è una richiesta di Nicola.
+- Controllo tecnico: lo `@type` del JSON-LD resta `ProfessionalService` + `LocalBusiness`, che va già bene per due professionisti.
+- La `lastmod` cambierà su tutte le pagine per il footer: secondo la regola di Sito Inlab il footer è escluso dal calcolo; va verificato.
+
+## Fase 2: i testi delle pagine paese (rischio basso, dopo la fase 1)
+- **Nelle intro delle pagine agenzia** la frase "Siamo uno studio creativo di Castellaneta…" sostituisce le autodefinizioni come agenzia, se ce ne sono. La frase "agenzia di comunicazione" resta come ricerca del cliente, una volta, in forma di domanda.
+- **H1 delle pagine città**, oggi "Agenzia di comunicazione e marketing a {paese}": non si tocca in questa fase. Se Nicola vuole toglierlo anche da lì, prima un test su 6 pagine con "Comunicazione e marketing a {paese}: studio creativo InLab", confrontato con le altre, misurato dopo la riscansione.
+- **Title su Google:** restano uguali. Il test T4 (title presi dalle ricerche vere: "siti web", "marketing"…) va già nella direzione giusta, perché quasi nessuno contiene "agenzia".
+
+## Fase 3: Scheda Google
+- **Nome:** "InLab Communication", senza aggiunte.
+- **Categorie:** la categoria descrive il tipo di servizio, non la forma giuridica. Si può tenere quella principale di marketing o comunicazione che Google propone. Nella descrizione della Scheda scrivere "studio creativo di Nicola Carpignano e Ilaria Gemma".
+- **Verifica video:** essendo due freelance, i documenti sono intestati a voi e non a "InLab Communication". Nel video mostrate un documento che lega **voi** all'**indirizzo**, per esempio il contratto d'affitto o una bolletta di Via Roma 70 o la partita IVA, più la targa con il nome InLab.
+
+## Misura
+| Cosa | Prima (10/12) | Obiettivo | Ricontrollo |
+|---|---|---|---|
+| Testi che dicono "InLab è un'agenzia" (sito, llms.txt, JSON-LD) | 8 punti | 0 | dopo il deploy |
+| Posizione "agenzia di comunicazione castellaneta" | home 6ª, mappa 2ª | invariata o migliore | 18/01 |
+| Risposta di ChatGPT a "cos'è InLab Communication" | da registrare prima del deploy | "studio creativo" | 18/01 |
