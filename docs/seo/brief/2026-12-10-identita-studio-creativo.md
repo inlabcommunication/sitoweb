@@ -106,3 +106,22 @@ Nei testi salvati in dashboard per "Chi siamo" c'è "Le persone dietro InLab" e 
   - **Nuovo:** "© {anno} InLab è un nome commerciale utilizzato da Nicola Carpignano, Social Media Manager (P.IVA 03411970738), e Ilaria Gemma, fotografa (P.IVA 03476860733), professionisti autonomi titolari di distinte partite IVA, che collaborano nella realizzazione di progetti di comunicazione e servizi creativi. Ciascun professionista opera in autonomia e risponde delle proprie prestazioni professionali. — Castellaneta (TA), 74011".
   - Così sparisce anche "Agenzia di comunicazione". Il testo è più lungo: Sito Inlab verifica che su mobile stia bene nello stesso spazio, eventualmente su due righe.
 - **Privacy, `src/pages/PrivacyPage.tsx` r.26:** oggi come titolare compare solo "InLab Communication di Nicola Carpignano — P.IVA 03411970738". La correzione la decide il Direttore con chi ha scritto l'informativa, perché riguarda il titolare dei dati.
+
+### Correzione a F1 (10/12, sera)
+La definizione unica deve contenere "studio creativo", che nella mia versione mancava. Testo corretto:
+> "InLab Communication è lo studio creativo con cui collaborano due liberi professionisti di Castellaneta (TA): Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa. Insieme seguono social, video, foto, siti e branding per attività locali e PMI."
+
+### F12: pagine di Palagianello e Bari (`src/data/cities.ts`, righe di `origin/main` del 10/12)
+Cambia solo il modo di descrivere Nicola: niente "cofondatore" o "fondatori". I fatti veri restano: Palagianello, laurea, master. Description e title non cambiano lunghezza in modo rilevante.
+
+| Riga | Oggi (estratto) | Nuovo (estratto) |
+|---|---|---|
+| 157 (contesto Palagianello) | "Nicola Carpignano, co-fondatore di InLab, è di Palagianello: …" | "Nicola Carpignano, social media manager di InLab, è di Palagianello: …" |
+| 163 (description Palagianello) | "Agenzia di comunicazione a Palagianello, fondata da chi è del paese: social, video, …" | "Comunicazione a Palagianello con chi è del paese: social, video, sponsorizzate, siti e foto per le attività locali. Preventivo gratuito." |
+| 164 (intro Palagianello) | "…Nicola Carpignano, uno dei due fondatori, è di Palagianello. …" | "…Nicola Carpignano, uno dei due professionisti di InLab, è di Palagianello. …" |
+| 167 (sezione "casa nostra") | "Nicola Carpignano, co-fondatore di InLab Communication, è di Palagianello. …" | "Nicola Carpignano, social media manager di InLab Communication, è di Palagianello. …" |
+| 172 (gestione social Palagianello) | "…Nicola Carpignano, cofondatore di InLab Communication, segue di persona…" | "…Nicola Carpignano, social media manager di InLab Communication, segue di persona…" |
+| 186 (description gestione social Palagianello) | "Social media manager a Palagianello: Nicola Carpignano, cofondatore di InLab, è del paese. …" | "Social media manager a Palagianello: Nicola Carpignano di InLab è del paese. Gestione social, reel e sponsorizzate. Preventivo gratuito." |
+| 327 (intro Bari) | "A Bari Nicola Carpignano, cofondatore di InLab, ha studiato Psicologia…" | "A Bari Nicola Carpignano, social media manager di InLab, ha studiato Psicologia…" |
+
+**Nota SEO:** la pagina di Palagianello è una delle poche con clic (4 in 90 giorni, posizione 6,9). Le modifiche toccano solo la parola "cofondatore": la parola chiave e la struttura restano uguali, quindi il rischio è minimo.
