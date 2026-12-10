@@ -461,3 +461,19 @@ collegati dal 28/09/2026: le priorità dei prossimi brief nasceranno dai loro da
 **Dove serve una prova:** con il link alla scheda cliente, usare i risultati in `docs/seo/RISULTATI-CLIENTI-VERIFICATI.md` (Inox Racing, Sublime Tentazione, Masseria Sacramento, Nunzio Putignano), con le stesse parole.
 
 **Articoli già usciti da correggere:** elenco e testi in `docs/seo/brief/2026-11-23-tempi-risultati.md` (B1-B6).
+
+## 14. Come si presenta InLab (regola di Nicola, 10/12/2026)
+- **InLab è lo studio creativo di due liberi professionisti**, con partite IVA distinte:
+  - Nicola Carpignano, social media manager;
+  - Ilaria Gemma, fotografa.
+- **Non si scrive mai** che InLab è un'"agenzia", una "società" o un "team", né si parla di "fondatori", "cofondatori" o "soci". Vale anche per frasi come "la nostra agenzia", "come agenzia" o "i fondatori di InLab".
+- **Si può scrivere:**
+  - "studio creativo";
+  - "Nicola e Ilaria";
+  - "due liberi professionisti";
+  - "noi".
+- **"Agenzia di comunicazione" resta ammessa solo:**
+  - come **argomento** dell'articolo, per esempio "come scegliere un'agenzia" o "agenzia o freelance";
+  - come **domanda del cliente**, per esempio "cerchi un'agenzia di comunicazione a…?".
+- "Team" va bene solo quando parla dei team dei clienti.
+- Piano completo: `docs/seo/brief/2026-12-10-identita-studio-creativo.md`.
