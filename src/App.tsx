@@ -1386,11 +1386,24 @@ const PageContatti = () => {
   };
   const [sent,setSent]=useState(false);
   const [error,setError]=useState("");
+  // Performance 07/12: errori campo per campo (testo sotto il campo, aria-invalid, focus sul primo da correggere)
+  const [fieldErr,setFieldErr]=useState<Record<string,string>>({});
+  const errText=(k:string,id:string)=>fieldErr[k]?<p id={id+"-err"} style={{fontSize:14,color:"#ff8888",marginTop:6,lineHeight:1.5}}>{fieldErr[k]}</p>:null;
+  const errProps=(k:string,id:string)=>fieldErr[k]?{"aria-invalid":true,"aria-describedby":id+"-err"}:{};
+  const border=(k:string)=>fieldErr[k]?"1px solid #ff8888":".5px solid var(--b)";
+  const edit=(k:string,v:unknown)=>{setForm({...form,[k]:v}); if(fieldErr[k]) setFieldErr({...fieldErr,[k]:""});};
   const [sending,setSending]=useState(false);
   const submit=async()=>{
-    if(!form.nome||!form.email||!form.msg){setError("Compila i campi obbligatori (nome, email, messaggio)."); return;}
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)){setError("Inserisci un indirizzo email valido."); return;}
-    if(!form.privacy){setError("Accetta la privacy policy per inviare."); return;}
+    if(sending) return; // un solo invio alla volta (anche con Invio dalla tastiera)
+    const fe:Record<string,string>={};
+    if(!form.nome.trim()) fe.nome="Scrivi il tuo nome.";
+    if(!form.email.trim()) fe.email="Scrivi la tua email.";
+    else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) fe.email="Questa email non sembra completa: controlla la @ e il dominio (es. nome@azienda.it).";
+    if(!form.msg.trim()) fe.msg="Raccontaci in breve il progetto.";
+    if(!form.privacy) fe.privacy="Per inviare serve accettare la privacy policy.";
+    setFieldErr(fe);
+    const first=["nome","email","msg","privacy"].find(k=>fe[k]);
+    if(first){ setError(""); document.getElementById(first==="privacy"?"privacy":"f-"+first)?.focus(); return; }
     setError("");
     setSending(true);
     try {
@@ -1461,20 +1474,29 @@ const PageContatti = () => {
             {!sent ? (
               <>
                 <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,3.5vw,3rem)",lineHeight:.9,marginBottom:"2rem"}}>RACCONTACI<br/><span className="stroke">IL PROGETTO</span></h2>
-                <div style={{display:"flex",flexDirection:"column",gap:"1rem"}}>
+                {/* campo trappola anti-bot: invisibile alle persone. Nome senza significato
+                    apposta: con "website" la compilazione automatica (es. Safari) lo riempiva
+                    e il server scartava in silenzio richieste vere. Sta FUORI dal <form>
+                    (Analista 09/12): la compilazione automatica lavora sui campi del form */}
+                <input type="text" name="inlab_hp_field" value={honeypot} onChange={e=>setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true"
+                  data-1p-ignore="" data-lpignore="true"
+                  style={{position:"absolute",left:"-10000px",width:1,height:1,opacity:0}}/>
+                {/* Performance 07/12: <form> vero (Invio dalla tastiera, compilazione automatica); noValidate per tenere i nostri messaggi */}
+                <form noValidate onSubmit={e=>{e.preventDefault();submit();}} style={{display:"flex",flexDirection:"column",gap:"1rem"}}>
                   {[
                     {id:"nome",label:"Nome e cognome *",type:"text",ph:"Mario Rossi",ac:"name",req:true},
                     {id:"email",label:"Email *",type:"email",ph:"mario@azienda.it",ac:"email",req:true},
-                    {id:"tel",label:"Telefono",type:"tel",ph:"+39 329 565 4319",ac:"tel",req:false},
+                    {id:"tel",label:"Telefono",type:"tel",ph:"Il tuo numero (facoltativo)",ac:"tel",req:false},
                     {id:"azienda",label:"Azienda / Brand",type:"text",ph:"Nome della tua attività",ac:"organization",req:false},
                   ].map(f=>(
                     <div key={f.id}>
                       <label htmlFor={"f-"+f.id} style={{fontSize:12,fontWeight:500,letterSpacing:".13em",textTransform:"uppercase",color:"var(--m)",display:"block",marginBottom:6}}>{f.label}</label>
-                      <input id={"f-"+f.id} className="form-field" autoComplete={f.ac} required={f.req} aria-required={f.req} type={f.type} placeholder={f.ph} value={(form as any)[f.id]} onChange={e=>setForm({...form,[f.id]:e.target.value})}
-                        style={{width:"100%",background:"rgba(255,255,255,0.04)",border:".5px solid var(--b)",borderRadius:12,padding:"12px 16px",color:"var(--t)",fontSize:16,fontFamily:"var(--fb)",transition:"border-color .2s"}}
+                      <input id={"f-"+f.id} className="form-field" autoComplete={f.ac} required={f.req} aria-required={f.req} {...errProps(f.id,"f-"+f.id)} type={f.type} placeholder={f.ph} value={(form as any)[f.id]} onChange={e=>edit(f.id,e.target.value)}
+                        style={{width:"100%",background:"rgba(255,255,255,0.04)",border:border(f.id),borderRadius:12,padding:"12px 16px",color:"var(--t)",fontSize:16,fontFamily:"var(--fb)",transition:"border-color .2s"}}
                         onFocus={e=>e.target.style.borderColor="rgba(205,178,255,.4)"}
-                        onBlur={e=>e.target.style.borderColor="var(--b)"}
+                        onBlur={e=>e.target.style.borderColor=fieldErr[f.id]?"#ff8888":"var(--b)"}
                       />
+                      {errText(f.id,"f-"+f.id)}
                     </div>
                   ))}
                   <div>
@@ -1496,29 +1518,28 @@ const PageContatti = () => {
                   </div>
                   <div>
                     <label htmlFor="f-msg" style={{fontSize:12,fontWeight:500,letterSpacing:".13em",textTransform:"uppercase",color:"var(--m)",display:"block",marginBottom:6}}>Raccontaci il progetto *</label>
-                    {/* campo trappola anti-bot: invisibile alle persone. Nome senza significato
-                        apposta: con "website" la compilazione automatica (es. Safari) lo riempiva
-                        e il server scartava in silenzio richieste vere */}
-                    <input type="text" name="inlab_hp_field" value={honeypot} onChange={e=>setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true"
-                      style={{position:"absolute",left:"-10000px",width:1,height:1,opacity:0}}/>
-                    <textarea id="f-msg" className="form-field" required aria-required="true" rows={4} placeholder="Cosa stai cercando? Qual è il tuo obiettivo?" value={form.msg} onChange={e=>setForm({...form,msg:e.target.value})}
-                      style={{width:"100%",background:"rgba(255,255,255,0.04)",border:".5px solid var(--b)",borderRadius:12,padding:"12px 16px",color:"var(--t)",fontSize:16,fontFamily:"var(--fb)",resize:"vertical",transition:"border-color .2s"}}
+                    <textarea id="f-msg" className="form-field" required aria-required="true" {...errProps("msg","f-msg")} rows={4} placeholder="Cosa stai cercando? Qual è il tuo obiettivo?" value={form.msg} onChange={e=>edit("msg",e.target.value)}
+                      style={{width:"100%",background:"rgba(255,255,255,0.04)",border:border("msg"),borderRadius:12,padding:"12px 16px",color:"var(--t)",fontSize:16,fontFamily:"var(--fb)",resize:"vertical",transition:"border-color .2s"}}
                       onFocus={e=>e.target.style.borderColor="rgba(205,178,255,.4)"}
-                      onBlur={e=>e.target.style.borderColor="var(--b)"}
+                      onBlur={e=>e.target.style.borderColor=fieldErr.msg?"#ff8888":"var(--b)"}
                     />
+                    {errText("msg","f-msg")}
                   </div>
+                  <div>
                   <div style={{display:"flex",alignItems:"flex-start",gap:10}}>
-                    <input type="checkbox" id="privacy" checked={form.privacy} onChange={e=>setForm({...form,privacy:e.target.checked})}
+                    <input type="checkbox" id="privacy" {...errProps("privacy","privacy")} checked={form.privacy} onChange={e=>edit("privacy",e.target.checked)}
                       style={{marginTop:3,accentColor:"var(--a)",width:14,height:14,flexShrink:0}}/>
                     <label htmlFor="privacy" style={{fontSize:12,color:"var(--m)",lineHeight:1.6,cursor:"pointer"}}>
                       Ho letto e accetto la <a href="/privacy" target="_blank" rel="noopener" style={{color:"var(--a)",textDecoration:"underline"}}>privacy policy</a>. I dati forniti saranno utilizzati esclusivamente per rispondere alla richiesta.
                     </label>
                   </div>
-                  {error && <div role="alert" style={{fontSize:12,color:"#ff8888",padding:"10px 14px",background:"rgba(255,100,100,0.08)",borderRadius:10,border:".5px solid rgba(255,100,100,0.2)"}}>{error}</div>}
-                  <button className="btn btn-p" style={{width:"100%",justifyContent:"center",padding:"16px",fontSize:12,marginTop:"0.5rem",opacity:sending?0.6:1,pointerEvents:sending?"none":"auto"}} onClick={submit} disabled={sending}>
+                  {errText("privacy","privacy")}
+                  </div>
+                  {error && <div role="alert" style={{fontSize:14,color:"#ff8888",padding:"10px 14px",background:"rgba(255,100,100,0.08)",borderRadius:10,border:".5px solid rgba(255,100,100,0.2)"}}>{error}</div>}
+                  <button type="submit" className="btn btn-p" style={{width:"100%",justifyContent:"center",padding:"16px",fontSize:12,marginTop:"0.5rem",opacity:sending?0.6:1,pointerEvents:sending?"none":"auto"}} disabled={sending}>
                     {sending ? "Invio in corso…" : <>Invia messaggio <ArrowRight size={15}/></>}
                   </button>
-                </div>
+                </form>
               </>
             ) : (
               <motion.div initial={{opacity:0,y:16}} animate={{opacity:1,y:0}} style={{textAlign:"center",padding:"2rem 0"}}>
