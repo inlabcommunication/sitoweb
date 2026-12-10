@@ -9,6 +9,7 @@ import { cld } from '../lib/media';
 import { getAttribution } from '../lib/attribution';
 import { gaEvent } from '../lib/ga';
 import { CONTACTS, serverMessage } from '../lib/serverMessage';
+import { linkClick } from '../lib/router';
 
 // ──────────────────────────────────────────────────────────────
 // Componenti helper riutilizzabili tra le pagine caso studio
@@ -520,7 +521,7 @@ export const CasePage: React.FC<CasePageProps> = ({ cs, onBack, onContact, onCli
 // ──────────────────────────────────────────────────────────────
 
 const CTABottom: React.FC<{ onClick: () => void }> = ({ onClick }) => (
-  <section style={{ padding: '7rem 2rem' }}>
+  <section data-lastmod="ignore" style={{ padding: '7rem 2rem' }}>
     <div style={{ maxWidth: 1120, margin: '0 auto' }}>
       <motion.div
         initial={{ opacity: 0, y: 30 }}
@@ -545,13 +546,14 @@ const CTABottom: React.FC<{ onClick: () => void }> = ({ onClick }) => (
         <p style={{ fontSize: 15, color: 'var(--m)', marginBottom: '2rem', maxWidth: 480, margin: '0 auto 2rem' }}>
           Raccontaci cosa vuoi ottenere. Costruiamo insieme la strategia giusta.
         </p>
-        <button
+        <a
+          href="/contatti"
           className="btn btn-p"
-          onClick={onClick}
+          onClick={linkClick(onClick)}
           style={{ fontSize: 13, padding: '16px 36px' }}
         >
           Iniziamo insieme <ArrowRight size={15} />
-        </button>
+        </a>
       </motion.div>
     </div>
   </section>

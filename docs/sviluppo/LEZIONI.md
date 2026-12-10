@@ -35,3 +35,8 @@ Ogni voce: cosa è successo, la regola che ne viene.
 - **Il client non deve tradurre i codici HTTP in testi fissi.** Il messaggio per il visitatore lo scrive il server (`message`), e il client lo mostra così com'è. Un 429 può voler dire «hai fatto troppo tu» oppure «il sito è pieno oggi», e solo il server sa quale dei due. Lezione dal caso «tetto pieno» (M1): un messaggio sbagliato fa perdere lead veri.
 - **Quando si controlla un percorso di errore, si legge anche cosa mostra il client**, non solo cosa risponde il server.
 - **Uno stato salvato tra un deploy e l'altro non si sovrascrive mai con dati incompleti.** Se non si riesce a leggere lo stato precedente, è meglio fermare il deploy (il sito resta quello di prima) che ripartire da zero. Un 404 vero e un errore temporaneo vanno distinti.
+
+## Link e date di modifica (07/12)
+- **Un pulsante che porta a un'altra pagina va scritto come link `<a href>`, con `linkClick` per la navigazione interna.** Un `<button>` con `go()` funziona per il visitatore, ma Google non vede il collegamento, la pagina non si apre in una nuova scheda e il lettore di schermo lo annuncia come pulsante.
+- **Prima di cambiare il markup di un blocco presente su molte pagine, si misura l'effetto su `<lastmod>`.** L'impronta legge tutto l'HTML del contenuto principale, quindi anche un cambio invisibile sposta la data di tutte quelle pagine. I blocchi comuni vanno segnati con `data-lastmod="ignore"` (vedi `lastmod.md`).
+- **Il confronto «identico al pixel» va fatto anche sugli stili calcolati**, non solo sugli screenshot: uno sfondo animato produce differenze anche su elementi non toccati.
