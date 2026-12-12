@@ -23,6 +23,8 @@ Lo rileggo ogni lunedì, prima dell'analisi settimanale. Ogni voce indica: cosa 
 
 - **Core update di dicembre (dal Blog, 01/12):** è preannunciato e non ancora attivo. Secondo Search Engine Land riguarderà le ricerche lunghe e complesse e i risultati personalizzati. Quando parte, le misure dei test (T1, T2, lotto 9) vanno lette tenendone conto.
 
+- **Spam update dell'08-09/12 (dal Blog, 12/12):** è caduto nella settimana dei test T1, T4 e K1-K2. Prima di leggere variazioni di quei giorni, controllo la Search Status Dashboard.
+
 ## Regole nate dalle lezioni
 1. Ogni richiesta a Sito Inlab ha misura prima, obiettivo e data di ricontrollo (2-4 settimane), poi l'esito scritto: funzionato, no o da riprovare.
 2. Ogni analisi del lunedì ha 1-2 grafici e la sezione "Per il Blog: cosa funziona".
