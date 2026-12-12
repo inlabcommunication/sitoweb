@@ -319,7 +319,7 @@ Sono **2 reel, 1 carosello e storie quasi ogni giorno**. Poi i numeri dicono cos
 
 ## Cosa abbiamo imparato girando reel per attività locali
 
-Nei progetti che seguiamo in provincia di Taranto, i reel che funzionano meglio sono quelli in cui si riconoscono le persone e il posto. Per [Nunzio Putignano Autofficina](/cliente/nunzio-putignano) a Palagiano abbiamo scelto reel ironici e spontanei, spesso in dialetto, con il titolare e il suo team protagonisti. Per [Ottica Occhi Blu](/cliente/ottica-occhiblu) a Castellaneta i video spiegano i servizi in modo semplice e simpatico. Per [Sottoscala](/cliente/sottoscala), bar di Mottola, i reel valorizzano piatti e atmosfera del locale, mentre i post raccolgono le proposte del menu. È il metodo che usiamo nella gestione social a [Mottola](/gestione-social-mottola) e a [Palagiano](/gestione-social-palagiano).
+Nei progetti che seguiamo in provincia di Taranto, i reel che funzionano meglio sono quelli in cui si riconoscono le persone e il posto. Per [Nunzio Putignano Autofficina](/cliente/nunzio-putignano) a Palagiano abbiamo scelto reel ironici e spontanei, spesso in dialetto, con il titolare e il suo team protagonisti. Se hai un'officina, trovi idee specifiche nell'articolo sui [reel per officine e negozi di ricambi](/blog/reel-officine-autoricambi-taranto). Per [Ottica Occhi Blu](/cliente/ottica-occhiblu) a Castellaneta i video spiegano i servizi in modo semplice e simpatico. Per [Sottoscala](/cliente/sottoscala), bar di Mottola, i reel valorizzano piatti e atmosfera del locale, mentre i post raccolgono le proposte del menu. È il metodo che usiamo nella gestione social a [Mottola](/gestione-social-mottola) e a [Palagiano](/gestione-social-palagiano).
 
 Sono settori molto diversi, ma il principio è lo stesso: **meglio un video autentico girato bene che un contenuto perfetto e impersonale**. Gli stessi video, con qualche accorgimento, possono farti trovare anche su TikTok, che molti usano come motore di ricerca: te lo spieghiamo nella guida alla [SEO su TikTok](/blog/seo-tiktok-search-ads).
 
@@ -2116,16 +2116,17 @@ Se ti serve una mano a costruire un piano editoriale realistico e a produrre con
   },
   {
     slug: 'sponsorizzate-instagram-attivita-locali',
-    title: 'Sponsorizzate su Instagram e Facebook: come farle funzionare per un\'attività locale',
+    title: 'Sponsorizzate su Instagram per un\'attività locale: come farle rendere',
     excerpt: 'Obiettivo, zona e contenuto: come impostare le sponsorizzate Instagram per un\'attività locale, la differenza tra Metti in evidenza e Gestione inserzioni e cosa misurare.',
     category: 'Advertising',
     tags: ['sponsorizzate', 'instagram', 'meta ads', 'attività locali', 'facebook'],
     author: 'Nicola Carpignano',
     date: '2026-09-28',
+    updated: '2026-12-12',
     cover: '/blog/sponsorizzate-instagram-attivita-locali/cover.jpg',
     coverAlt: 'Mappa con un raggio intorno a un\'attività locale e i risultati messaggi, chiamate e prenotazioni',
     published: true,
-    seoTitle: 'Sponsorizzate Instagram per attività locali: guida | InLab',
+    seoTitle: 'Sponsorizzate Instagram: come farle rendere | InLab',
     seoDescription: 'Sponsorizzate Instagram per attività locali: come scegliere obiettivo e zona, quali contenuti funzionano, cosa misurare e gli errori da evitare.',
     content: `Le **sponsorizzate su Instagram per attività locali** possono portare nuovi clienti dal tuo paese e dai comuni vicini, oppure bruciare budget senza lasciare niente. La differenza raramente sta nel "trucco" giusto: sta nell'obiettivo scelto, nella zona impostata e nel contenuto che mostri. In questa guida vediamo come impostarle passo passo e cosa guardare per capire se funzionano.
 
@@ -2171,6 +2172,20 @@ Se la tua attività è a Taranto o in provincia, nella pagina dedicata alle [cam
 Negli ultimi anni i sistemi di Meta sono diventati molto bravi a trovare le persone giuste da soli, dentro la zona che scegli. Per questo conta sempre di più il contenuto: ne abbiamo parlato nell'articolo su [Meta Ads 2026 e la creatività](/blog/meta-ads-creativita-advantage).
 
 ![I cinque passi per impostare una sponsorizzata Instagram per un'attività locale](/blog/sponsorizzate-instagram-attivita-locali/impostare-campagna.webp)
+
+## Come promuovere un reel su Instagram
+
+Molte attività partono da un reel che è già andato bene e vogliono farlo vedere a più persone della zona. È il modo più semplice per iniziare:
+
+1. **Scegli il reel giusto.** Meglio uno che ha già funzionato con i tuoi follower, che si capisce senza audio e che mostra subito il locale, il prodotto o le persone.
+2. **Tocca "Metti in evidenza"** sotto il reel, dall'account professionale.
+3. **Scegli l'obiettivo:** più visite al profilo, più visite al sito o più messaggi. Per un'attività locale i messaggi sono spesso la scelta più concreta.
+4. **Imposta il pubblico** sulla zona intorno all'attività, non su tutta Italia.
+5. **Decidi durata e budget giornaliero**, poi controlla dopo qualche giorno quanti messaggi o visite sono arrivati.
+
+Se il reel promosso porta contatti, è il segnale che vale la pena passare a Gestione inserzioni, con più versioni dell'annuncio e una misura più precisa.
+
+> **Hai un reel che funziona e vuoi farlo arrivare ai clienti della tua zona?** Impostiamo le sponsorizzate partendo dai contenuti che già rendono, insieme alla gestione dei social come facciamo a [Castellaneta](/gestione-social-castellaneta). [Chiedi un preventivo gratuito](/contatti?servizio=gestione-social): rispondiamo entro 24 ore.
 
 ## Il contenuto che funziona per un'attività locale
 
@@ -2384,16 +2399,17 @@ Giriamo reel per ristoranti e bar del territorio: guarda la nostra gestione soci
   },
   {
     slug: 'servizio-fotografico-ristoranti',
-    title: 'Servizio fotografico per ristoranti: come prepararlo e cosa fotografare',
+    title: 'Servizi fotografici per ristoranti: come prepararli e cosa fotografare',
     excerpt: 'Come preparare il locale, quali piatti e scatti fare, come usare le foto su menu, Instagram e scheda Google e da cosa dipende il costo di uno shooting per ristoranti.',
     category: 'Social media',
     tags: ['shooting', 'ristoranti', 'foto', 'instagram', 'google business profile'],
     author: 'Ilaria Gemma',
     date: '2026-09-29',
+    updated: '2026-12-12',
     cover: '/blog/servizio-fotografico-ristoranti/cover.jpg',
     coverAlt: 'Macchina fotografica che inquadra un piatto con le foto della sala e dello staff',
     published: true,
-    seoTitle: 'Servizio fotografico per ristoranti: guida pratica | InLab',
+    seoTitle: 'Servizi fotografici per ristoranti: guida pratica | InLab',
     seoDescription: 'Servizio fotografico per ristoranti: come preparare il locale, cosa fotografare, come usare le foto su menu, Instagram e scheda Google e come scegliere.',
     content: `Un **servizio fotografico per ristoranti** è una delle cose che si notano di più online: le foto dei piatti e della sala sono spesso il primo motivo per cui qualcuno sceglie di prenotare. In questa guida trovi come preparare il locale, cosa fotografare, come usare le stesse foto per menu, Instagram e scheda Google, e da cosa dipende il costo di uno shooting.
 
@@ -2468,6 +2484,8 @@ Il consiglio pratico è organizzare **foto e video nella stessa giornata**. Ment
 
 ![Come usare le foto del ristorante su menu, Instagram, scheda Google e sito](/blog/servizio-fotografico-ristoranti/foto-ristorante-menu-instagram-google.webp)
 
+> **Vuoi foto dei tuoi piatti che facciano venire voglia di prenotare?** Organizziamo lo shooting nel tuo locale, con scatti pensati per menu, social e scheda Google. [Chiedi un preventivo gratuito](/contatti?servizio=shooting): rispondiamo entro 24 ore.
+
 ## Da cosa dipende il costo di un servizio fotografico
 
 Ogni shooting è diverso, e il preventivo cambia in base a poche voci. Quando confronti due proposte, controlla:
@@ -2488,9 +2506,15 @@ Con [Sottoscala](/cliente/sottoscala), bar di Mottola con una proposta ampia tra
 
 Per [Villa Natia](/cliente/villa-natia), sala ricevimenti e luxury hotel a Mottola, seguiamo matrimoni ed eventi con servizi fotografici e contenuti video. Lo storytelling visivo mette al centro l'eleganza della location e le emozioni delle giornate più importanti: chi sta scegliendo dove festeggiare vuole vedere com'è la sala nel momento in cui conta. In entrambi i casi il punto di partenza è stato lo stesso: fotografare quello che il cliente trova davvero, nel modo più bello possibile.
 
+Lo stesso vale per due ristoranti di Castellaneta e della sua marina. Per [Casa28](/cliente/casa28), ristorante di Castellaneta, abbiamo realizzato uno shooting fotografico dei piatti, con immagini da usare sui social, sul menu e online. Per [Il Paradiso](/cliente/il-paradiso), lido di Castellaneta Marina con un ristorante affacciato sul mare, abbiamo fotografato i piatti del ristorante per far venire voglia di fermarsi a pranzo o a cena dopo una giornata in spiaggia. Sono due esempi di come gli stessi servizi fotografici per ristoranti cambiano con il locale: trattoria in paese da una parte, ristorante sul mare dall'altra.
+
 Un'ultima lezione riguarda la stagionalità. In provincia di Taranto il menu cambia con le stagioni, e d'estate molti locali tra Castellaneta Marina e Ginosa Marina hanno una clientela diversa. Conviene programmare **due sessioni all'anno**, una per il menu estivo e una per quello invernale, invece di usare le stesse foto per anni.
 
 ## Domande frequenti
+
+### Cosa includono i servizi fotografici per ristoranti?
+
+Di solito le foto dei piatti, dell'ambiente e delle persone al lavoro, il fotoritocco e i file nei formati per menu, sito, social e scheda Google. Prima di scegliere, chiedi sempre quanti scatti finali sono inclusi e dove potrai usarli.
 
 ### Come prepararsi a un servizio fotografico per il ristorante?
 
@@ -4482,5 +4506,88 @@ Se vuoi capire se il sito della tua attività è chiaro e facile da usare, [scri
 - [Meet Muse: Your Personal AI Agent, Now in the EU – Meta, 7 dicembre 2026](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/)
 - [Introducing Muse in the UK – Meta, 23 novembre 2026](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/)
 - [Introducing Muse – Meta, 8 settembre 2026](https://about.fb.com/news/2026/09/introducing-muse)`,
+  },
+  {
+    slug: 'reel-officine-autoricambi-taranto',
+    title: 'Reel per officine e negozi di ricambi: idee da girare in provincia di Taranto',
+    excerpt: 'Cosa girare per i social di un\'autofficina o di un negozio di ricambi auto e moto: idee di reel, chi mettere davanti alla telecamera e come trasformare le domande dei clienti in video.',
+    category: 'Social media',
+    tags: ['reel', 'officine', 'autoricambi', 'video', 'social media', 'taranto'],
+    author: 'Nicola Carpignano',
+    date: '2026-12-12',
+    cover: '/blog/reel-officine-autoricambi-taranto/cover.jpg',
+    coverAlt: 'Idee di reel per un\'autofficina e un negozio di ricambi: il titolare in officina, i ricambi sul bancone e le domande dei clienti',
+    published: true,
+    seoTitle: 'Reel per officine e ricambi: idee da girare | InLab',
+    seoDescription: 'Reel per officine e negozi di ricambi in provincia di Taranto: cosa girare, chi mettere davanti alla telecamera e come usare le domande dei clienti.',
+    content: `Un'officina o un negozio di ricambi non sembrano attività "da social". Non c'è un piatto da fotografare né una vetrina che cambia ogni settimana. Eppure sono tra le attività che si prestano di più ai video brevi, perché hanno due cose che la gente cerca: **persone riconoscibili e problemi concreti da risolvere**. In questa guida vediamo cosa girare, chi mettere davanti alla telecamera e come usare le domande dei clienti, con due esempi della provincia di Taranto.
+
+**Risposta breve: per un'officina funzionano i reel con il titolare e il team protagonisti, quelli che spiegano un guasto comune in parole semplici e quelli che seguono le stagioni (gomme, viaggi, aria condizionata). Per un negozio di ricambi funzionano i video sui prodotti e sui servizi meno conosciuti, girati con le persone del negozio. In entrambi i casi il tono giusto è quello di chi lavora lì: spontaneo, anche ironico, mai da spot.**
+
+## Perché i reel funzionano per un'officina
+
+Scegliere un meccanico è una questione di fiducia. Chi porta l'auto vuole sapere che dall'altra parte c'è una persona competente e onesta, che spiega cosa sta facendo. Un reel fa vedere proprio questo: il volto del titolare, il modo in cui parla, l'officina in ordine, il lavoro fatto con cura.
+
+C'è poi un vantaggio pratico. In un'officina succede ogni giorno qualcosa da raccontare: un guasto curioso, un'auto d'epoca da sistemare, la domanda che fanno tutti i clienti in quel periodo. Il materiale non manca, basta abituarsi a riprenderlo.
+
+## Idee di reel per un'autofficina
+
+- **Il guasto della settimana.** Un problema comune spiegato in 30 secondi: cosa succede, da cosa te ne accorgi, perché conviene non aspettare. Niente termini tecnici, come se lo spiegassi a un cliente al bancone.
+- **"Me l'hanno chiesto in tanti".** Le domande che arrivano al telefono o su WhatsApp diventano video: ogni quanto si cambia l'olio, cosa vuol dire una spia accesa, quando controllare le gomme.
+- **Le stagioni dell'auto.** Gomme invernali, controlli prima di un viaggio, aria condizionata prima dell'estate: sono i momenti in cui le persone ci pensano, e un video uscito al momento giusto ricorda a chi chiamare.
+- **Il team al lavoro.** Chi fa cosa in officina, presentato con leggerezza. Le persone si affezionano ai volti, non ai loghi.
+- **Prima e dopo di un lavoro.** Un'auto che arriva malconcia e riparte sistemata, con il permesso del proprietario e senza mostrare targhe.
+- **Il lato ironico.** Le scene di ogni giorno in officina raccontate con una battuta, anche in dialetto se è il modo di parlare del titolare.
+
+![Idee di reel per officine e negozi di ricambi, divise per tema](/blog/reel-officine-autoricambi-taranto/idee-reel-officine.webp)
+
+> **Hai un'officina o un negozio di ricambi e non sai da dove partire con i video?** Prepariamo con te un calendario di reel adatto al tuo lavoro e alle persone del tuo team. [Chiedi un preventivo gratuito](/contatti?servizio=gestione-social): rispondiamo entro 24 ore.
+
+## Idee di reel per un negozio di ricambi auto e moto
+
+Un negozio di ricambi ha un problema diverso: molte persone non sanno cosa vende davvero. I video servono a mostrarlo.
+
+- **Il prodotto che non ti aspetti.** Accessori, prodotti per la cura dell'auto o della moto, articoli di stagione: un video breve per ognuno, con chi lavora in negozio che lo presenta.
+- **I servizi meno conosciuti.** Se il negozio offre anche piccole riparazioni o servizi utili al paese, un reel per spiegarli porta clienti nuovi.
+- **"Ce l'avete?"** Le richieste più curiose dei clienti, raccontate con simpatia.
+- **Consigli veloci.** Come scegliere il prodotto giusto per la propria auto o moto, in pochi secondi.
+
+## Due esempi dalla provincia di Taranto
+
+**[Nunzio Putignano Autofficina](/cliente/nunzio-putignano), a Palagiano.** Per raccontare l'officina abbiamo scelto la strada più naturale: reel simpatici e spontanei, spesso in dialetto, con il titolare e il suo team in prima linea. È una comunicazione vicina alle persone, che fa sorridere e rende l'officina riconoscibile in paese e sui social. Secondo il titolare, con i social sono aumentati molto i clienti e l'autorevolezza: arrivano clienti anche da Bari, a circa 60 km, e contatti da altre regioni. È lo stesso lavoro che facciamo nella [gestione social a Palagiano](/gestione-social-palagiano).
+
+**[DIRAM](/cliente/diram-autoricambi), a Palagianello.** È un negozio di ricambi, accessori e prodotti per auto e moto, che offre anche piccole riparazioni di monopattini ed e-bike e un servizio di punto Poste. Qui i contenuti puntano su video simpatici con le persone del negozio come protagonisti: un modo diretto per far conoscere l'assortimento e i servizi e creare un legame con la clientela. Lo seguiamo con la [gestione social a Palagianello](/gestione-social-palagianello).
+
+Due attività dello stesso settore, due modi diversi di stare sui social. Il punto in comune è che i protagonisti sono sempre le persone che ci lavorano.
+
+## Cosa evitare
+
+- **I video da catalogo.** Un ricambio fotografato su fondo bianco con il prezzo sopra non racconta niente di te. Lo trovi uguale su qualsiasi sito.
+- **Fingere un tono che non è il tuo.** Se il titolare è riservato, meglio video tranquilli in cui spiega un lavoro. L'ironia funziona solo se è naturale.
+- **Mostrare dati dei clienti.** Targhe, nomi e documenti non devono mai comparire nelle riprese.
+- **Sparire per settimane.** Meglio un reel a settimana per tutto l'anno che dieci in un mese e poi niente. Per decidere il ritmo trovi qualche indicazione nell'articolo su [quante volte pubblicare sui social](/blog/quante-volte-pubblicare-social).
+
+Se ti stai chiedendo se ti servono più reel o più post, ne parliamo nella guida su [reel o post, cosa pubblicare su Instagram](/blog/reel-o-post-cosa-pubblicare-instagram). E se hai anche un bar o un ristorante, trovi altre idee nell'articolo sui [reel per ristoranti](/blog/idee-reel-ristoranti).
+
+## Quando si vedono i risultati
+
+I reel di un'officina lavorano in due modi. Il primo è subito: un video sul guasto di stagione porta messaggi e telefonate da chi ha proprio quel problema. Il secondo cresce nel tempo: a forza di vedere il titolare e il team, le persone della zona iniziano a riconoscerli e a pensare a loro quando serve. I primi risultati si vedono già dopo il primo mese, se si pubblica con costanza. Per questo i social vanno visti come un investimento, non come una spesa da tagliare al primo mese tranquillo.
+
+## Domande frequenti
+
+**Devo comparire io nei video?**
+Non è obbligatorio, ma aiuta molto. Chi sceglie un meccanico vuole sapere chi gli mette le mani sull'auto. Se non ti senti a tuo agio, si può partire con video in cui spieghi un lavoro mentre lo fai, senza guardare in camera.
+
+**Quanto tempo mi porta via girare i reel?**
+Poco, se le riprese sono organizzate. Noi prepariamo le idee prima, giriamo più video nella stessa mattinata e li montiamo dopo, così il lavoro in officina non si ferma.
+
+**Posso fare i video da solo con il telefono?**
+Sì, per i contenuti più veloci, come le domande dei clienti o le storie. Per i reel che devono durare nel tempo conviene un aiuto per le idee, il montaggio e la costanza delle uscite.
+
+## Da dove partire
+
+Fai una lista delle cinque domande che i clienti ti fanno più spesso: sono i tuoi primi cinque reel. Poi scegli chi del team se la cava meglio davanti alla telecamera e fissa un giorno al mese per le riprese.
+
+Se vuoi una mano, seguiamo officine e negozi della provincia, da Palagiano a Taranto con la [gestione social a Taranto](/gestione-social-taranto). [Scrivici dalla pagina contatti](/contatti?servizio=gestione-social): raccontaci la tua attività e ti rispondiamo entro 24 ore.`,
   },
 ];
