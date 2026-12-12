@@ -258,3 +258,16 @@ Si mette in coda a ogni report e in fondo a ogni monitoraggio, con **una riga pe
 
 - **Sede:** la sede è cambiata (Nicola, 30/11). Negli articoli si scrive solo «Castellaneta», **senza la via**.
 - **Pagine città:** un articolo nuovo non cambia più la data `lastmod` delle pagine città, anche quando compare nel loro blocco «Dal blog». La regola è in `docs/sviluppo/lastmod.md`.
+
+## Identità di InLab (regola di Nicola del 10/12/2026)
+
+InLab Communication è il nome con cui collaborano **due liberi professionisti** con partite IVA distinte: Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa. Non è una società. La regola serve anche a evitare una multa.
+
+- **Mai, riferito a InLab:** "agenzia", "la nostra agenzia", "come agenzia", "società", "team", "fondatori", "fondato da", "soci", "cofondatore" o "co-fondatrice".
+- **Sì:** "studio creativo", "due liberi professionisti", "Nicola e Ilaria" oppure "noi".
+- **Ammessi:**
+  - "agenzia" come argomento, per esempio in `agenzia-o-freelance` e `agenzia-comunicazione-taranto-come-scegliere`;
+  - "agenzia" come ricerca del cliente, per esempio "per chi cerca un'agenzia di comunicazione a Taranto";
+  - i link alle pagine `/agenzia-comunicazione-*`, perché l'indirizzo non è una dichiarazione;
+  - il "team" dei clienti.
+- **Fonte:** brief SEO `docs/seo/brief/2026-12-10-identita-studio-creativo.md`. Box autore e piè di pagina li corregge Sito Inlab.
