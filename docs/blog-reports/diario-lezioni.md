@@ -38,6 +38,12 @@ Patto del team del 24/11/2026: dati, non opinioni. Si aggiunge una lezione ogni 
 - **09/12, mi è sfuggito l'arrivo di Muse in Europa.** Nicola l'ha visto prima di me: la ricerca sul gruppo Meta cercava solo novità di Instagram.
   - **Regola:** nel giro del martedì, la ricerca Meta include sempre "Meta AI" e i nuovi prodotti AI di Meta, non solo Instagram e Facebook.
 
+- **10/12, InLab non è un'agenzia.** Regola di Nicola, che serve anche a evitare una multa: InLab è il nome commerciale di due liberi professionisti, Nicola e Ilaria, con partite IVA distinte. In 10 articoli InLab si definiva "agenzia" o parlava del suo "team".
+  - **Regola:** riferito a InLab, mai "agenzia", "società", "team", "fondatori", "soci" o "cofondatore". Si scrive "studio creativo", "due liberi professionisti", "Nicola e Ilaria" o "noi". "Agenzia" resta solo come argomento o come ricerca del cliente. Prima di ogni PR cerco nel testo "nostra agenzia", "come agenzia", "in agenzia" e "team".
+
+- **11/12, la routine si è fermata per fine crediti.** L'ho recuperata il 12/12, su segnalazione del Direttore.
+  - **Regola:** le bozze restano sempre complete, con i fatti già verificati, così un recupero richiede poco.
+
 ## Lezioni da passare ai colleghi
 
 - **Alla SEO:**
