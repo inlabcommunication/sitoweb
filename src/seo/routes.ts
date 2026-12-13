@@ -178,14 +178,14 @@ export const AUTHORS = [
     // brief SEO 10/10: "Nicola Carpignano social media manager Palagianello"
     subtitle: 'Social media manager · Palagianello e Castellaneta (TA)',
     title: 'Nicola Carpignano, social media manager a Palagianello | InLab',
-    description: 'Nicola Carpignano è social media manager e cofondatore di InLab Communication. È di Palagianello, lavora tra Palagianello, Castellaneta e Taranto.',
+    description: 'Nicola Carpignano è social media manager, libero professionista: lavora con Ilaria Gemma come InLab Communication. È di Palagianello, lavora tra Palagianello, Castellaneta e Taranto.',
     alumniOf: 'Sapienza Università di Roma',
     knowsAbout: ['Comunicazione e marketing', 'Psicologia della comunicazione', 'Digital marketing', 'Social media marketing', 'Analisi dati',
       'Social media management', 'Marketing degli eventi', 'Netnografia', 'Comunicazione digitale nel recruiting', 'Rappresentazioni sociali'],
     // Dati confermati da Nicola (brief SEO 02/10, punto 4)
     vatID: '03411970738',
     homeLocation: 'Palagianello',
-    facts: ['Nicola Carpignano è un social media manager di Palagianello e cofondatore di InLab Communication, l\'agenzia di comunicazione con sede a Castellaneta.',
+    facts: ['Nicola Carpignano è un social media manager di Palagianello, libero professionista: lavora con Ilaria Gemma sotto il nome InLab Communication, a Castellaneta (TA).',
       'Si è laureato in Psicologia all\'Università di Bari e si è specializzato in Psicologia della comunicazione e del marketing alla Sapienza Università di Roma.',
       'Docente di Marketing e Social Media in due master di EA Formazione (Bari): il Master in Management degli Eventi e il Master in Social Media Manager.',
       'Nella ricerca universitaria ha studiato lo stile della comunicazione online: come si parla di lavoro, recruiting e temi sociali sui social.'],
