@@ -392,9 +392,9 @@ const Marquee = ({items}) => {
 };
  
 // Hero delle pagine interne: visibile subito, senza dissolvenza (è l'elemento principale della pagina)
-// Frase di definizione dell'agenzia in "Chi siamo" (brief SEO 02/10): subito dopo
+// Frase di definizione di InLab in "Chi siamo" (brief SEO 02/10, testo del 10/12): subito dopo
 // "InLab nasce…", anche se il testo è stato cambiato in dashboard.
-const AGENCY_DEFINITION = "InLab Communication è un'agenzia di comunicazione e digital marketing con sede a Castellaneta, in provincia di Taranto, fondata da Nicola Carpignano e Ilaria Gemma.";
+const AGENCY_DEFINITION = "InLab Communication è lo studio creativo con cui collaborano due liberi professionisti di Castellaneta (TA): Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa. Insieme seguono social, video, foto, siti e branding per attività locali e PMI.";
 const withDefinition = (text?: string) => {
   const t = String(text || "").trim();
   if (t.includes(AGENCY_DEFINITION)) return t;

@@ -432,7 +432,7 @@ const servicesByCity = AGENCY_CITIES.map((c) => {
 const llms = [
   `# ${org.name}`, '',
   `Ultimo aggiornamento: ${today}. Testo completo del sito: ${SITE_URL}/llms-full.txt`, '',
-  '> InLab Communication è un\'agenzia di comunicazione e digital marketing con sede a Castellaneta, in provincia di Taranto, fondata da Nicola Carpignano e Ilaria Gemma. Social media, video e reel, Meta Ads, siti web, branding, foto e automazioni AI per attività locali e PMI, in Puglia e in tutta Italia.', '',
+  '> InLab Communication è lo studio creativo con cui collaborano due liberi professionisti di Castellaneta (TA): Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa. Insieme seguono social, video, foto, siti e branding per attività locali e PMI.', '',
   org.disambiguatingDescription, '',
   '## Servizi', '',
   ...SERVICES_SEO.map((s) => '/' + s.slug).filter(indexable).map((p) => line(p)),
@@ -440,7 +440,7 @@ const llms = [
   ...['/chi-siamo', ...AUTHORS.map((a) => authorPath(a.slug))].filter(indexable).map((p) => line(p)),
   '', '## Domande frequenti', '',
   `### Chi è InLab Communication?`,
-  `InLab Communication è un'agenzia di comunicazione e digital marketing con sede in ${BUSINESS.street}, ${BUSINESS.postalCode} ${BUSINESS.city} (TA), fondata da Nicola Carpignano e Ilaria Gemma.`, '',
+  `InLab Communication è lo studio creativo con cui collaborano due liberi professionisti, Nicola Carpignano (social media manager) e Ilaria Gemma (fotografa), con sede in ${BUSINESS.street}, ${BUSINESS.postalCode} ${BUSINESS.city} (TA).`, '',
   `### Quali servizi offre?`,
   `Gestione social, video e reel, foto, Meta Ads, siti web, branding e automazioni AI.`, '',
   `### In quali zone lavora?`,
