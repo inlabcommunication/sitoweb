@@ -32,7 +32,7 @@ Dati grezzi: `docs/seo/analisi/2026-12-07-serp-taranto-castellaneta.md`, branch 
 | agenzia di comunicazione castellaneta | Vyon 4,5★ (6); **InLab 5★ (10)**; Uè Studio 4,9★ (14) | Vyon (home), Vyon (Facebook), Vyon (contatti) | **2° nella mappa**; home InLab **6ª** negli organici |
 
 **Cosa dicono i dati di Google [VERIFICATO]:**
-- **La scheda Google di InLab esiste e funziona.** Nella sua città InLab è nel riquadro con la mappa con 5★ e 10 recensioni, tra Vyon (6) e Uè Studio (14).
+- **Correzione del 13/12:** SerpApi mostra nella mappa una scheda "Inlab Communication" 5★ (10) **senza indirizzo**, ma Nicola dice che la sua scheda risulta **bloccata**. Non è verificato che sia la sua scheda né che sia attiva: va controllato dal pannello di Nicola (possibile scheda duplicata o vecchia).
 - **Su Taranto non conta il numero di recensioni**, ma la sede in città: Creative Space entra nella mappa con 3 recensioni.
 - **Le ricerche "gestione social taranto" e "social media manager taranto" hanno poca domanda commerciale:** metà dei risultati sono lavoro e corsi, e InLab non ha impressioni registrate. La SEO le considera non prioritarie, e i dati le danno ragione.
 - **Su Google, per Taranto vincono le pagine in serie:** Brain Computing (Roma) e Mediabrand .srl sono nei primi 3 in tutte e 3 le ricerche.
@@ -86,7 +86,7 @@ Le modifiche al sito spettano a SEO, Direttore e Sito Inlab. Qui solo proposte.
 ## Conclusione per l'obiettivo dei 5 contatti al mese
 
 [IPOTESI basata sui dati sopra]
-- La strada più corta passa dalla **scheda Google** e da **Castellaneta e dintorni**, dove InLab è già nella mappa, più che da Taranto.
+- La strada più corta passa dalla **scheda Google** (prima va sbloccata e va chiarito quale scheda compare nella mappa) e da **Castellaneta e dintorni**, dove InLab è già nella mappa, più che da Taranto.
 - Su Taranto la mappa premia chi ha la sede in città, e gli organici sono occupati da pagine in serie di agenzie nazionali.
 - **Leva principale indicata dalla SEO:** più recensioni vere. Uè Studio ne ha 14, InLab 10.
 - Le prove (casi, numeri autorizzati) rendono di più sulla scheda Google e su /clienti che su /gestione-social-taranto.
