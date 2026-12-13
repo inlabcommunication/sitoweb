@@ -39,6 +39,11 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
 
 - **DuckDuckGo e Google possono essere opposti:** per "agenzia di comunicazione castellaneta" DuckDuckGo mostrava la pagina Marina 1ª, Google mostra la home 6ª. Su "gestione social taranto" DuckDuckGo dava InLab 2°, Google fuori dai primi 9. Conferma la regola: le posizioni solo da SerpApi o screenshot.
 
+## 13/12/2026
+
+- **Errore: ho scritto "la scheda Google funziona" senza averla vista.** Il dato era una riga di SerpApi (nome, stelle, recensioni). Nicola dice che la sua scheda risulta bloccata.
+  - **Regola:** un dato di un collega lo riporto come "secondo SerpApi della SEO", non come conclusione mia. Per la scheda Google la conferma è solo di Nicola, dal suo pannello.
+
 ## Esiti da rimisurare
 
 | Data proposta | Opportunità | Obiettivo misurabile | Quando rimisurare | Esito |
