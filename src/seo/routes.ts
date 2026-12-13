@@ -498,9 +498,9 @@ export const getSeo = (rawPath: string): Seo => {
       jsonLd: [{ '@context': 'https://schema.org', '@type': 'Service', name: `Agenzia di comunicazione e marketing ${aCity(c)}`,
         serviceType: 'agenzia di comunicazione e marketing', url: abs(path), provider: orgRef, areaServed: { '@type': 'City', name: c } }, ...faqPage(cityFaqs(c))],
     }, [['Servizi', '/servizi'], [`Agenzia ${aCity(c)}`, path]]);
-    // Fondatore del posto citato nella pagina (sezione "casa nostra")
-    const founder = AUTHORS.find((a) => a.slug === cityInfo(c)?.casaNostra?.autore);
-    if (founder) (seo.jsonLd[0] as Record<string, unknown>).mentions = { '@id': personId(founder) };
+    // Persona di InLab del posto citata nella pagina (sezione "casa nostra")
+    const persona = AUTHORS.find((a) => a.slug === cityInfo(c)?.casaNostra?.autore);
+    if (persona) (seo.jsonLd[0] as Record<string, unknown>).mentions = { '@id': personId(persona) };
     return seo;
   }
 

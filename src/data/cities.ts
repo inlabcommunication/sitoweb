@@ -32,7 +32,7 @@ export type CityInfo = {
   description?: string;
   /** Title proprio della pagina agenzia (max 60 caratteri) */
   title?: string;
-  /** Sezione sul fondatore del posto: testo + slug della pagina autore (anche in JSON-LD "mentions") */
+  /** Sezione su chi di InLab è del posto: testo + slug della pagina autore (anche in JSON-LD "mentions") */
   casaNostra?: { titolo: string; testo: string; autore: string; link: string };
   /** Città senza clienti: nella pagina agenzia il blocco "Lavoriamo in tutta la provincia"
    * con i lavori dei paesi vicini al posto di "I nostri lavori" (brief SEO 10/10 territorio) */
@@ -154,22 +154,22 @@ export const CITY_INFO: CityInfo[] = [
   },
   {
     name: 'Palagianello', provincia: 'provincia di Taranto',
-    contesto: 'Palagianello è un paese della gravina, con il castello Stella-Caracciolo e le chiese rupestri. È una comunità piccola, dove il passaparola conta molto: social e scheda Google servono a farsi trovare anche da chi arriva dai paesi vicini. Nicola Carpignano, co-fondatore di InLab, è di Palagianello: qui conosciamo le attività e le persone da sempre.',
+    contesto: 'Palagianello è un paese della gravina, con il castello Stella-Caracciolo e le chiese rupestri. È una comunità piccola, dove il passaparola conta molto: social e scheda Google servono a farsi trovare anche da chi arriva dai paesi vicini. Nicola Carpignano, social media manager di InLab, è di Palagianello: qui conosciamo le attività e le persone da sempre.',
     settori: ['attività del centro storico', 'ristorazione', 'artigiani e piccole imprese'],
     faq: { q: 'Ha senso fare social per un\'attività di un paese piccolo?', a: 'Sì, se il pubblico è quello giusto: le persone del paese e dei paesi vicini. Con le sponsorizzate si possono raggiungere solo loro, senza sprecare budget.' },
     metodo: "A Palagianello il pubblico è soprattutto del paese e dei comuni vicini, come Palagiano, Mottola e Castellaneta. Per questo lavoriamo su una comunicazione vicina e riconoscibile: scheda Google completa, post che mostrano le persone dietro l'attività e sponsorizzate locali con budget contenuti.",
     faq2: { q: "Serve un sito se ho già la pagina Facebook?", a: "Spesso sì: il sito e la scheda Google fanno trovare l'attività su Google, mentre i social tengono il contatto con chi ti conosce già. Insieme funzionano meglio." },
     faq3: { q: "Perché scegliere un'agenzia vicina a Palagianello?", a: "Perché conosciamo il paese e le persone: Nicola è di Palagianello. Possiamo venire in negozio per foto e video senza costi di trasferta importanti e seguirti con incontri di persona quando serve." },
-    description: "Agenzia di comunicazione a Palagianello, fondata da chi è del paese: social, video, sponsorizzate, siti e foto per le attività locali. Preventivo gratuito.",
-    intro: "InLab Communication è di casa a Palagianello: Nicola Carpignano, uno dei due fondatori, è di Palagianello. Seguiamo social, video, sponsorizzate, siti e foto per le attività del paese, da Sublime Tentazione a Masseria Sacramento e DIRAM.",
+    description: "Comunicazione a Palagianello con chi è del paese: social, video, sponsorizzate, siti e foto per le attività locali. Preventivo gratuito.",
+    intro: "InLab Communication è di casa a Palagianello: Nicola Carpignano, uno dei due professionisti di InLab, è di Palagianello. Seguiamo social, video, sponsorizzate, siti e foto per le attività del paese, da Sublime Tentazione a Masseria Sacramento e DIRAM.",
     casaNostra: {
       titolo: 'Palagianello è casa nostra',
-      testo: "Nicola Carpignano, co-fondatore di InLab Communication, è di Palagianello. Si è laureato in Psicologia all'Università di Bari, insegna Marketing e Social Media nei master di EA Formazione e ha pubblicato ricerche sulla comunicazione digitale. Per le attività del paese vuol dire avere vicino qualcuno che conosce il territorio e il mestiere.",
+      testo: "Nicola Carpignano, social media manager di InLab Communication, è di Palagianello. Si è laureato in Psicologia all'Università di Bari, insegna Marketing e Social Media nei master di EA Formazione e ha pubblicato ricerche sulla comunicazione digitale. Per le attività del paese vuol dire avere vicino qualcuno che conosce il territorio e il mestiere.",
       autore: 'nicola-carpignano-social-media-manager-palagianello',
       link: 'Nicola Carpignano, social media manager di Palagianello',
     },
     servizi: {
-      'gestione-social': "A Palagianello il tuo social media manager è del paese: Nicola Carpignano, cofondatore di InLab Communication, segue di persona la comunicazione delle attività locali, da Sublime Tentazione a Masseria Sacramento. I social sono il passaparola che continua online: raccontiamo le persone dietro il bancone, le novità e gli eventi del paese. Come per Sublime Tentazione, con una presenza costante tra gelati d'estate e panettoni a Natale.",
+      'gestione-social': "A Palagianello il tuo social media manager è del paese: Nicola Carpignano, social media manager di InLab Communication, segue di persona la comunicazione delle attività locali, da Sublime Tentazione a Masseria Sacramento. I social sono il passaparola che continua online: raccontiamo le persone dietro il bancone, le novità e gli eventi del paese. Come per Sublime Tentazione, con una presenza costante tra gelati d'estate e panettoni a Natale.",
       'meta-ads': "Sponsorizzate mirate a Palagianello e ai paesi vicini, come Palagiano, Mottola, Castellaneta e Massafra: budget contenuti e un pubblico che può davvero venire da te, senza sprechi.",
       'siti-web': "Un sito semplice e veloce, collegato alla scheda Google, per farti trovare da chi cerca un'attività a Palagianello e da chi arriva da fuori per la gravina e il castello.",
       'automazioni-ai': "Risposte automatiche su WhatsApp e Instagram per prenotazioni e domande frequenti: utili a masserie, ristoranti e negozi del paese che non possono stare sempre al telefono.",
@@ -183,7 +183,7 @@ export const CITY_INFO: CityInfo[] = [
       'gestione-social': {
         // brief SEO 03/11: uguale all'H1; "social media manager Palagianello" resta alla pagina di Nicola
         title: "Gestione social a Palagianello | InLab Communication",
-        description: "Social media manager a Palagianello: Nicola Carpignano, cofondatore di InLab, è del paese. Gestione social, reel e sponsorizzate. Preventivo gratuito.",
+        description: "Social media manager a Palagianello: Nicola Carpignano di InLab è del paese. Gestione social, reel e sponsorizzate. Preventivo gratuito.",
       },
     },
   },
@@ -324,7 +324,7 @@ export const CITY_INFO: CityInfo[] = [
     settori: ['aziende e professionisti', 'commercio e ristorazione', 'eventi e formazione'],
     faq: { q: 'Seguite aziende di Bari anche se avete sede a Castellaneta?', a: 'Sì. Lavoriamo a distanza per strategia, contenuti e campagne, e veniamo a Bari per incontri, shooting e riprese.' },
     description: "Agenzia di comunicazione per attività di Bari: strategia, social, sponsorizzate e siti con il metodo di chi insegna marketing. Preventivo gratuito.",
-    intro: "A Bari Nicola Carpignano, cofondatore di InLab, ha studiato Psicologia e insegna Marketing e Social Media nei master di EA Formazione. Portiamo lo stesso metodo alle attività di Bari: strategia prima dei post, numeri chiari e contenuti che parlano alle persone giuste.",
+    intro: "A Bari Nicola Carpignano, social media manager di InLab, ha studiato Psicologia e insegna Marketing e Social Media nei master di EA Formazione. Portiamo lo stesso metodo alle attività di Bari: strategia prima dei post, numeri chiari e contenuti che parlano alle persone giuste.",
     introLink: { testo: "Nicola Carpignano", href: "/autori/nicola-carpignano-social-media-manager-palagianello" },
     focus: {
       titolo: "Prima la strategia, poi i contenuti",
