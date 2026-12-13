@@ -171,8 +171,8 @@ const imageObject = (url: string, caption?: string, size?: { width: number; heig
   creator: orgRef, creditText: 'InLab Communication', copyrightNotice: '© InLab Communication',
 });
 
-// Fondatori/autori: una sola identità (Person con @id) usata in /chi-siamo,
-// nelle pagine autore, in Organization.founder e negli articoli.
+// Nicola e Ilaria (autori): una sola identità (Person con @id) usata in /chi-siamo,
+// nelle pagine autore, in Organization.member e negli articoli.
 export const AUTHORS = [
   { slug: 'nicola-carpignano-social-media-manager-palagianello', name: 'Nicola Carpignano', jobTitle: 'Social media manager',
     // brief SEO 10/10: "Nicola Carpignano social media manager Palagianello"
@@ -226,7 +226,7 @@ type AuthorData = {
 };
 export type Author = AuthorData;
 export const authorPath = (slug: string) => `/autori/${slug}`;
-/** Autore da nome visualizzato (es. firma di un articolo); undefined se non è un fondatore. */
+/** Autore da nome visualizzato (es. firma di un articolo); undefined se non è Nicola o Ilaria. */
 export const authorByName = (name?: string) => AUTHORS.find((a) => a.name.toLowerCase() === String(name || '').trim().toLowerCase());
 const personId = (a: Author) => `${SITE_URL}${authorPath(a.slug)}#person`;
 const personRef = (a: Author) => ({ '@type': 'Person', '@id': personId(a), name: a.name, url: SITE_URL + authorPath(a.slug) });
@@ -262,7 +262,7 @@ export const organizationJsonLd = () => ({
   // Distingue InLab da realtà con nomi simili (Google e i sistemi AI le confondevano)
   alternateName: ['InLab Communication Castellaneta', 'InLab Castellaneta'],
   disambiguatingDescription: 'InLab Communication è il nome commerciale con cui collaborano due liberi professionisti di Castellaneta, in provincia di Taranto (Puglia): Nicola Carpignano e Ilaria Gemma. Non è collegato ad altre realtà con nomi simili, come inlab di inDrive, InLab Comunicazione di Forlì o laboratori universitari chiamati InLab.',
-  founder: AUTHORS.map(personRef),
+  member: AUTHORS.map(personRef),
   knowsLanguage: 'it',
   url: `${SITE_URL}/`,
   logo: `${SITE_URL}/logo.png`,
