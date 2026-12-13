@@ -39,7 +39,7 @@ import { BLOG_CITY_LINKS, BLOG_TITLES } from "./data/blogCityLinks.generated";
 import { clientServiceSlugs, clientsInCity, locationCities } from './lib/localClients';
 import { CaseStudiesSection } from "./sections/CaseStudiesSection";
 import { ReelsGrid, Gallery, hasReel } from "./components/ReelCard";
-import { registerContent, CITIES, citySlug, authorByName, authorPath, BUSINESS, AGENCY_CITIES, agencyPath, AUTHORS, serviceCities, aCity } from "./seo/routes";
+import { registerContent, CITIES, citySlug, authorByName, authorPath, BUSINESS, AGENCY_CITIES, agencyPath, AUTHORS, serviceCities, aCity, LEGAL_NOTICE } from "./seo/routes";
 import { cityInfo, BARI_PROVINCE_CITIES, isBariProvince } from "./data/cities";
 import { DEFAULT_CASES, isPublishedCase, hasPublishedCase } from "./data/caseStudies";
 import { AnimatedStats, FinalCTA } from "./sections/StatsAndCTA";
@@ -1332,6 +1332,8 @@ const PageChiSiamo = () => {
               </motion.div>
             ))}
           </div>
+          {/* Dicitura legale (brief SEO 10/12, F10) */}
+          <p style={{fontSize:13,color:"var(--m)",lineHeight:1.7,maxWidth:980,marginTop:"2rem"}}>{LEGAL_NOTICE}</p>
  
           {/* Collaborators */}
           <div style={{marginTop:"3rem"}}>

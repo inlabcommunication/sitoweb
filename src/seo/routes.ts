@@ -215,6 +215,10 @@ export const AUTHORS = [
     knowsAbout: ['Comunicazione', 'Video editing', 'Fotografia', 'Content creation'],
     sameAs: ['https://www.instagram.com/ilari_3/', 'https://www.instagram.com/ilari.image/'] },
 ] as AuthorData[];
+/** Dicitura legale di Nicola (brief SEO 10/12, F10): piè di pagina, Chi siamo e llms.txt.
+ *  Le partite IVA vengono da AUTHORS, non sono scritte a mano. */
+const vatOf = (slug: string) => AUTHORS.find((a) => a.slug === slug)?.vatID || '';
+export const LEGAL_NOTICE = `InLab è un nome commerciale utilizzato da Nicola Carpignano, Social Media Manager (P. IVA ${vatOf('nicola-carpignano-social-media-manager-palagianello')}), e Ilaria Gemma, fotografa (P. IVA ${vatOf('ilaria-gemma')}), professionisti autonomi titolari di distinte partite IVA, che collaborano nella realizzazione di progetti di comunicazione e servizi creativi. Ciascun professionista opera in autonomia e risponde delle proprie prestazioni professionali.`;
 type Research = { authors: string[]; year: string; title: string; book?: string; publisher: string; pages?: string; url: string };
 type AuthorData = {
   slug: string; name: string; jobTitle: string; /** riga sotto il nome nella pagina autore (se manca: jobTitle) */ subtitle?: string; title: string; description: string; alumniOf: string;
