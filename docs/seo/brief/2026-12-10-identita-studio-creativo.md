@@ -200,3 +200,11 @@ La pagina risponde a chi cercava un'agenzia: "per te può andare bene anche un'a
 |---|---|---|---|
 | Frasi in cui InLab si definisce agenzia dentro le pagine (piè di pagina, H1, testi) | piè di pagina su 287 pagine, 101 H1 | 0, esclusi title e description | dopo il deploy |
 | Posizioni su "agenzia di comunicazione {città}" | invariate perché i title restano | nessun calo | 18/01 |
+
+### Aggiunta di Nicola (13/12): la rete di professionisti
+Oltre ai due freelance ci sono altri professionisti che collaborano ai progetti. Va detto in modo vero e generico, senza nomi né ruoli inventati.
+- **F1, definizione unica, nuova versione:**
+  > "InLab Communication è lo studio creativo con cui collaborano due liberi professionisti di Castellaneta (TA): Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa. Per i progetti più ampi lavorano con una rete di altri professionisti di fiducia. Insieme seguono social, video, foto, siti e branding per attività locali e PMI."
+- **G13, nuova versione:**
+  > "Cerchi un'agenzia di comunicazione a {città}? InLab non è un'agenzia: è uno studio creativo formato da due liberi professionisti, Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa, che per i progetti più ampi collaborano con altri professionisti di fiducia. Per molte attività è un vantaggio: parli direttamente con chi crea i tuoi contenuti, senza passaggi in più."
+- **Dicitura legale del piè di pagina:** resta il testo di Nicola, senza modifiche.
