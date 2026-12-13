@@ -211,7 +211,24 @@ export const useContent = (): SiteContent => {
 };
 
 /** authoritative = l'elenco clienti salvato è completo (non va unito ai clienti predefiniti) */
-function normalizeSiteContent(content: any, authoritative = false): SiteContent {
+// Identità (Nicola 13/12, «falla con il deploy»): i vecchi testi esatti salvati in dashboard
+// si leggono con quelli nuovi. Solo uguaglianza esatta: un testo diverso scritto da Nicola resta
+// com'è. Vale per sito, HTML statico e dashboard: al primo Salva Firestore ha già il testo nuovo.
+const IDENTITY_TEXT: Record<'tag' | 'fullLocation', [string, string]> = {
+  tag: ['Agenzia di comunicazione a Castellaneta (TA): social, video, siti e Meta Ads', 'Studio creativo a Castellaneta (TA): social, video, siti e Meta Ads'],
+  fullLocation: ['Agenzia di comunicazione — Taranto, Puglia', 'Studio creativo — Castellaneta, Puglia'],
+};
+const identityFix = (content: any) => {
+  const [oldTag, newTag] = IDENTITY_TEXT.tag;
+  const [oldLoc, newLoc] = IDENTITY_TEXT.fullLocation;
+  const out = { ...content };
+  if (String(out?.hero?.tag || '').trim() === oldTag) out.hero = { ...out.hero, tag: newTag };
+  if (String(out?.brand?.fullLocation || '').trim() === oldLoc) out.brand = { ...out.brand, fullLocation: newLoc };
+  return out;
+};
+
+function normalizeSiteContent(rawContent: any, authoritative = false): SiteContent {
+  const content = identityFix(rawContent);
   const clients = mergeClientItems(authoritative ? [] : WEBSITE_CONTENT.clients?.items || [], content?.clients?.items || []);
   // "Altri clienti": testi preparati per le schede ancora vuote (vedi OTHER_CLIENTS_PREFILL)
   const other = Array.isArray(content?.otherClients?.items)
