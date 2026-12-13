@@ -175,3 +175,28 @@ Controllare negli articoli le frasi in cui InLab si definisce "agenzia" o parla 
 | "agenzia di comunicazione castellaneta" | home 6ª, mappa 2ª | home nei primi 10, mappa nei primi 3 | 18/01 |
 | impressioni delle pagine agenzia, 28 giorni | da misurare il giorno del deploy | calo non oltre il 20% | 18/01 |
 | frasi vietate nel sito online | 287 pagine con il piè di pagina, 9 con "fondat" | 0 | subito dopo il deploy, ricontrollo io |
+
+---
+
+## PRECISAZIONE DI NICOLA (13/12): cosa si vede su Google e cosa si legge nel sito
+**Su Google, cioè title e description, "agenzia di comunicazione" va bene.** È quello che la gente cerca e serve a farci trovare.
+**Dentro il sito deve essere chiarissimo** che InLab **non è un'agenzia**, ma uno **studio creativo formato da due freelance** che collaborano.
+La pagina risponde a chi cercava un'agenzia: "per te può andare bene anche un'altra soluzione, due professionisti".
+
+### Cosa cambia rispetto a G1-G12
+- **ANNULLATI:** non si toccano.
+  - **G1:** title delle pagine agenzia, restano "Agenzia di comunicazione e marketing a {città} | InLab";
+  - **G3, G4, G5:** description;
+  - **G6:** title della home.
+  - Restano anche i title personalizzati (T2, T4).
+- **CONFERMATI, testi dentro le pagine:** G2 (H1), G7 (riga piccola della home), G8, G9, G10 (link), G11 (piè di pagina con la dicitura legale), G12 (controllo), più F1-F12.
+- **NUOVO G13, blocco di risposta a chi cerca un'agenzia** nelle pagine agenzia, subito sotto l'H1 o in apertura dell'intro, stesso stile del testo esistente:
+  > "Cerchi un'agenzia di comunicazione a {città}? InLab non è un'agenzia: è uno studio creativo formato da due liberi professionisti, Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa. Per molte attività è un vantaggio: parli direttamente con chi crea i tuoi contenuti, senza passaggi in più."
+  - È lo stesso testo su tutte le pagine, ma è breve (circa 50 parole): il testo comune resta sotto il 35% (R9).
+  - Per la pagina di Castellaneta, "{città}" diventa "Castellaneta" e si può aggiungere "con sede in Via Roma 70".
+
+### Misura
+| Cosa | Prima (13/12) | Obiettivo | Ricontrollo |
+|---|---|---|---|
+| Frasi in cui InLab si definisce agenzia dentro le pagine (piè di pagina, H1, testi) | piè di pagina su 287 pagine, 101 H1 | 0, esclusi title e description | dopo il deploy |
+| Posizioni su "agenzia di comunicazione {città}" | invariate perché i title restano | nessun calo | 18/01 |
