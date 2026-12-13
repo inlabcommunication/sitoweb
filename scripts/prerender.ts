@@ -432,7 +432,7 @@ const servicesByCity = AGENCY_CITIES.map((c) => {
 const llms = [
   `# ${org.name}`, '',
   `Ultimo aggiornamento: ${today}. Testo completo del sito: ${SITE_URL}/llms-full.txt`, '',
-  '> InLab Communication è lo studio creativo con cui collaborano due liberi professionisti di Castellaneta (TA): Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa. Insieme seguono social, video, foto, siti e branding per attività locali e PMI.', '',
+  '> InLab Communication è lo studio creativo con cui collaborano due liberi professionisti di Castellaneta (TA): Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa. Per i progetti più ampi lavorano con una rete di altri professionisti di fiducia. Insieme seguono social, video, foto, siti e branding per attività locali e PMI.', '',
   org.disambiguatingDescription, '',
   LEGAL_NOTICE, '',
   '## Servizi', '',
