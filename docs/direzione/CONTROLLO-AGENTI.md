@@ -24,3 +24,6 @@ Prova richiesta nel resoconto del lunedì: paesi e query controllate, chi compar
 
 ## Sveglia del Blog (dal 30/11)
 Le routine legate a una sessione ferma non la risvegliano: il messaggio resta in coda fino al messaggio successivo (successo il 24/11 e il 27/11). Finché Nicola non decide una soluzione stabile (routine che apre una sessione nuova a ogni uscita, con il repository collegato), **ogni martedì e venerdì il Direttore sveglia il Blog con un messaggio alla prima sveglia utile (~02:00 UTC, messaggio quotidiano dell'analista)**; se per metà mattina non c'è un report del Blog, sollecito. Stessa verifica per qualsiasi altro agente con una routine legata alla propria sessione.
+
+## Performance (aggiunto il 13/12/2026)
+- Misura una volta dopo ogni deploy che cambia aspetto o peso del sito (footer, H1, immagini, JS), sulle stesse pagine della baseline precedente; la routine settimanale resta in attesa del «sì» di Nicola. Il Direttore segnala il deploy alla Performance. Prova: report datato in docs/performance/ entro 24 ore dal deploy.
