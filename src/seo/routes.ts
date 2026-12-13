@@ -522,7 +522,7 @@ export const getSeo = (rawPath: string): Seo => {
 
   if (path === '/blog') {
     return page(path, withBrand('Blog: social, reel e siti web per attività locali'),
-      'Guide pratiche e consigli su social media, reel, siti web e advertising per aziende e attività locali, scritti dal team di InLab Communication.',
+      'Guide pratiche e consigli su social media, reel, siti web e advertising per aziende e attività locali, scritti da Nicola Carpignano e Ilaria Gemma di InLab Communication.',
       { lastmod: blogPosts.reduce((m, p) => { const d = p.updated && p.updated > p.date ? p.updated : p.date; return d > m ? d : m; }, '') || undefined,
         sitemap: { priority: 0.7, changefreq: 'weekly' }, jsonLd: [{
         '@context': 'https://schema.org', '@type': 'Blog', name: `Blog ${BRAND}`, url: abs(path), inLanguage: 'it-IT', publisher: orgRef,
