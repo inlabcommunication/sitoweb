@@ -61,3 +61,6 @@
 
 ## 13/12/2026 — «Funziona» su un punto che il titolare ha segnalato come problema
 - Il Competitor aveva concluso «la Scheda Google funziona (2° su Maps)» e io l'ho girato a Nicola come buona notizia, pur sapendo che la scheda era ferma sulla verifica (video dell'insegna) dal 3/12. **Regola:** un «funziona» di un agente su un tema che Nicola ha aperto come problema va verificato con Nicola prima di riferirlo; e un dato visto «da fuori» (mappa pubblica) non prova lo stato «da dentro» (pannello).
+
+## 13/12/2026 — Non aspettare l'OK del titolare per far lavorare gli addetti
+- Ho lasciato Performance e Blog fermi aspettando un «sì» di Nicola che lui aveva già dato più volte in generale. **Regola:** far partire/rilanciare gli addetti è già autorizzato in modo permanente; chiedo a Nicola solo ciò che solo lui può dare (merge dove il sistema lo richiede, dati sul sito/dashboard, decisioni di aspetto, soldi, sicurezza). Un addetto fermo da più di un giorno = lo rilancio io.

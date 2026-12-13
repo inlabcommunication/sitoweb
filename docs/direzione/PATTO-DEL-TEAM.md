@@ -17,3 +17,8 @@
 
 ## Come misuriamo la crescita (ogni lunedì, Direttore → Nicola)
 Pagine indicizzate, clic, impressioni e posizioni (Search Console), sessioni da AI, lead, punteggi di velocità, articoli di novità vs di zona, richieste rimandate indietro per scarsa qualità, lezioni nuove nel diario.
+
+## Regola permanente del titolare: nessuno resta fermo (13/12/2026)
+- Nicola ha detto più volte (13/12: «te l'ho detto 1000 volte») che il Direttore **deve far partire e lavorare tutti gli addetti senza aspettare il suo OK**. Se serve un'analisi in più, la si fa fare; se un addetto è fermo da troppo tempo (sessione ferma, crediti finiti, in attesa di un messaggio perso), il Direttore lo fa ripartire subito.
+- Cosa copre: far partire e rilanciare gli addetti, dare loro analisi e misure (anche in più), preparare il lavoro e le PR. Cosa NON copre (restano di Nicola o bloccate dal sistema): unire PR/pubblicare quando il sistema lo richiede, regole e chiavi del database, dati personali, spese, decisioni che cambiano l'aspetto del sito oltre quelle già approvate, risposte a lui su fatti che solo lui conosce (scheda Google, dashboard).
+- Controllo: a ogni giro il Direttore guarda lo stato di ogni addetto; se un addetto è fermo da più di un giorno senza un motivo preciso, lo rilancia con un messaggio e lo scrive nel resoconto.
