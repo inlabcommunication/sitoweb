@@ -258,10 +258,10 @@ export const organizationJsonLd = () => ({
   '@type': ['ProfessionalService', 'LocalBusiness'],
   '@id': `${SITE_URL}/#organization`,
   name: BRAND,
-  description: 'Agenzia di comunicazione con sede a Castellaneta (Taranto): gestione social, video e reel, Meta Ads, siti web, branding e automazioni AI per aziende in Puglia e non solo.',
-  // Distingue l'agenzia da realtà con nomi simili (Google e i sistemi AI le confondevano)
+  description: 'Studio creativo di comunicazione con sede a Castellaneta (Taranto): gestione social, video e reel, Meta Ads, siti web, branding e automazioni AI per aziende in Puglia e non solo.',
+  // Distingue InLab da realtà con nomi simili (Google e i sistemi AI le confondevano)
   alternateName: ['InLab Communication Castellaneta', 'InLab Castellaneta'],
-  disambiguatingDescription: 'InLab Communication è l\'agenzia di comunicazione e marketing di Castellaneta, in provincia di Taranto (Puglia), fondata da Nicola Carpignano e Ilaria Gemma. Non è collegata ad altre realtà con nomi simili, come inlab di inDrive, InLab Comunicazione di Forlì o laboratori universitari chiamati InLab.',
+  disambiguatingDescription: 'InLab Communication è il nome commerciale con cui collaborano due liberi professionisti di Castellaneta, in provincia di Taranto (Puglia): Nicola Carpignano e Ilaria Gemma. Non è collegato ad altre realtà con nomi simili, come inlab di inDrive, InLab Comunicazione di Forlì o laboratori universitari chiamati InLab.',
   founder: AUTHORS.map(personRef),
   knowsLanguage: 'it',
   url: `${SITE_URL}/`,
