@@ -209,7 +209,7 @@ export const AUTHORS = [
     sameAs: ['https://www.linkedin.com/in/nicola-carpignano/', 'https://www.instagram.com/nicocarpignano/', 'https://www.facebook.com/nico.carpignano/'] },
   { slug: 'ilaria-gemma', name: 'Ilaria Gemma', jobTitle: 'Content creator e comunicazione visiva',
     title: 'Ilaria Gemma: content creator, foto e video a Castellaneta',
-    description: 'Ilaria Gemma, content creator e co-fondatrice di InLab Communication a Castellaneta (TA): foto, video, reel e comunicazione visiva per i brand locali.',
+    description: 'Ilaria Gemma, fotografa e content creator a Castellaneta (TA), lavora con Nicola Carpignano sotto il nome InLab Communication: foto, video, reel e comunicazione visiva per i brand locali.',
     vatID: '03476860733',
     alumniOf: '',
     knowsAbout: ['Comunicazione', 'Video editing', 'Fotografia', 'Content creation'],
