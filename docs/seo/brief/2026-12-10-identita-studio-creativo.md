@@ -208,3 +208,18 @@ Oltre ai due freelance ci sono altri professionisti che collaborano ai progetti.
 - **G13, nuova versione:**
   > "Cerchi un'agenzia di comunicazione a {città}? InLab non è un'agenzia: è uno studio creativo formato da due liberi professionisti, Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa, che per i progetti più ampi collaborano con altri professionisti di fiducia. Per molte attività è un vantaggio: parli direttamente con chi crea i tuoi contenuti, senza passaggi in più."
 - **Dicitura legale del piè di pagina:** resta il testo di Nicola, senza modifiche.
+
+### DECISIONE FINALE DI NICOLA (13/12): non si toccano URL, title, H1 e link
+Per non perdere il lavoro SEO di questi mesi:
+- **Gli URL** `/agenzia-comunicazione-*` **non cambiano**. Non erano mai in discussione.
+- **ANNULLATI anche:**
+  - **G2:** H1 delle pagine agenzia, restano "Agenzia di comunicazione e marketing a {città}";
+  - **G7:** riga piccola della home, che è l'H1 della home;
+  - **G8, G9, G10:** testi dei link interni.
+- **Si applica SOLO:**
+  - **F1-F12:** definizioni e frasi con fondatori, soci, cofondatore o team, cioè testi dentro le pagine;
+  - **G11:** piè di pagina con la dicitura legale;
+  - **G13:** blocco di risposta nelle pagine agenzia, versione con la rete di professionisti;
+  - **G12:** controllo finale, ma solo sui testi e non su title, H1 e link.
+- **In sintesi:** su Google e nei titoli resta "agenzia di comunicazione"; dentro la pagina il blocco G13 e il piè di pagina spiegano che siamo uno studio creativo di due freelance con una rete di professionisti.
+- **F7 ("IL TEAM INLAB" → "CHI C'È DIETRO INLAB")** resta, perché è un titolo di sezione in Chi siamo e non un title SEO di una pagina paese. Se Nicola preferisce non toccarlo, si annulla anche questo.
