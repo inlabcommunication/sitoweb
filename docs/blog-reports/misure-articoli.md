@@ -38,6 +38,10 @@ L'elenco si aggiorna ogni martedì.
 
 - **`social-ristoranti-natale-capodanno-taranto`** (uscito il 04/12): misura tra il 18/12 e il 01/01.
 
+- **`come-sapere-se-chatgpt-conosce-la-tua-attivita`** (GEO 1, uscito l'08/12): misura tra il 22/12 e il 05/01. La SEO prevede poche impressioni, perché le ricerche su questo tema sono ancora poche.
+
+- **`contenuti-ai-obblighi-ai-act`** (aggiornato l'08/12 con la regola di Meta sull'etichetta AI): misura tra il 22/12 e il 05/01.
+
 ## Esiti
 
 Nessun esito ancora. I primi dati si chiedono alla SEO con il messaggio di martedì 01/12.

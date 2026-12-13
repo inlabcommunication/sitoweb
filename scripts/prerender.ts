@@ -329,7 +329,7 @@ for (const p of getBlogPosts()) {
 // data del deploy in cui l'impronta del contenuto (title, description, testo) è cambiata, presa
 // dal registro /lastmod-state.json del sito online. Una pagina mai vista cambiare non ha data
 // (al primo deploy nessuna: si registrano solo le impronte); una pagina nuova prende la data di oggi.
-type LastmodState = { pages: Record<string, { h: string; d?: string }> };
+type LastmodState = { pages: Record<string, { h: string; d?: string }>; rebase?: string };
 const LASTMOD_SOURCE = IS_PROD ? `${SITE_URL}/lastmod-state.json` : process.env.LASTMOD_STATE_URL || '';
 let lastmodBefore: LastmodState | null = null;
 // L2 (audit 01/12): il primo registro parte dal riferimento di IndexNow SOLO se il registro non esiste
@@ -344,7 +344,7 @@ if (LASTMOD_SOURCE) {
     if (!x.ok) throw new Error(`HTTP ${x.status}`);
     const j = await x.json() as Partial<LastmodState>;
     if (!j || !j.pages || typeof j.pages !== 'object') throw new Error('registro non valido');
-    return { pages: j.pages as LastmodState['pages'] };
+    return { pages: j.pages as LastmodState['pages'], rebase: typeof j.rebase === 'string' ? j.rebase : undefined };
   };
   let lastErr = '';
   for (let attempt = 1; attempt <= 2 && !lastmodBefore && !lastmodMissing; attempt++) {
@@ -374,7 +374,14 @@ if (LASTMOD_SOURCE && lastmodMissing) {
   } catch { /* senza riferimento: nessuna data al primo registro */ }
 }
 const lastmodToday = new Date().toISOString().slice(0, 10);
-const lastmodNext: LastmodState = { pages: {} };
+// Riallineamento una tantum (Direttore 07/12): un cambio di solo markup comune a molte pagine (CTA da
+// pulsante a link) cambia l'impronta senza cambiare il contenuto. Al primo deploy con un nome nuovo si
+// adottano le impronte nuove tenendo le date, e IndexNow non invia; dopo è innocuo. Le pagine nuove
+// prendono comunque la data. Da usare solo in un deploy senza altri cambi di contenuto.
+const LASTMOD_REBASE = 'cta-link-2026-12-07';
+const rebasing = !!lastmodBefore && lastmodBefore.rebase !== LASTMOD_REBASE;
+if (rebasing) console.log(`[prerender] lastmod: riallineamento ${LASTMOD_REBASE}: impronte nuove, date invariate`);
+const lastmodNext: LastmodState = { pages: {}, rebase: LASTMOD_REBASE };
 const pageLastmod = (p: string, canonical: string): string | undefined => {
   const h = contentHash.get(p) || '';
   const prev = lastmodBefore?.pages[canonical];
@@ -382,7 +389,7 @@ const pageLastmod = (p: string, canonical: string): string | undefined => {
   const okDate = (d?: string) => (d && /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= lastmodToday ? d : undefined);
   const d = !lastmodBefore
     ? (lastmodBaseline && lastmodBaseline[canonical] !== h ? lastmodToday : undefined)
-    : !prev ? lastmodToday : prev.h === h ? okDate(prev.d) : lastmodToday;
+    : !prev ? lastmodToday : prev.h === h || rebasing ? okDate(prev.d) : lastmodToday;
   lastmodNext.pages[canonical] = d ? { h, d } : { h };
   return d;
 };
@@ -519,6 +526,9 @@ if (IS_PROD && process.env.INDEXNOW_DISABLE !== '1') {
       const j = r.ok ? await r.json() as Partial<IndexNowState> : null;
       if (j && typeof j.sentAt === 'number' && j.pages && typeof j.pages === 'object') before = { sentAt: j.sentAt, pages: j.pages };
     } catch { /* primo invio o sito non raggiungibile: si avvisano tutte le pagine */ }
+    // riallineamento: impronta nuova dove IndexNow era in pari col registro lastmod (o la pagina non c'è, come gli
+    // articoli); le pagine in coda (impronta diversa dal registro) restano in coda e partono al prossimo invio
+    if (rebasing) before.pages = Object.fromEntries(Object.entries(before.pages).map(([u, h]) => [u, current[u] && (!lastmodBefore!.pages[u] || h === lastmodBefore!.pages[u].h) ? current[u] : h]));
     nextState = { ...before };
     const changed = Object.keys(current).filter((u) => before.pages[u] !== current[u]);
     const note = (t: string) => { nextState.esito = `${new Date().toISOString()} ${t}`; console.log(`[prerender] IndexNow: ${t}`); };

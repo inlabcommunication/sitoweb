@@ -74,6 +74,19 @@ export const gaEvent = (name: string, params: Record<string, unknown> = {}) => {
   window.gtag?.('event', name, params);
 };
 
+// Contatti e profili ufficiali di InLab (telefono 329 565 4319, email inlab…, profili «inlab.communication»)
+const INLAB_PHONE = '3295654319';
+export const isInlabLink = (href: string): boolean => {
+  const h = href.toLowerCase();
+  if (h.startsWith('tel:')) return h.replace(/\D/g, '').endsWith(INLAB_PHONE);
+  // WhatsApp: solo il numero (percorso di wa.me o parametro phone), mai il testo precompilato
+  if (/wa\.me|whatsapp\.com/.test(h)) {
+    try { const u = new URL(h); return (u.searchParams.get('phone') || u.pathname).replace(/\D/g, '').endsWith(INLAB_PHONE); } catch { return false; }
+  }
+  if (h.startsWith('mailto:')) return /^mailto:[^@?]*inlab[^@?]*@/.test(h);
+  try { return /^\/(company\/)?inlab[._-]?communication\b/.test(new URL(h).pathname); } catch { return false; }
+};
+
 let started = false;
 /** Da chiamare una volta all'avvio: carica GA se il consenso c'è già e traccia i clic sui contatti. */
 export const initGa = () => {
@@ -84,9 +97,13 @@ export const initGa = () => {
     const a = (e.target as HTMLElement)?.closest?.('a[href]') as HTMLAnchorElement | null;
     if (!a) return;
     const href = a.getAttribute('href') || '';
-    if (href.startsWith('tel:')) gaEvent('contact_click', { method: 'telefono' });
-    else if (href.startsWith('mailto:')) gaEvent('contact_click', { method: 'email' });
-    else if (/wa\.me|whatsapp\.com/.test(href)) gaEvent('contact_click', { method: 'whatsapp' });
-    else if (/instagram\.com|facebook\.com|linkedin\.com|tiktok\.com/.test(href)) gaEvent('social_click', { link_url: href });
+    const kind = href.startsWith('tel:') ? 'telefono' : href.startsWith('mailto:') ? 'email'
+      : /wa\.me|whatsapp\.com/.test(href) ? 'whatsapp' : /instagram\.com|facebook\.com|linkedin\.com|tiktok\.com/.test(href) ? 'social' : '';
+    if (!kind) return;
+    // Solo i contatti e i profili di InLab contano come contatto (d1, analisi del 07/12): telefono, email,
+    // WhatsApp e social dei clienti nelle loro schede, o dei profili personali, vanno in un evento a parte.
+    if (!isInlabLink(href)) gaEvent('client_link_click', { method: kind, link_url: href.slice(0, 200) });
+    else if (kind === 'social') gaEvent('social_click', { link_url: href });
+    else gaEvent('contact_click', { method: kind });
   }, { capture: true });
 };

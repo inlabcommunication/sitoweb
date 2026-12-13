@@ -3,6 +3,7 @@ import { motion, useInView } from 'motion/react';
 import { ArrowRight } from 'lucide-react';
 import { useAgencyStats } from '../data/stats';
 import { useContent } from '../lib/content';
+import { linkClick } from '../lib/router';
 
 interface CounterProps {
   to: number;
@@ -109,9 +110,11 @@ export const AnimatedStats: React.FC = () => {
 
 interface FinalCTAProps {
   onClick: () => void;
+  /** Se presente il pulsante diventa un link <a href> (usato da /clienti; la home resta un <button>). */
+  href?: string;
 }
 
-export const FinalCTA: React.FC<FinalCTAProps> = ({ onClick }) => {
+export const FinalCTA: React.FC<FinalCTAProps> = ({ onClick, href }) => {
   const cta = ((useContent() as any).cta?.home) || {};
   return (
     <section style={{ padding: '8rem 2rem', position: 'relative', overflow: 'hidden', background: 'linear-gradient(180deg, var(--bg) 0%, #241e30 40%, #3a2d56 100%)' }}>
@@ -157,13 +160,24 @@ export const FinalCTA: React.FC<FinalCTAProps> = ({ onClick }) => {
             {cta.subtitle || 'Partiamo da una chiacchierata. Ti aiutiamo a capire quali contenuti, canali e strategie possono valorizzare davvero la tua comunicazione.'}
           </p>
           <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-            <button
-              className="btn btn-p"
-              onClick={onClick}
-              style={{ fontSize: 13, padding: '18px 38px', background: 'var(--a)', color: '#000' }}
-            >
-              {cta.btn1 || 'Parla con InLab'} <ArrowRight size={15} />
-            </button>
+            {href ? (
+              <a
+                href={href}
+                className="btn btn-p"
+                onClick={linkClick(onClick)}
+                style={{ fontSize: 13, padding: '18px 38px', background: 'var(--a)', color: '#000' }}
+              >
+                {cta.btn1 || 'Parla con InLab'} <ArrowRight size={15} />
+              </a>
+            ) : (
+              <button
+                className="btn btn-p"
+                onClick={onClick}
+                style={{ fontSize: 13, padding: '18px 38px', background: 'var(--a)', color: '#000' }}
+              >
+                {cta.btn1 || 'Parla con InLab'} <ArrowRight size={15} />
+              </button>
+            )}
           </div>
         </motion.div>
       </div>

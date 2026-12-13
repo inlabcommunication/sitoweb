@@ -22,6 +22,7 @@ Questi blocchi sono uguali o quasi su molte pagine. Sono segnati nel codice con 
 - «Dal blog: idee per le attività di …» nelle pagine città;
 - i link alle altre città («Agenzia anche in queste città», «Operiamo anche nei paesi vicini»);
 - «Continua a leggere» in fondo agli articoli.
+- le call to action uguali su tante pagine: «Parliamone» / «Richiedi un preventivo» in fondo a schede cliente, servizi e città, e «Iniziamo insieme» in fondo ai casi studio (dal 07/12).
 
 Quindi:
 - un articolo nuovo non cambia la data delle pagine città, anche se compare nel loro blocco «Dal blog»;
@@ -41,3 +42,14 @@ Un blocco che ripete contenuti di altre pagine (elenchi di articoli, città, cas
 IndexNow usa la stessa impronta: avvisa Bing e gli altri motori solo delle pagine il cui contenuto principale è cambiato. Un articolo nuovo fa segnalare l'articolo, `/blog` e la pagina dell'autore, non le 262 pagine del sito.
 
 Al primo deploy con questa regola le impronte salvate (quelle complete di prima) non coincidono, quindi parte un invio completo una volta sola. Resta comunque il limite di un invio ogni 24 ore.
+
+## Riallineamento una tantum (Direttore 07/12)
+Un cambio di solo markup comune a molte pagine (per esempio le call to action passate da pulsante a link) cambia l'impronta di tutte quelle pagine senza cambiarne il contenuto.
+- `LASTMOD_REBASE` in `scripts/prerender.ts` è un nome; il registro salva l'ultimo nome usato (`rebase`).
+- Al primo deploy con un nome nuovo:
+  - le pagine prendono l'impronta nuova e **tengono la data** che avevano;
+  - le pagine nuove prendono la data di oggi;
+  - IndexNow adotta le impronte nuove **senza inviare**, e le pagine che erano già in coda restano in coda.
+- Dai deploy successivi non fa niente: il nome coincide.
+- Primo uso: `cta-link-2026-12-07`, con la PR #153. Prova con il registro e lo stato IndexNow di produzione: 284 URL, lastmod identici su tutte le pagine, in coda solo le 2 pagine che lo erano già.
+- **Regola:** si cambia il nome solo in un deploy senza altri cambi di contenuto, perché un cambio vero in quello stesso deploy non prenderebbe la data. Va deciso con il Direttore.
