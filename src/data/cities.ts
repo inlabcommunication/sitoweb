@@ -117,7 +117,7 @@ export const CITY_INFO: CityInfo[] = [
     // T2 (brief SEO 30/11): niente indirizzo nel title (sede cambiata il 30/11); l'indirizzo resta nel testo e nei dati strutturati
     title: "Agenzia di comunicazione a Castellaneta (TA) | InLab Communication",
     description: "Agenzia di comunicazione a Castellaneta, in Via Roma 70: video, social e sponsorizzate per il paese e la Marina. Preventivo gratuito.",
-    intro: "Siamo a Castellaneta, in Via Roma 70: per le attività del paese siamo l'agenzia sotto casa. Seguiamo social, video, sponsorizzate, siti e branding, e ci vediamo di persona quando serve, in sede o direttamente da te.",
+    intro: "Siamo a Castellaneta, in Via Roma 70: per le attività del paese siamo lo studio creativo sotto casa. Seguiamo social, video, sponsorizzate, siti e branding, e ci vediamo di persona quando serve, in sede o direttamente da te.",
     focus: {
       titolo: "Il video che fa vendere: due esempi da Castellaneta",
       testo: "Un video breve spiega in pochi secondi quello che una foto non riesce a dire. Per lo Studio Ventimiglia Solution giriamo video di presentazione degli immobili in vendita: chi guarda capisce spazi, luce e posizione prima ancora di chiamare. Per l'Ottica Occhi Blu abbiamo scelto video promozionali simpatici, che rendono semplice e leggera la scelta di un paio di occhiali. Settori diversi, lo stesso obiettivo: far capire subito perché scegliere te.",
