@@ -407,7 +407,7 @@ export const getSeo = (rawPath: string): Seo => {
   }
   if (path === '/chi-siamo') {
     return page(path, 'Chi siamo: Nicola Carpignano e Ilaria Gemma | InLab',
-      'Nicola Carpignano e Ilaria Gemma, i fondatori di InLab Communication: comunicazione, social media, foto e video per le attività di Castellaneta (TA).',
+      'Nicola Carpignano e Ilaria Gemma, due liberi professionisti che lavorano insieme come InLab Communication: comunicazione, social media, foto e video per le attività di Castellaneta (TA).',
       { sitemap: { priority: 0.7, changefreq: 'monthly' }, jsonLd: AUTHORS.map(personJsonLd) }, [['Chi siamo', '/chi-siamo']]);
   }
   const author = AUTHORS.find((a) => path === authorPath(a.slug));
