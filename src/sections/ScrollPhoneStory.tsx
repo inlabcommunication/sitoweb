@@ -85,7 +85,7 @@ const ScreenSocial: React.FC<{ stats: { display: string; short: string }[] }> = 
       </div>
     </div>
     <div className="sps-ig-name">inlab.communication</div>
-    <div className="sps-ig-bio">Agenzia di comunicazione · Castellaneta (TA)</div>
+    <div className="sps-ig-bio">Studio creativo di comunicazione · Castellaneta (TA)</div>
     <div className="sps-ig-grid">
       {FEED.map((src) => <img key={src} src={src} alt="" width={240} height={300} loading="lazy" decoding="async" />)}
     </div>
