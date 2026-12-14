@@ -39,7 +39,7 @@ import { BLOG_CITY_LINKS, BLOG_TITLES } from "./data/blogCityLinks.generated";
 import { clientServiceSlugs, clientsInCity, locationCities } from './lib/localClients';
 import { CaseStudiesSection } from "./sections/CaseStudiesSection";
 import { ReelsGrid, Gallery, hasReel } from "./components/ReelCard";
-import { registerContent, CITIES, citySlug, authorByName, authorPath, BUSINESS, AGENCY_CITIES, agencyPath, AUTHORS, serviceCities, aCity } from "./seo/routes";
+import { registerContent, CITIES, citySlug, authorByName, authorPath, BUSINESS, AGENCY_CITIES, agencyPath, AUTHORS, serviceCities, aCity, LEGAL_NOTICE } from "./seo/routes";
 import { cityInfo, BARI_PROVINCE_CITIES, isBariProvince } from "./data/cities";
 import { DEFAULT_CASES, isPublishedCase, hasPublishedCase } from "./data/caseStudies";
 import { AnimatedStats, FinalCTA } from "./sections/StatsAndCTA";
@@ -321,7 +321,7 @@ const Footer = () => {
               </div>
               <span style={{fontFamily:"var(--fd)",fontSize:19,letterSpacing:".15em"}}>INLAB</span>
             </div>
-            <p style={{fontSize:13,color:"var(--m)",lineHeight:1.7,maxWidth:260}}>Agenzia di comunicazione con sede a Castellaneta (TA). Strategia, creatività e tecnologia per far crescere il tuo brand.</p>
+            <p style={{fontSize:13,color:"var(--m)",lineHeight:1.7,maxWidth:260}}>Studio creativo di comunicazione con sede a Castellaneta (TA). Strategia, creatività e tecnologia per far crescere il tuo brand.</p>
             {/* Indirizzo fisso da BUSINESS (stesso valore del JSON-LD), non dalla dashboard */}
             <a href={BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"flex",alignItems:"center",gap:6,marginTop:"0.5rem",minHeight:44,fontSize:12,color:"var(--m)",width:"fit-content"}}>
               <MapPin size={12}/> {BUSINESS.street}, {BUSINESS.city} (TA)
@@ -353,7 +353,7 @@ const Footer = () => {
         </div>
         <div style={{borderTop:".5px solid var(--b)",paddingTop:"1.5rem",display:"flex",justifyContent:"space-between",alignItems:"center",flexWrap:"wrap",gap:"1rem"}}>
           <p style={{fontSize:12,color:"var(--m)",letterSpacing:".08em",display:"flex",gap:"1rem",flexWrap:"wrap",alignItems:"center"}}>
-            <span>© {new Date().getFullYear()} InLab Communication di Nicola Carpignano (P.IVA 03411970738) e Ilaria Gemma (P.IVA 03476860733) — Agenzia di comunicazione — Castellaneta (TA), 74011</span>
+            <span>© {new Date().getFullYear()} InLab Communication — Studio creativo di comunicazione — Castellaneta (TA), 74011</span>
             <Link to="/privacy" className="foot-link" style={{color:"var(--m)"}}>Privacy e cookie</Link>
             {GA_ID && <button onClick={()=>reopenConsent()} className="foot-link" style={{background:"none",border:"none",color:"var(--m)",fontSize:12,letterSpacing:".08em",cursor:"pointer",padding:0,fontFamily:"inherit"}}>Preferenze cookie</button>}
           </p>
@@ -369,6 +369,8 @@ const Footer = () => {
               >{s.label}</a>
             ))}
           </div>
+          {/* Dicitura legale (brief SEO 10/12, F10/F11): ultima riga, a tutta larghezza */}
+          <p style={{flexBasis:"100%",order:3,fontSize:11,color:"var(--m)",lineHeight:1.6,maxWidth:980}}>{LEGAL_NOTICE}</p>
         </div>
       </div>
     </footer>
@@ -392,9 +394,9 @@ const Marquee = ({items}) => {
 };
  
 // Hero delle pagine interne: visibile subito, senza dissolvenza (è l'elemento principale della pagina)
-// Frase di definizione dell'agenzia in "Chi siamo" (brief SEO 02/10): subito dopo
+// Frase di definizione di InLab in "Chi siamo" (brief SEO 02/10, testo del 10/12): subito dopo
 // "InLab nasce…", anche se il testo è stato cambiato in dashboard.
-const AGENCY_DEFINITION = "InLab Communication è un'agenzia di comunicazione e digital marketing con sede a Castellaneta, in provincia di Taranto, fondata da Nicola Carpignano e Ilaria Gemma.";
+const AGENCY_DEFINITION = "InLab Communication è lo studio creativo con cui collaborano due liberi professionisti di Castellaneta (TA): Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa. Per i progetti più ampi lavorano con una rete di altri professionisti di fiducia. Insieme seguono social, video, foto, siti e branding per attività locali e PMI.";
 const withDefinition = (text?: string) => {
   const t = String(text || "").trim();
   if (t.includes(AGENCY_DEFINITION)) return t;
@@ -1301,7 +1303,7 @@ const PageChiSiamo = () => {
       <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
         <div style={{maxWidth:1280,margin:"0 auto"}}>
           <p className="section-label">Le persone dietro InLab</p>
-          <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(3rem,6vw,6rem)",lineHeight:.9,marginBottom:"4rem"}}>IL TEAM<br/><span className="stroke">INLAB</span></h2>
+          <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(3rem,6vw,6rem)",lineHeight:.9,marginBottom:"4rem"}}>CHI C'È<br/><span className="stroke">DIETRO INLAB</span></h2>
           <div style={{display:"grid",gridTemplateColumns:"repeat(2,1fr)",gap:"2rem",maxWidth:980}} className="grid-1-mob">
             {team.map((p: any,i: number)=>(
               <motion.div key={i} className="card" initial={{opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.1}}
@@ -1332,6 +1334,8 @@ const PageChiSiamo = () => {
               </motion.div>
             ))}
           </div>
+          {/* Dicitura legale (brief SEO 10/12, F10) */}
+          <p style={{fontSize:13,color:"var(--m)",lineHeight:1.7,maxWidth:980,marginTop:"2rem"}}>{LEGAL_NOTICE}</p>
  
           {/* Collaborators */}
           <div style={{marginTop:"3rem"}}>
@@ -1583,6 +1587,10 @@ const PageAgenziaCitta = ({city}: {city: string}) => {
           <h1 style={{fontFamily:"var(--fd)",fontSize:"clamp(3rem,8vw,7.5rem)",lineHeight:.9,marginBottom:"2rem",textTransform:"uppercase",fontWeight:400}}>
             {h1At>0 ? info!.h1!.slice(0,h1At).trim() : "Agenzia di comunicazione e marketing"}<br/><span style={{WebkitTextStroke:"1px var(--t)",color:"transparent"}}>{h1At>0 ? info!.h1!.slice(h1At) : aCity(city)}</span>
           </h1>
+          {/* G13 (brief SEO, decisione di Nicola 13/12): risposta a chi cerca un'agenzia, stesso stile dell'apertura */}
+          <p style={{maxWidth:620,fontSize:17,lineHeight:1.75,color:"var(--m)",marginBottom:"1.2rem",fontWeight:300}}>
+            {`Cerchi un'agenzia di comunicazione ${aCity(city)}? InLab non è un'agenzia: è uno studio creativo ${isHome ? "con sede in Via Roma 70, " : ""}formato da due liberi professionisti, Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa, che per i progetti più ampi collaborano con altri professionisti di fiducia. Per molte attività è un vantaggio: parli direttamente con chi crea i tuoi contenuti, senza passaggi in più.`}
+          </p>
           <p style={{maxWidth:620,fontSize:17,lineHeight:1.75,color:"var(--m)",marginBottom:"2.5rem",fontWeight:300}}>
             {info?.intro ? <IntroText text={info.intro} link={info.introLink}/> : isHome
               ? "InLab Communication ha sede a Castellaneta: seguiamo social, video, campagne, siti web e branding per le attività del paese e di Castellaneta Marina, con strategia su misura, lavoro fatto da noi e risultati che misuriamo insieme."
