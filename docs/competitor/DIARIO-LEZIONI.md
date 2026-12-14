@@ -44,6 +44,12 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
 - **Errore: ho scritto "la scheda Google funziona" senza averla vista.** Il dato era una riga di SerpApi (nome, stelle, recensioni). Nicola dice che la sua scheda risulta bloccata.
   - **Regola:** un dato di un collega lo riporto come "secondo SerpApi della SEO", non come conclusione mia. Per la scheda Google la conferma è solo di Nicola, dal suo pannello.
 
+## 14/12/2026
+
+- **Il motore blocca sempre le stesse ricerche:** Tricase, Giovinazzo e Rutigliano sono vuote per tre settimane di fila. Sono la 5ª-7ª ricerca consecutiva del giro.
+  - **Regola:** le ricerche bloccate vanno all'inizio del giro.
+- **Primo segnale del test sul title:** Irsina 2° su DuckDuckGo con "Social media manager a Irsina". È solo un indizio: la conferma deve arrivare da Google.
+
 ## Esiti da rimisurare
 
 | Data proposta | Opportunità | Obiettivo misurabile | Quando rimisurare | Esito |
@@ -51,7 +57,7 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
 | 03/10 | Pagina /dove-lavoriamo con la mappa dei clienti | Pagina indicizzata; compare nei risultati per "agenzia comunicazione provincia di Taranto" | 2-4 settimane dopo la pubblicazione | 30/11: online e nella sitemap; ricerca rimasta vuota per il limite, rimisura il 07/12 |
 | 01/10 | Scheda Google Business Profile | InLab compare nel riquadro con la mappa per "agenzia di comunicazione Castellaneta" | dopo lo sblocco (verifica video) | **IN PARTE** (SEO, SerpApi google_maps 13/12): la scheda visibile su Maps è di Nicola (stesso telefono e sito), 5★ con 10 recensioni, ma senza indirizzo, coerente con la verifica non riuscita dopo il trasloco (pannello bloccato). Possibile causa segnalata dalla SEO: il nome "Inlab Communication \| Comunicazione e Marketing" non rispetta le linee guida di Google. Da rimisurare dopo lo sblocco |
 | 30/11 | Title delle pagine gestione social con "social media manager" (5 paesi del lotto 8) | Nei primi 10 in almeno 4 su 5 (partenza: 2 su 9) | 21-28/12 | Applicato dalla SEO il 30/11. Test: Tricase, Giovinazzo, Rutigliano, Maruggio, Irsina. Controllo: San Marzano, Oria, Bisceglie, Rotondella. Al 07/12 Google non ha ancora riletto le pagine: prima di rimisurare chiedere alla SEO se sono state riscansionate |
-| 30/11 | Santa Maria di Leuca: controllo dell'indicizzazione | Nei primi 10 per "agenzia di comunicazione Santa Maria di Leuca" | 14/12 | 07/12 (SEO): pagina agenzia indicizzata, gestione social non ancora |
-| 30/11 | San Marzano e Maruggio | Nei primi 3 per "agenzia di comunicazione {paese}" | Maruggio 14/12, San Marzano 28/12 | 07/12 (SEO): Maruggio indicizzata ma non nei primi 13 su Google (SerpApi, 06/12); San Marzano non ancora nota a Google |
+| 30/11 | Santa Maria di Leuca: controllo dell'indicizzazione | Nei primi 10 per "agenzia di comunicazione Santa Maria di Leuca" | 14/12 | 07/12 (SEO): pagina agenzia indicizzata, gestione social non ancora; 14/12 DuckDuckGo: ancora assente → da riprovare il 28/12 con SerpApi |
+| 30/11 | San Marzano e Maruggio | Nei primi 3 per "agenzia di comunicazione {paese}" | Maruggio 14/12, San Marzano 28/12 | 07/12 (SEO): Maruggio indicizzata ma non nei primi 13 su Google (SerpApi, 06/12); San Marzano non ancora nota a Google; 14/12 Maruggio non misurata su Google → da riprovare il 28/12 con SerpApi |
 | 07/12 | Pagina giusta per "agenzia di comunicazione castellaneta" | Su Google (SerpApi 07/12) esce già la home, 6ª. Obiettivo della SEO: una pagina nei primi 5 e restare nei primi 3 della mappa | 18/01 | da misurare |
 | 07/12 | Test T4 della SEO: title personalizzato su 6 pagine agenzia (Acquaviva, Cisternino, Trani, Polignano, Gioia del Colle, Altamura) | Da definire alla pubblicazione (SEO) | 18/01 | da rimisurare anche su DuckDuckGo |
