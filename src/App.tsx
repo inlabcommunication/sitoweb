@@ -468,7 +468,7 @@ const DoveLavoriamo = ({slug}: {slug: string}) => (
 
 // Link ai contatti dalle pagine gestione social: il modulo preseleziona il servizio (brief SEO 12/11, GS-2)
 const CONTACT_GS = "/contatti?servizio=gestione-social";
-const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progetto senza impegno.",btn="Richiedi un preventivo",to="/contatti"}) => {
+const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progetto senza impegno.",btn="Richiedi un preventivo",to="/contatti",cta="service_cta"}) => {
   const {go}=useRouter();
   return (
     <section data-lastmod="ignore" style={{padding:"6rem 2rem"}}>
@@ -478,7 +478,7 @@ const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progett
           <div style={{position:"relative",zIndex:1}}>
             <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2.5rem,5vw,5rem)",lineHeight:.9,marginBottom:"1rem"}}>{title}</h2>
             <p style={{fontSize:16,color:"var(--m)",marginBottom:"2rem"}}>{sub}</p>
-            <a href={to} className="btn btn-p" style={{fontSize:13,padding:"16px 36px"}} onClick={linkClick(()=>go(to))}>{btn} <ArrowRight size={15}/></a>
+            <a href={to} className="btn btn-p" style={{fontSize:13,padding:"16px 36px"}} onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta}); linkClick(()=>go(to))(e);}}>{btn} <ArrowRight size={15}/></a>
           </div>
         </div>
       </div>
