@@ -1976,7 +1976,7 @@ const PageCittaSEO = ({city, service}) => {
                 servizio (analisi SEO 08/11, R1: meno testo comune tra le pagine città) */}
             <p style={{fontSize:14,color:"var(--m)",lineHeight:1.75,marginTop:"1.5rem",paddingTop:"1.2rem",borderTop:".5px solid var(--b)"}}>
               {cityName===BUSINESS.city
-                ? "Abbiamo sede a Castellaneta: ci vediamo in agenzia o da te per riprese e incontri, e parli direttamente con Nicola e Ilaria."
+                ? "Abbiamo sede a Castellaneta: ci vediamo in studio o da te per riprese e incontri, e parli direttamente con Nicola e Ilaria."
                 : `Lavoriamo da Castellaneta, veniamo ${aCity(cityName)} per riprese e incontri e parli direttamente con Nicola e Ilaria.`}{" "}
               Come funziona il servizio, passo per passo: <Link to={"/"+svc.slug} className="foot-link" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>{svc.label}</Link>.
             </p>

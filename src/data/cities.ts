@@ -124,7 +124,7 @@ export const CITY_INFO: CityInfo[] = [
     },
     altreFaq: [
       { q: "Quanto costa fare un video per la mia attività a Castellaneta?", a: "Dipende da durata, riprese e quante versioni servono per i social. Dopo un primo incontro in sede ti facciamo un preventivo chiaro e gratuito." },
-      { q: "Posso venire in agenzia?", a: "Sì: siamo in Via Roma 70 a Castellaneta. Scrivici o chiamaci per fissare un incontro." },
+      { q: "Posso venire in studio?", a: "Sì: siamo in Via Roma 70 a Castellaneta. Scrivici o chiamaci per fissare un incontro." },
     ],
     servizi: {
       'video': "Video brevi che spiegano e fanno scegliere: presentazioni degli immobili per lo Studio Ventimiglia, video simpatici per l'Ottica Occhi Blu. Li giriamo a Castellaneta, a due passi dalla nostra sede.",
