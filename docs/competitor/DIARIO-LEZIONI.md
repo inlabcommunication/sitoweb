@@ -49,6 +49,7 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
 - **Il motore blocca sempre le stesse ricerche:** Tricase, Giovinazzo e Rutigliano sono vuote per tre settimane di fila. Sono la 5ª-7ª ricerca consecutiva del giro.
   - **Regola:** le ricerche bloccate vanno all'inizio del giro.
 - **Primo segnale del test sul title:** Irsina 2° su DuckDuckGo con "Social media manager a Irsina". È solo un indizio: la conferma deve arrivare da Google.
+- **Schede Google (dati SEO 13/12):** a Castellaneta risponde alle recensioni solo Forte & Chiaro (4/4); InLab 0/10, uè 0/10, Vyon 0/6. Quando il riassunto di un collega ("tutti rispondono") e il suo file non coincidono, vale il file.
 
 ## Esiti da rimisurare
 
@@ -61,3 +62,4 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
 | 30/11 | San Marzano e Maruggio | Nei primi 3 per "agenzia di comunicazione {paese}" | Maruggio 14/12, San Marzano 28/12 | 07/12 (SEO): Maruggio indicizzata ma non nei primi 13 su Google (SerpApi, 06/12); San Marzano non ancora nota a Google; 14/12 Maruggio non misurata su Google → da riprovare il 28/12 con SerpApi |
 | 07/12 | Pagina giusta per "agenzia di comunicazione castellaneta" | Su Google (SerpApi 07/12) esce già la home, 6ª. Obiettivo della SEO: una pagina nei primi 5 e restare nei primi 3 della mappa | 18/01 | da misurare |
 | 07/12 | Test T4 della SEO: title personalizzato su 6 pagine agenzia (Acquaviva, Cisternino, Trani, Polignano, Gioia del Colle, Altamura) | Da definire alla pubblicazione (SEO) | 18/01 | da rimisurare anche su DuckDuckGo |
+| 14/12 | Risposte alle recensioni Google | InLab da 0 a 10 risposte su 10 (pari a Forte & Chiaro) | 21/12 | da misurare (SerpApi della SEO) |
