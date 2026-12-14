@@ -36,3 +36,4 @@ Lo rileggo ogni lunedì, prima dell'analisi settimanale. Ogni voce indica: cosa 
 | Data | Riletto | Lezione nuova della settimana |
 |---|---|---|
 | 24/11/2026 | sì (prima stesura) | il messaggio commerciale di Nicola (tempi dei risultati) viene prima delle formule di prudenza |
+| 14/12/2026 | sì | nei messaggi riassumo dalla tabella, non a memoria: avevo scritto "i concorrenti rispondono tutti", la tabella diceva solo Forte & Chiaro (corretto dal Competitor) |

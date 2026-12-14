@@ -4,6 +4,8 @@ Richiesto dal Direttore il 14/12. Dati: SerpApi `google_maps_reviews` sulla sche
 
 **Situazione:** 10 recensioni, tutte da 5 stelle, tutte di circa 2 mesi fa, **nessuna con risposta**. 3 sono solo stelle, senza testo.
 
+Tra i concorrenti di Castellaneta risponde solo **Forte & Chiaro** (4 su 4); Uè Studio 0 su 10, Vyon 0 su 6. Rispondendo a tutte e 10, InLab pareggia Forte & Chiaro e supera gli altri. (Correzione del 14/12: nei messaggi avevo scritto per errore "i concorrenti rispondono tutti"; segnalato dal Competitor.)
+
 **Misura prima:** 10 recensioni, 0 risposte, ultima di 2 mesi fa. **Obiettivo:** 10/10 risposte entro il 21/12 e 20 recensioni entro il 18/01. **Ricontrollo:** 21/12 e 18/01.
 
 ## A. Cosa può fare Nicola subito (da telefono o computer)
