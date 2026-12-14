@@ -108,7 +108,7 @@ export const CITY_INFO: CityInfo[] = [
     // brief SEO 03/11: la sede al posto del blocco Marina, che ha la sua pagina (resta una riga con il link)
     sezione: {
       titolo: 'La nostra sede a Castellaneta',
-      testo: "Siamo in Via Roma 70, a Castellaneta. Qui incontriamo i clienti, prepariamo le strategie e partiamo per le riprese. Per un'attività del paese vuol dire avere l'agenzia a pochi passi: si passa in studio, si gira in negozio la mattina stessa, si guarda insieme il lavoro.",
+      testo: "Siamo in Via Roma 70, a Castellaneta. Qui incontriamo i clienti, prepariamo le strategie e partiamo per le riprese. Per un'attività del paese vuol dire avere lo studio a pochi passi: si passa in studio, si gira in negozio la mattina stessa, si guarda insieme il lavoro.",
       link: { testo: 'Indicazioni su Google Maps', href: 'https://www.google.com/maps/search/?api=1&query=InLab+Communication+Via+Roma+70+Castellaneta' },
       nota: { testo: "Per lidi, ristoranti e strutture della costa c'è la pagina dedicata: Agenzia di comunicazione a Castellaneta Marina.", link: { testo: 'Agenzia di comunicazione a Castellaneta Marina', href: '/agenzia-comunicazione-castellaneta-marina' } },
     },
