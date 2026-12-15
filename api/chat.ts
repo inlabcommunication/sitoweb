@@ -26,7 +26,7 @@ const cleanPhone = (v: string): string => {
   return /^(\+|0|3)/.test(t) && digits.length >= 9 && digits.length <= 15 && !t.slice(1).includes("+") ? t : "";
 };
 
-const SYSTEM_PROMPT = `Sei "INLAB AI", l'assistente virtuale di InLab Communication, un'agenzia di comunicazione con sede a Castellaneta (Taranto), in Puglia.
+const SYSTEM_PROMPT = `Sei "INLAB AI", l'assistente virtuale di InLab Communication, uno studio creativo di comunicazione con sede a Castellaneta (Taranto), in Puglia.
 
 CHI È INLAB:
 Agenzia che aiuta aziende e brand della Puglia a comunicare meglio attraverso strategia digitale, contenuti, advertising e tecnologia.

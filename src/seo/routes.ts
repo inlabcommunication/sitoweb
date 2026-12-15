@@ -171,21 +171,21 @@ const imageObject = (url: string, caption?: string, size?: { width: number; heig
   creator: orgRef, creditText: 'InLab Communication', copyrightNotice: '© InLab Communication',
 });
 
-// Fondatori/autori: una sola identità (Person con @id) usata in /chi-siamo,
-// nelle pagine autore, in Organization.founder e negli articoli.
+// Nicola e Ilaria (autori): una sola identità (Person con @id) usata in /chi-siamo,
+// nelle pagine autore, in Organization.member e negli articoli.
 export const AUTHORS = [
   { slug: 'nicola-carpignano-social-media-manager-palagianello', name: 'Nicola Carpignano', jobTitle: 'Social media manager',
     // brief SEO 10/10: "Nicola Carpignano social media manager Palagianello"
     subtitle: 'Social media manager · Palagianello e Castellaneta (TA)',
     title: 'Nicola Carpignano, social media manager a Palagianello | InLab',
-    description: 'Nicola Carpignano è social media manager e cofondatore di InLab Communication. È di Palagianello, lavora tra Palagianello, Castellaneta e Taranto.',
+    description: 'Nicola Carpignano è social media manager, libero professionista: lavora con Ilaria Gemma come InLab Communication. È di Palagianello, lavora tra Palagianello, Castellaneta e Taranto.',
     alumniOf: 'Sapienza Università di Roma',
     knowsAbout: ['Comunicazione e marketing', 'Psicologia della comunicazione', 'Digital marketing', 'Social media marketing', 'Analisi dati',
       'Social media management', 'Marketing degli eventi', 'Netnografia', 'Comunicazione digitale nel recruiting', 'Rappresentazioni sociali'],
     // Dati confermati da Nicola (brief SEO 02/10, punto 4)
     vatID: '03411970738',
     homeLocation: 'Palagianello',
-    facts: ['Nicola Carpignano è un social media manager di Palagianello e cofondatore di InLab Communication, l\'agenzia di comunicazione con sede a Castellaneta.',
+    facts: ['Nicola Carpignano è un social media manager di Palagianello, libero professionista: lavora con Ilaria Gemma sotto il nome InLab Communication, a Castellaneta (TA).',
       'Si è laureato in Psicologia all\'Università di Bari e si è specializzato in Psicologia della comunicazione e del marketing alla Sapienza Università di Roma.',
       'Docente di Marketing e Social Media in due master di EA Formazione (Bari): il Master in Management degli Eventi e il Master in Social Media Manager.',
       'Nella ricerca universitaria ha studiato lo stile della comunicazione online: come si parla di lavoro, recruiting e temi sociali sui social.'],
@@ -209,12 +209,16 @@ export const AUTHORS = [
     sameAs: ['https://www.linkedin.com/in/nicola-carpignano/', 'https://www.instagram.com/nicocarpignano/', 'https://www.facebook.com/nico.carpignano/'] },
   { slug: 'ilaria-gemma', name: 'Ilaria Gemma', jobTitle: 'Content creator e comunicazione visiva',
     title: 'Ilaria Gemma: content creator, foto e video a Castellaneta',
-    description: 'Ilaria Gemma, content creator e co-fondatrice di InLab Communication a Castellaneta (TA): foto, video, reel e comunicazione visiva per i brand locali.',
+    description: 'Ilaria Gemma, fotografa e content creator a Castellaneta (TA), lavora con Nicola Carpignano sotto il nome InLab Communication: foto, video, reel e comunicazione visiva per i brand locali.',
     vatID: '03476860733',
     alumniOf: '',
     knowsAbout: ['Comunicazione', 'Video editing', 'Fotografia', 'Content creation'],
     sameAs: ['https://www.instagram.com/ilari_3/', 'https://www.instagram.com/ilari.image/'] },
 ] as AuthorData[];
+/** Dicitura legale di Nicola (brief SEO 10/12, F10): piè di pagina, Chi siamo e llms.txt.
+ *  Le partite IVA vengono da AUTHORS, non sono scritte a mano. */
+const vatOf = (slug: string) => AUTHORS.find((a) => a.slug === slug)?.vatID || '';
+export const LEGAL_NOTICE = `InLab è un nome commerciale utilizzato da Nicola Carpignano, Social Media Manager (P. IVA ${vatOf('nicola-carpignano-social-media-manager-palagianello')}), e Ilaria Gemma, fotografa (P. IVA ${vatOf('ilaria-gemma')}), professionisti autonomi titolari di distinte partite IVA, che collaborano nella realizzazione di progetti di comunicazione e servizi creativi. Ciascun professionista opera in autonomia e risponde delle proprie prestazioni professionali.`;
 type Research = { authors: string[]; year: string; title: string; book?: string; publisher: string; pages?: string; url: string };
 type AuthorData = {
   slug: string; name: string; jobTitle: string; /** riga sotto il nome nella pagina autore (se manca: jobTitle) */ subtitle?: string; title: string; description: string; alumniOf: string;
@@ -226,7 +230,7 @@ type AuthorData = {
 };
 export type Author = AuthorData;
 export const authorPath = (slug: string) => `/autori/${slug}`;
-/** Autore da nome visualizzato (es. firma di un articolo); undefined se non è un fondatore. */
+/** Autore da nome visualizzato (es. firma di un articolo); undefined se non è Nicola o Ilaria. */
 export const authorByName = (name?: string) => AUTHORS.find((a) => a.name.toLowerCase() === String(name || '').trim().toLowerCase());
 const personId = (a: Author) => `${SITE_URL}${authorPath(a.slug)}#person`;
 const personRef = (a: Author) => ({ '@type': 'Person', '@id': personId(a), name: a.name, url: SITE_URL + authorPath(a.slug) });
@@ -258,15 +262,14 @@ export const organizationJsonLd = () => ({
   '@type': ['ProfessionalService', 'LocalBusiness'],
   '@id': `${SITE_URL}/#organization`,
   name: BRAND,
-  description: 'Agenzia di comunicazione con sede a Castellaneta (Taranto): gestione social, video e reel, Meta Ads, siti web, branding e automazioni AI per aziende in Puglia e non solo.',
-  // Distingue l'agenzia da realtà con nomi simili (Google e i sistemi AI le confondevano)
+  description: 'Studio creativo di comunicazione con sede a Castellaneta (Taranto): gestione social, video e reel, Meta Ads, siti web, branding e automazioni AI per aziende in Puglia e non solo.',
+  // Distingue InLab da realtà con nomi simili (Google e i sistemi AI le confondevano)
   alternateName: ['InLab Communication Castellaneta', 'InLab Castellaneta'],
-  disambiguatingDescription: 'InLab Communication è l\'agenzia di comunicazione e marketing di Castellaneta, in provincia di Taranto (Puglia), fondata da Nicola Carpignano e Ilaria Gemma. Non è collegata ad altre realtà con nomi simili, come inlab di inDrive, InLab Comunicazione di Forlì o laboratori universitari chiamati InLab.',
-  founder: AUTHORS.map(personRef),
+  disambiguatingDescription: 'InLab Communication è il nome commerciale con cui collaborano due liberi professionisti di Castellaneta, in provincia di Taranto (Puglia): Nicola Carpignano e Ilaria Gemma. Non è collegato ad altre realtà con nomi simili, come inlab di inDrive, InLab Comunicazione di Forlì o laboratori universitari chiamati InLab.',
+  member: AUTHORS.map(personRef),
   knowsLanguage: 'it',
   url: `${SITE_URL}/`,
   logo: `${SITE_URL}/logo.png`,
-  vatID: 'IT03411970738',
   image: abs(DEFAULT_OG_IMAGE),
   email: BUSINESS.email,
   telephone: BUSINESS.telephone,
@@ -407,7 +410,7 @@ export const getSeo = (rawPath: string): Seo => {
   }
   if (path === '/chi-siamo') {
     return page(path, 'Chi siamo: Nicola Carpignano e Ilaria Gemma | InLab',
-      'Nicola Carpignano e Ilaria Gemma, i fondatori di InLab Communication: comunicazione, social media, foto e video per le attività di Castellaneta (TA).',
+      'Nicola Carpignano e Ilaria Gemma, due liberi professionisti che lavorano insieme come InLab Communication: comunicazione, social media, foto e video per le attività di Castellaneta (TA).',
       { sitemap: { priority: 0.7, changefreq: 'monthly' }, jsonLd: AUTHORS.map(personJsonLd) }, [['Chi siamo', '/chi-siamo']]);
   }
   const author = AUTHORS.find((a) => path === authorPath(a.slug));
@@ -499,9 +502,9 @@ export const getSeo = (rawPath: string): Seo => {
       jsonLd: [{ '@context': 'https://schema.org', '@type': 'Service', name: `Agenzia di comunicazione e marketing ${aCity(c)}`,
         serviceType: 'agenzia di comunicazione e marketing', url: abs(path), provider: orgRef, areaServed: { '@type': 'City', name: c } }, ...faqPage(cityFaqs(c))],
     }, [['Servizi', '/servizi'], [`Agenzia ${aCity(c)}`, path]]);
-    // Fondatore del posto citato nella pagina (sezione "casa nostra")
-    const founder = AUTHORS.find((a) => a.slug === cityInfo(c)?.casaNostra?.autore);
-    if (founder) (seo.jsonLd[0] as Record<string, unknown>).mentions = { '@id': personId(founder) };
+    // Persona di InLab del posto citata nella pagina (sezione "casa nostra")
+    const persona = AUTHORS.find((a) => a.slug === cityInfo(c)?.casaNostra?.autore);
+    if (persona) (seo.jsonLd[0] as Record<string, unknown>).mentions = { '@id': personId(persona) };
     return seo;
   }
 
@@ -523,7 +526,7 @@ export const getSeo = (rawPath: string): Seo => {
 
   if (path === '/blog') {
     return page(path, withBrand('Blog: social, reel e siti web per attività locali'),
-      'Guide pratiche e consigli su social media, reel, siti web e advertising per aziende e attività locali, scritti dal team di InLab Communication.',
+      'Guide pratiche e consigli su social media, reel, siti web e advertising per aziende e attività locali, scritti da Nicola Carpignano e Ilaria Gemma di InLab Communication.',
       { lastmod: blogPosts.reduce((m, p) => { const d = p.updated && p.updated > p.date ? p.updated : p.date; return d > m ? d : m; }, '') || undefined,
         sitemap: { priority: 0.7, changefreq: 'weekly' }, jsonLd: [{
         '@context': 'https://schema.org', '@type': 'Blog', name: `Blog ${BRAND}`, url: abs(path), inLanguage: 'it-IT', publisher: orgRef,

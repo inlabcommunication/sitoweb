@@ -14,5 +14,5 @@ export const GS_FAQ: { q: string; a: string }[] = [
   { q: 'Lavorate anche con attività piccole?',
     a: 'Sì. Buona parte dei nostri clienti sono ristoranti, pasticcerie, officine, negozi e studi della provincia di Taranto.' },
   { q: 'Chi segue i miei social?',
-    a: 'Nicola Carpignano e Ilaria Gemma, i fondatori di InLab. Hai sempre un contatto diretto con chi crea i tuoi contenuti.' },
+    a: 'Nicola Carpignano e Ilaria Gemma, i due professionisti che lavorano come InLab. Hai sempre un contatto diretto con chi crea i tuoi contenuti.' },
 ];

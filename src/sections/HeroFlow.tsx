@@ -298,7 +298,7 @@ interface HeroFlowProps {
 
 export const HeroFlow: React.FC<HeroFlowProps> = ({
   onPrimaryCta, onSecondaryCta,
-  tag = 'Agenzia di comunicazione a Castellaneta (TA): social, video, siti e Meta Ads',
+  tag = 'Studio creativo a Castellaneta (TA): social, video, siti e Meta Ads',
   headlineLine1 = 'Non ti servono',
   headlineLine2 = 'solo contenuti.',
   description = 'InLab Communication crea strategie, foto, video, reel e campagne digitali per aziende, professionisti e attività locali che vogliono distinguersi davvero.',
