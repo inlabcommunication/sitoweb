@@ -26,3 +26,7 @@ Solo testo del contenuto. Title, H1, URL e link restano invariati.
 - **Controllo tecnico:** solo testo in `cities.ts` e in un componente. Non cambiano sitemap, canonical o dati strutturati. Le date `lastmod` delle 3 pagine si aggiornano: è corretto, perché il contenuto cambia.
 
 **Ricontrollo:** dopo la pubblicazione rifaccio lo stesso controllo su tutte le pagine. Obiettivo: 0 frasi in cui InLab si presenta come agenzia o team.
+
+## Decisione di Nicola (15/12)
+
+Nicola ha risposto "sì, vai con tutto": **R6 approvata**. Sito Inlab può applicare "Tutti i servizi, un solo studio." in `src/sections/ServicesOrbScroll.tsx:108` e `:122`. Resta il controllo tecnico: la riga deve andare a capo come oggi, su computer e su telefono.
