@@ -34,11 +34,12 @@
     <meta name="twitter:image" content="https://sitoweb-beta.vercel.app/og-image.png" />
 
     <!-- Icone -->
-    <!-- Logo InLab (da logo originale): favicon.ico anche per Google, che mostra l'icona nei risultati -->
-    <link rel="icon" href="/favicon.ico" sizes="48x48" />
-    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
+    <!-- Logo InLab nuovo (15/12): favicon.ico anche per Google, che mostra l'icona nei risultati.
+         ?v=2 evita che i browser tengano in cache le icone vecchie -->
+    <link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=2" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="manifest" href="/site.webmanifest?v=2" />
 
     <!-- Font ospitati da noi (src/fonts.css): precaricati i due usati sopra la piega -->
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/bebas-neue-latin.woff2" crossorigin />
