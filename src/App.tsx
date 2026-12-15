@@ -2189,6 +2189,13 @@ const PageCliente = ({id}: {id: string}) => {
         </section>
       )}
 
+      {/* H2 (analisi CRO 14/12, ok di Nicola 15/12): sulle schede con reel E foto (le 8 più lunghe, 12-24 schermate
+          su telefono) la stessa call to action del fondo anche a metà, tra reel e foto. Decisa dai dati, quindi è già
+          nell'HTML statico: nessuno spostamento della pagina al caricamento */}
+      {reels.length>0&&gallery.length>0&&(
+        <ServiceCTA title={`VUOI UN PROGETTO COME ${client.name.toUpperCase()}?`} sub="Raccontaci cosa vuoi ottenere e capiamo insieme la direzione migliore." btn="Parliamone" cta="client_mid"/>
+      )}
+
       {gallery.length>0&&(
         <section className="sec-mob" style={{padding:"6rem 2rem",borderBottom:".5px solid var(--b)"}}>
           <div style={{maxWidth:1280,margin:"0 auto"}}>
