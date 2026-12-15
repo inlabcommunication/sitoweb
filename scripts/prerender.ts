@@ -378,7 +378,7 @@ const lastmodToday = new Date().toISOString().slice(0, 10);
 // pulsante a link) cambia l'impronta senza cambiare il contenuto. Al primo deploy con un nome nuovo si
 // adottano le impronte nuove tenendo le date, e IndexNow non invia; dopo è innocuo. Le pagine nuove
 // prendono comunque la data. Da usare solo in un deploy senza altri cambi di contenuto.
-const LASTMOD_REBASE = 'cta-link-2026-12-07';
+const LASTMOD_REBASE = 'logo-2026-12-15';
 const rebasing = !!lastmodBefore && lastmodBefore.rebase !== LASTMOD_REBASE;
 if (rebasing) console.log(`[prerender] lastmod: riallineamento ${LASTMOD_REBASE}: impronte nuove, date invariate`);
 const lastmodNext: LastmodState = { pages: {}, rebase: LASTMOD_REBASE };
