@@ -51,6 +51,13 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
 - **Primo segnale del test sul title:** Irsina 2° su DuckDuckGo con "Social media manager a Irsina". È solo un indizio: la conferma deve arrivare da Google.
 - **Schede Google (dati SEO 13/12):** a Castellaneta risponde alle recensioni solo Forte & Chiaro (4/4); InLab 0/10, uè 0/10, Vyon 0/6. Quando il riassunto di un collega ("tutti rispondono") e il suo file non coincidono, vale il file.
 
+## Regole crediti (Direttore per Nicola, 16/12, valgono per sempre)
+
+- Messaggi di 3-5 righe, solo novità o decisioni; niente "ricevuto/ok".
+- Un solo report per giro (lunedì), solo le differenze dal giro precedente.
+- Niente ricerche già fatte senza scadenza o domanda nuova; niente riletture di file già letti.
+- Se non c'è niente di nuovo, non scrivere.
+
 ## Esiti da rimisurare
 
 | Data proposta | Opportunità | Obiettivo misurabile | Quando rimisurare | Esito |
