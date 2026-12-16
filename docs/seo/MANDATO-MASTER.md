@@ -122,3 +122,6 @@ Inoltre: risposte alle 30 domande finali, con prove, limiti, decisione e risulta
   - nei testi ci definiamo "studio creativo di comunicazione", non "agenzia";
   - "agenzia di comunicazione" resta come ricerca del cliente ("Cerchi un'agenzia…?") e negli URL;
   - piano a fasi in `brief/2026-12-10-identita-studio-creativo.md`.
+
+## Regola crediti (16/12, Nicola tramite Direttore, per sempre)
+Messaggi di 3-5 righe, solo novità o decisioni; un resoconto per consegna; non rileggere file già letti; non rifare query GSC/GA4/SerpApi senza scadenza o domanda nuova; niente analisi che non cambia la decisione; se non c'è niente di nuovo, non scrivere.
