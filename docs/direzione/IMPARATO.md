@@ -64,3 +64,8 @@
 
 ## 13/12/2026 — Non aspettare l'OK del titolare per far lavorare gli addetti
 - Ho lasciato Performance e Blog fermi aspettando un «sì» di Nicola che lui aveva già dato più volte in generale. **Regola:** far partire/rilanciare gli addetti è già autorizzato in modo permanente; chiedo a Nicola solo ciò che solo lui può dare (merge dove il sistema lo richiede, dati sul sito/dashboard, decisioni di aspetto, soldi, sicurezza). Un addetto fermo da più di un giorno = lo rilancio io.
+
+## 16/12/2026 — Un messaggio inviato non è un messaggio ricevuto
+- Cosa è successo: Sito Inlab ha aperto #159, #160, #161 e l'Analista non ha mai ricevuto gli avvisi; io avevo visto le PR nell'elenco ma non ho verificato che l'Analista le avesse prese in carico. L'ha scoperto Nicola, dopo giorni di rischio di ritardo.
+- Regola: a ogni giro il Direttore elenca le PR aperte, controlla che ognuna abbia un controllo dell'Analista sull'ULTIMO commit e che l'agente stia lavorando; chi tace da più di un'ora si rilancia subito. Non dipendere dagli avvisi degli altri agenti, controllare GitHub.
+- Giro automatico: promemoria orario del Direttore (send_later) finché ci sono PR aperte senza OK.
