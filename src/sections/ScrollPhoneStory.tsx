@@ -77,7 +77,7 @@ const useIsMobile = (query = '(max-width: 900px)') => {
 const ScreenSocial: React.FC<{ stats: { display: string; short: string }[] }> = ({ stats }) => (
   <div className="sps-screen sps-social">
     <div className="sps-ig-head">
-      <span className="sps-ig-avatar"><span>IL</span></span>
+      <span className="sps-ig-avatar"><span><img src="/brand/inlab.webp" alt="" width={44} height={17} loading="lazy"/></span></span>
       <div className="sps-ig-stats">
         {stats.slice(0, 2).map((s) => (
           <div key={s.short}><b>{s.display}</b><span>{s.short}</span></div>
@@ -98,7 +98,7 @@ const ScreenVideo: React.FC<{ videoRef: React.RefObject<HTMLVideoElement | null>
     <div className="sps-video-shade" />
     <div className="sps-video-top"><span>Reels</span><span className="sps-live">● In riproduzione</span></div>
     <div className="sps-video-bottom">
-      <div className="sps-video-user"><span className="sps-ig-avatar sm"><span>IL</span></span>inlab.communication</div>
+      <div className="sps-video-user"><span className="sps-ig-avatar sm"><span><img src="/brand/inlab.webp" alt="" width={20} height={8} loading="lazy"/></span></span>inlab.communication</div>
       <p>Dietro le quinte di uno shooting ✦</p>
       {views && <div className="sps-video-views"><b>{views}</b> visualizzazioni</div>}
     </div>
@@ -312,6 +312,7 @@ const SpsStyles = () => (
     .sps-ig-avatar{width:58px;height:58px;border-radius:50%;padding:2px;background:conic-gradient(from 200deg,var(--a),#7d63c0,var(--a));display:grid;place-items:center;flex-shrink:0}
     .sps-ig-avatar>span{width:100%;height:100%;border-radius:50%;background:#1e1d1d;display:grid;place-items:center;font-family:var(--fd);color:var(--a);font-size:20px;border:2px solid #17151b}
     .sps-ig-avatar.sm{width:26px;height:26px}.sps-ig-avatar.sm>span{font-size:10px;border-width:1px}
+    .sps-ig-avatar img{display:block;width:76%;height:auto}
     .sps-ig-stats{display:flex;gap:14px;flex:1;justify-content:space-around}
     .sps-ig-stats div{display:flex;flex-direction:column;align-items:center}
     .sps-ig-stats b{font-family:var(--fd);font-weight:400;font-size:20px;letter-spacing:.03em;color:var(--t)}

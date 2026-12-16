@@ -264,11 +264,9 @@ const Navbar = () => {
       borderBottom: scrolled ? ".5px solid var(--b)":".5px solid transparent",
     }}>
       <div style={{maxWidth:1280,margin:"0 auto",padding:"0 2rem",display:"flex",alignItems:"center",justifyContent:"space-between"}}>
-        <Link to="/" style={{display:"flex",alignItems:"center",gap:10}}>
-          <div style={{width:34,height:34,background:"var(--a)",borderRadius:9,transform:"rotate(-4deg)",display:"flex",alignItems:"center",justifyContent:"center"}}>
-            <span style={{fontFamily:"var(--fd)",fontSize:17,color:"#000",transform:"rotate(4deg)"}}>IL</span>
-          </div>
-          <span style={{fontFamily:"var(--fd)",fontSize:21,letterSpacing:".15em"}}>INLAB</span>
+        <Link to="/" style={{display:"flex",alignItems:"center"}} aria-label="InLab Communication, home">
+          {/* Logo nuovo (Nicola 15/12): misure fisse, così l'header non salta al caricamento */}
+          <img src="/brand/inlab.webp" alt="InLab Communication" width={89} height={34} style={{display:"block",width:89,height:34}}/>
         </Link>
  
         <div className="hide-mob" style={{display:"flex",gap:32,alignItems:"center"}}>
@@ -315,11 +313,8 @@ const Footer = () => {
       <div style={{maxWidth:1280,margin:"0 auto"}}>
         <div style={{display:"grid",gridTemplateColumns:"2fr 1fr 1fr",gap:"3rem",marginBottom:"3rem"}} className="grid-1-mob">
           <div>
-            <div style={{display:"flex",alignItems:"center",gap:10,marginBottom:"1rem"}}>
-              <div style={{width:30,height:30,background:"var(--a)",borderRadius:8,transform:"rotate(-4deg)",display:"flex",alignItems:"center",justifyContent:"center"}}>
-                <span style={{fontFamily:"var(--fd)",fontSize:14,color:"#000",transform:"rotate(4deg)"}}>IL</span>
-              </div>
-              <span style={{fontFamily:"var(--fd)",fontSize:19,letterSpacing:".15em"}}>INLAB</span>
+            <div style={{display:"flex",alignItems:"center",marginBottom:"1rem"}}>
+              <img src="/brand/inlab.webp" alt="InLab Communication" width={78} height={30} loading="lazy" style={{display:"block",width:78,height:30}}/>
             </div>
             <p style={{fontSize:13,color:"var(--m)",lineHeight:1.7,maxWidth:260}}>Studio creativo di comunicazione con sede a Castellaneta (TA). Strategia, creatività e tecnologia per far crescere il tuo brand.</p>
             {/* Indirizzo fisso da BUSINESS (stesso valore del JSON-LD), non dalla dashboard */}

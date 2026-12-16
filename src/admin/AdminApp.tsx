@@ -100,11 +100,8 @@ export const AdminApp = () => {
         <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem' }}>
           {/* Logo */}
           <a href="/" style={{ display: 'flex', alignItems: 'center', gap: 10, textDecoration: 'none' }}>
-            <div style={{ width: 32, height: 32, background: 'var(--a)', borderRadius: 8, transform: 'rotate(-4deg)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-              <span style={{ fontFamily: 'var(--fd)', fontSize: 14, color: '#000', transform: 'rotate(4deg)' }}>IL</span>
-            </div>
+            <img src="/brand/inlab.webp" alt="InLab Communication" width={70} height={27} style={{ display: 'block', width: 70, height: 27 }} />
             <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1.1 }}>
-              <span style={{ fontFamily: 'var(--fd)', fontSize: 16, letterSpacing: '.15em', color: 'var(--t)' }}>INLAB</span>
               <span style={{ fontSize: 9, color: 'var(--m)', letterSpacing: '.2em', textTransform: 'uppercase' }}>Dashboard</span>
             </div>
           </a>
@@ -212,11 +209,8 @@ const Login = () => {
       <motion.form initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} onSubmit={submit}
         style={{ width: '100%', maxWidth: 380, background: 'var(--s)', border: '.5px solid var(--b)', borderRadius: 24, padding: '2.5rem', position: 'relative' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: '1.5rem' }}>
-          <div style={{ width: 36, height: 36, background: 'var(--a)', borderRadius: 10, transform: 'rotate(-4deg)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-            <span style={{ fontFamily: 'var(--fd)', fontSize: 16, color: '#000', transform: 'rotate(4deg)' }}>IL</span>
-          </div>
+          <img src="/brand/inlab.webp" alt="InLab Communication" width={94} height={36} style={{ display: 'block', width: 94, height: 36 }} />
           <div>
-            <div style={{ fontFamily: 'var(--fd)', fontSize: 18, letterSpacing: '.15em' }}>INLAB</div>
             <div style={{ fontSize: 9, color: 'var(--m)', letterSpacing: '.2em', textTransform: 'uppercase' }}>Dashboard</div>
           </div>
         </div>
