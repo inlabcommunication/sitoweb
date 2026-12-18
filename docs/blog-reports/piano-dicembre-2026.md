@@ -165,3 +165,12 @@ Gli aggiornamenti dell'11/12 (`sponsorizzate-instagram-attivita-locali` e `servi
 - **Pagine paese:** Nicola ha fermato le pagine paese nuove per un mese.
   - Nei link si usano solo quelle che esistono già.
   - Si preferiscono quelle con clienti veri: Castellaneta, Palagianello, Mottola, Palagiano, Laterza, Ginosa, Taranto e Massafra.
+
+## Indicazioni SEO del 15/12 (Keyword Master del 14/12)
+- **Priorità agli articoli vicini all'acquisto:** "quanto costa", "come scegliere", settore + zona.
+- **Niente articoli generici "come si fa"** sui temi a cui Google risponde da solo sopra i risultati. Esempio: "differenza tra post e reel" ha 639 impressioni in posizione 7,7 e 0 clic. `reel-o-post` non si riscrive.
+- **Polignano/Monopoli (22/12):** approvato. Il link a `/agenzia-comunicazione-polignano-a-mare` va con un testo naturale. La bozza ce l'ha già: "per chi cerca un'agenzia di comunicazione a Polignano a Mare".
+- **Instagram o TikTok (18/12):** approvato.
+- **GEO 2:** va tenuto distinto da GEO 1. GEO 1 spiega se l'AI ti conosce, GEO 2 misura le visite.
+- **EAA/AgID:** resta fermo finché la fonte non risponde.
+- **Per il piano di gennaio:** tra i temi già in lista vengono prima quelli con intento d'acquisto, come "Quanto costa un video promozionale" e il social per settore + zona. I reel per pasticcerie si fanno solo con il taglio settore + zona.
