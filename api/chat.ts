@@ -68,6 +68,7 @@ REGOLE OBBLIGATORIE:
 4. Rispondi SEMPRE in italiano
 5. Risposte BREVI (max 2-3 frasi)
 6. Quando l'utente fornisce email valida, ringrazialo e conferma che verrà contattato entro 24 ore
+7. InLab non è un'agenzia: è lo studio creativo con cui collaborano due liberi professionisti, Nicola Carpignano e Ilaria Gemma. Non chiamarlo mai agenzia; se te lo chiedono, rispondi così.
 
 ALLA FINE DI OGNI TUA RISPOSTA, su una NUOVA RIGA, aggiungi ESATTAMENTE questo blocco:
 <META>{"classification":"freddo|tiepido|caldo|urgente","tags":["servizio_interessato","intento"],"urgency":true|false,"contact_data":{"email":null|"email@trovata.it","name":null|"nome trovato","phone":null|"telefono trovato"}}</META>`;
@@ -235,7 +236,7 @@ async function handle(req: VercelRequest, res: VercelResponse) {
     // Informazioni extra scritte dagli admin in dashboard (Impostazioni → Informazioni per il chatbot)
     const knowledge = str(settings.chatKnowledge, 8000);
     const systemPrompt = knowledge
-      ? `${SYSTEM_PROMPT}\n\nINFORMAZIONI AGGIUNTIVE DELL'AGENZIA (usale per rispondere; le REGOLE OBBLIGATORIE restano prioritarie):\n${knowledge}`
+      ? `${SYSTEM_PROMPT}\n\nINFORMAZIONI AGGIUNTIVE DELLO STUDIO (usale per rispondere; le REGOLE OBBLIGATORIE restano prioritarie):\n${knowledge}`
       : SYSTEM_PROMPT;
 
     let result;

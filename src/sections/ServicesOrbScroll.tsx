@@ -105,7 +105,7 @@ export const ServicesOrbScroll: React.FC<ServicesOrbScrollProps> = ({ onServiceC
     return (
       <section className="svc svc-static">
         <ServicesStyles />
-        <div className="svc-intro"><h2>Tutti i servizi,<br /><span>un solo team.</span></h2></div>
+        <div className="svc-intro"><h2>Tutti i servizi,<br /><span>un solo studio.</span></h2></div>
         <div className="svc-static-grid">
           {services.map((s, i) => <ServiceCard key={s.label} service={s} index={i} progress={scrollYProgress} onServiceClick={onServiceClick} />)}
         </div>
@@ -119,7 +119,7 @@ export const ServicesOrbScroll: React.FC<ServicesOrbScrollProps> = ({ onServiceC
       <div className="svc-scene">
         <motion.div ref={trackRef} className="svc-track" style={{ x }}>
           <div className="svc-intro">
-            <h2>Tutti i servizi,<br /><span>un solo team.</span></h2>
+            <h2>Tutti i servizi,<br /><span>un solo studio.</span></h2>
             <p>Scorri per vedere cosa mettiamo al lavoro per il tuo brand.</p>
           </div>
           {services.map((s, i) => (
