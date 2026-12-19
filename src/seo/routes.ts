@@ -140,7 +140,9 @@ export const registerContent = (content: any) => {
 const caseSeo = (c: any) => ({
   draft: c.published === false,
   id: String(c.id),
-  title: c.seoTitle || `${c.client}: ${c.title}`,
+  // K3 (SEO 19/12): il title di Paresteta salvato in dashboard ha il testo vecchio esatto
+  title: (c.id === 'paresteta' && c.seoTitle === "Paresteta: dal rebranding all'inaugurazione"
+    ? "Paresteta Ginosa: dal rebranding all'inaugurazione" : c.seoTitle) || `${c.client}: ${c.title}`,
   description: c.seoDescription || c.problem || c.hero?.intro || c.title || '',
 });
 
