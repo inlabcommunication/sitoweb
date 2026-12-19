@@ -394,8 +394,8 @@ export const getSeo = (rawPath: string): Seo => {
   const path = rawPath.length > 1 ? rawPath.replace(/\/+$/, '') : '/';
 
   if (path === '/') {
-    return page('/', `${BRAND} Castellaneta | Agenzia di comunicazione`,
-      'Agenzia di comunicazione a Castellaneta (TA): social media, reel e video, siti web, branding e Meta Ads per aziende in provincia di Taranto e in Puglia.',
+    return page('/', `${BRAND} | Studio creativo a Castellaneta (TA)`,
+      'Studio creativo di comunicazione a Castellaneta (TA): social media, reel e video, siti web, branding e Meta Ads per aziende in provincia di Taranto e in Puglia.',
       { sitemap: { priority: 1, changefreq: 'weekly' } }); // i dati dell'agenzia sono già nello script "org" di index.html
   }
   if (path === '/servizi') {
