@@ -1292,7 +1292,7 @@ const PageChiSiamo = () => {
       <PageHero tag={studio.tag || "Il laboratorio"}
         h1={title[0] || "NON SIAMO"} h1b={title[1] || "CONSULENTI"} italic={title[2] || "siamo partner."}
         sub={withDefinition(studio.description1)}
-        sub2={<>Lavoriamo con attività di Castellaneta, Taranto e di tutta la provincia, e seguiamo clienti anche fuori dalla Puglia: trovi tutte le città nella pagina <Link to="/dove-lavoriamo" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>dove lavoriamo</Link>.</>}
+        sub2={<>Lavoriamo con attività di <Link to="/agenzia-comunicazione-castellaneta" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>Castellaneta</Link>, Taranto e di tutta la provincia, e seguiamo clienti anche fuori dalla Puglia: trovi tutte le città nella pagina <Link to="/dove-lavoriamo" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>dove lavoriamo</Link>.</>}
         cta1="Vedi i clienti" cta1to="/clienti" cta2="Contattaci" cta2to="/contatti"
       />
  
@@ -1449,7 +1449,7 @@ const PageContatti = () => {
             ))}
  
             <p style={{marginTop:"2.5rem",fontSize:14,color:"var(--m)",lineHeight:1.7,maxWidth:420}}>
-              Sede a Castellaneta (TA). Lavoriamo con aziende e professionisti in tutta la Puglia e non solo: molti progetti si seguono anche da remoto.
+              Sede a <Link to="/agenzia-comunicazione-castellaneta" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>Castellaneta</Link> (TA). Lavoriamo con aziende e professionisti in tutta la Puglia e non solo: molti progetti si seguono anche da remoto.
             </p>
             <div style={{marginTop:"2rem"}}><DoveSiamo/></div>
             <p style={{marginTop:"1.5rem",fontSize:13,color:"var(--m)",lineHeight:1.7}}>
