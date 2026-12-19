@@ -429,7 +429,7 @@ export const getSeo = (rawPath: string): Seo => {
   }
   if (path === '/contatti') {
     return page(path, `Contatti | Richiedi un preventivo a ${BRAND}`,
-      'Raccontaci il tuo progetto: social media, video, siti web o campagne. Ti rispondiamo entro 24 ore. InLab Communication, agenzia a Castellaneta (TA).',
+      'Raccontaci il tuo progetto: social media, video, siti web o campagne. Ti rispondiamo entro 24 ore. InLab Communication, studio creativo a Castellaneta (TA).',
       { sitemap: { priority: 0.8, changefreq: 'monthly' }, jsonLd: [{ '@context': 'https://schema.org', '@type': 'ContactPage', url: abs(path), about: orgRef }] },
       [['Contatti', '/contatti']]);
   }
