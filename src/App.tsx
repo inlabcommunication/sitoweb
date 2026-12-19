@@ -399,7 +399,7 @@ const withDefinition = (text?: string) => {
   return t.includes(first) ? t.replace(first, `${first} ${AGENCY_DEFINITION}`) : [AGENCY_DEFINITION, t].filter(Boolean).join(" ");
 };
 
-const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,accent=false}: any) => {
+const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,anchor,anchorLabel,accent=false}: any) => {
   const {go}=useRouter();
   return (
     <section style={{minHeight:"92vh",display:"flex",flexDirection:"column",justifyContent:"center",padding:"9rem 2rem 5rem",position:"relative",overflow:"hidden",borderBottom:".5px solid var(--b)"}}>
@@ -426,6 +426,8 @@ const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,accent=fal
           <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
             {cta1 && <button className="btn btn-p" onClick={()=>cta1to&&go(cta1to)}>{cta1} <ArrowRight size={14}/></button>}
             {cta2 && <button className="btn btn-g" onClick={()=>cta2to&&go(cta2to)}>{cta2}</button>}
+            {/* H1 (analisi CRO 14/12): link a un'ancora della stessa pagina, es. «Vai al modulo» su /contatti */}
+            {anchor && <a href={anchor} className="btn btn-p">{anchorLabel} <ArrowRight size={14} style={{transform:"rotate(90deg)"}}/></a>}
           </div>
         </motion.div>
       </div>
@@ -463,7 +465,7 @@ const DoveLavoriamo = ({slug}: {slug: string}) => (
 
 // Link ai contatti dalle pagine gestione social: il modulo preseleziona il servizio (brief SEO 12/11, GS-2)
 const CONTACT_GS = "/contatti?servizio=gestione-social";
-const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progetto senza impegno.",btn="Richiedi un preventivo",to="/contatti"}) => {
+const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progetto senza impegno.",btn="Richiedi un preventivo",to="/contatti",cta="service_cta"}) => {
   const {go}=useRouter();
   return (
     <section data-lastmod="ignore" style={{padding:"6rem 2rem"}}>
@@ -473,7 +475,7 @@ const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progett
           <div style={{position:"relative",zIndex:1}}>
             <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2.5rem,5vw,5rem)",lineHeight:.9,marginBottom:"1rem"}}>{title}</h2>
             <p style={{fontSize:16,color:"var(--m)",marginBottom:"2rem"}}>{sub}</p>
-            <a href={to} className="btn btn-p" style={{fontSize:13,padding:"16px 36px"}} onClick={linkClick(()=>go(to))}>{btn} <ArrowRight size={15}/></a>
+            <a href={to} className="btn btn-p" style={{fontSize:13,padding:"16px 36px"}} onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta}); linkClick(()=>go(to))(e);}}>{btn} <ArrowRight size={15}/></a>
           </div>
         </div>
       </div>
@@ -1422,6 +1424,7 @@ const PageContatti = () => {
         h1={contact.title?.[0] || "INIZIAMO"} h1b={contact.title?.[1] || "INSIEME"}
         italic={contact.accent || "senza impegno."}
         sub={contact.subtitle}
+        anchor="#modulo" anchorLabel="Vai al modulo"
       />
  
       <section style={{padding:"6rem 2rem"}}>
@@ -1454,9 +1457,9 @@ const PageContatti = () => {
             </p>
           </div>
  
-          {/* Form */}
-          <motion.div className="glass" initial={{opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true}}
-            style={{borderRadius:28,padding:"2.5rem"}}>
+          {/* Form (ancora #modulo dal link in alto, H1 CRO 14/12; il margine tiene il modulo sotto il menu fisso) */}
+          <motion.div id="modulo" className="glass" initial={{opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true}}
+            style={{borderRadius:28,padding:"2.5rem",scrollMarginTop:96}}>
             {!sent ? (
               <>
                 <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,3.5vw,3rem)",lineHeight:.9,marginBottom:"2rem"}}>RACCONTACI<br/><span className="stroke">IL PROGETTO</span></h2>
@@ -2182,6 +2185,13 @@ const PageCliente = ({id}: {id: string}) => {
             <ReelsGrid reels={reels}/>
           </div>
         </section>
+      )}
+
+      {/* H2 (analisi CRO 14/12, ok di Nicola 15/12): sulle schede con reel E foto (le 8 più lunghe, 12-24 schermate
+          su telefono) la stessa call to action del fondo anche a metà, tra reel e foto. Decisa dai dati, quindi è già
+          nell'HTML statico: nessuno spostamento della pagina al caricamento */}
+      {reels.length>0&&gallery.length>0&&(
+        <ServiceCTA title={`VUOI UN PROGETTO COME ${client.name.toUpperCase()}?`} sub="Raccontaci cosa vuoi ottenere e capiamo insieme la direzione migliore." btn="Parliamone" cta="client_mid"/>
       )}
 
       {gallery.length>0&&(
