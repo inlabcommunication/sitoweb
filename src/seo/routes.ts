@@ -466,7 +466,7 @@ export const getSeo = (rawPath: string): Seo => {
       // T1 (brief SEO 30/11): test del title su 5 pagine del lotto 8; San Marzano, Oria, Bisceglie e
       // Rotondella restano come controllo. Si misura entro il 28/12: per annullare basta svuotare il set.
       const GS_TITLE_TEST = new Set(['Tricase', 'Giovinazzo', 'Rutigliano', 'Maruggio', 'Irsina']);
-      const gsTitle = (c: string) => c === 'Taranto' ? 'Gestione social media a Taranto | Agenzia InLab'
+      const gsTitle = (c: string) => c === 'Taranto' ? 'Gestione social media a Taranto | InLab'
         : c === 'Castrignano del Capo' ? 'Gestione social media a Santa Maria di Leuca | InLab'
         : GS_TITLE_TEST.has(c) ? `Social media manager ${aCity(c)}: gestione social | InLab`
         : [`Gestione social media ${aCity(c)} | InLab`, `Gestione social media ${aCity(c)}`].find((t) => t.length <= 60) || `Gestione social media ${aCity(c)}`;
