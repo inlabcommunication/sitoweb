@@ -69,3 +69,6 @@
 - Cosa è successo: Sito Inlab ha aperto #159, #160, #161 e l'Analista non ha mai ricevuto gli avvisi; io avevo visto le PR nell'elenco ma non ho verificato che l'Analista le avesse prese in carico. L'ha scoperto Nicola, dopo giorni di rischio di ritardo.
 - Regola: a ogni giro il Direttore elenca le PR aperte, controlla che ognuna abbia un controllo dell'Analista sull'ULTIMO commit e che l'agente stia lavorando; chi tace da più di un'ora si rilancia subito. Non dipendere dagli avvisi degli altri agenti, controllare GitHub.
 - Giro automatico: promemoria orario del Direttore (send_later) finché ci sono PR aperte senza OK.
+
+## 20/12/2026 — Un agente può essere fermo in attesa di me
+- Sito Inlab è rimasto fermo dal 20/12 07:47 con una domanda per il Direttore («confermi il title?»). Regola: nel giro delle PR controllare anche lo stato delle sessioni degli agenti (get_session: status_bucket «blocked» / need_input) e rispondere subito; le domande sulle decisioni già prese si risolvono senza Nicola.
