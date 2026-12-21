@@ -340,7 +340,7 @@ const Footer = () => {
           <div>
             <div style={{fontSize:12,fontWeight:500,letterSpacing:".16em",textTransform:"uppercase",color:"var(--m)",marginBottom:"1rem"}}>Studio</div>
             <div className="foot-list" style={{display:"flex",flexDirection:"column",gap:"0.6rem"}}>
-              {[["Chi siamo","/chi-siamo"],["Clienti","/clienti"],["Blog","/blog"],["Agenzia a Taranto","/agenzia-comunicazione-taranto"],["Dove lavoriamo","/dove-lavoriamo"],["Contatti","/contatti"]].map(([l,r])=>(
+              {[["Chi siamo","/chi-siamo"],["Clienti","/clienti"],["Blog","/blog"],["InLab a Taranto","/agenzia-comunicazione-taranto"],["Dove lavoriamo","/dove-lavoriamo"],["Contatti","/contatti"]].map(([l,r])=>(
                 <Link key={r} to={r} className="foot-link" style={{fontSize:13,color:"var(--m)",transition:"color .2s"}}>{l}</Link>
               ))}
             </div>
@@ -1292,7 +1292,7 @@ const PageChiSiamo = () => {
       <PageHero tag={studio.tag || "Il laboratorio"}
         h1={title[0] || "NON SIAMO"} h1b={title[1] || "CONSULENTI"} italic={title[2] || "siamo partner."}
         sub={withDefinition(studio.description1)}
-        sub2={<>Lavoriamo con attività di Castellaneta, Taranto e di tutta la provincia, e seguiamo clienti anche fuori dalla Puglia: trovi tutte le città nella pagina <Link to="/dove-lavoriamo" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>dove lavoriamo</Link>.</>}
+        sub2={<>Lavoriamo con attività di <Link to="/agenzia-comunicazione-castellaneta" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>Castellaneta</Link>, Taranto e di tutta la provincia, e seguiamo clienti anche fuori dalla Puglia: trovi tutte le città nella pagina <Link to="/dove-lavoriamo" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>dove lavoriamo</Link>.</>}
         cta1="Vedi i clienti" cta1to="/clienti" cta2="Contattaci" cta2to="/contatti"
       />
  
@@ -1449,7 +1449,7 @@ const PageContatti = () => {
             ))}
  
             <p style={{marginTop:"2.5rem",fontSize:14,color:"var(--m)",lineHeight:1.7,maxWidth:420}}>
-              Sede a Castellaneta (TA). Lavoriamo con aziende e professionisti in tutta la Puglia e non solo: molti progetti si seguono anche da remoto.
+              Sede a <Link to="/agenzia-comunicazione-castellaneta" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>Castellaneta</Link> (TA). Lavoriamo con aziende e professionisti in tutta la Puglia e non solo: molti progetti si seguono anche da remoto.
             </p>
             <div style={{marginTop:"2rem"}}><DoveSiamo/></div>
             <p style={{marginTop:"1.5rem",fontSize:13,color:"var(--m)",lineHeight:1.7}}>
@@ -2008,7 +2008,7 @@ const PageCittaSEO = ({city, service}) => {
             <p style={{fontSize:15,color:"var(--m)"}}>Ti serve più di un servizio {aCity(cityName)}?</p>
             <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
               <Link to={agencyPath(cityName)} className="btn btn-g">Tutti i servizi {aCity(cityName)} <ArrowUpRight size={13}/></Link>
-              {cityName!=="Taranto"&&provincia==="provincia di Taranto"&&<Link to={agencyPath("Taranto")} className="btn btn-g">Agenzia a Taranto <ArrowUpRight size={13}/></Link>}
+              {cityName!=="Taranto"&&provincia==="provincia di Taranto"&&<Link to={agencyPath("Taranto")} className="btn btn-g">InLab a Taranto <ArrowUpRight size={13}/></Link>}
             </div>
           </div>
         </section>

@@ -73,7 +73,8 @@ const dropOrphanExamples = (content: any) =>
   content?.serviceExamples ? { ...content, serviceExamples: dropOrphanExamplesFrom(content.serviceExamples, content) } : content;
 
 export const slimForPage = (saved: any) => {
-  let out = saved;
+  // J1 (SEO 19/12): i testi vecchi salvati in dashboard non finiscono nell'HTML
+  let out = saved ? identityFix(saved) : saved;
   if (out?.serviceExamples) {
     const clean = dropStaleSections(out);
     const merged = normalizeSiteContent(deepMerge(WEBSITE_CONTENT, clean), clean?.schemaVersion >= 3);

@@ -140,7 +140,9 @@ export const registerContent = (content: any) => {
 const caseSeo = (c: any) => ({
   draft: c.published === false,
   id: String(c.id),
-  title: c.seoTitle || `${c.client}: ${c.title}`,
+  // K3 (SEO 19/12): il title di Paresteta salvato in dashboard ha il testo vecchio esatto
+  title: (c.id === 'paresteta' && c.seoTitle === "Paresteta: dal rebranding all'inaugurazione"
+    ? "Paresteta Ginosa: dal rebranding all'inaugurazione" : c.seoTitle) || `${c.client}: ${c.title}`,
   description: c.seoDescription || c.problem || c.hero?.intro || c.title || '',
 });
 
@@ -394,8 +396,8 @@ export const getSeo = (rawPath: string): Seo => {
   const path = rawPath.length > 1 ? rawPath.replace(/\/+$/, '') : '/';
 
   if (path === '/') {
-    return page('/', `${BRAND} Castellaneta | Agenzia di comunicazione`,
-      'Agenzia di comunicazione a Castellaneta (TA): social media, reel e video, siti web, branding e Meta Ads per aziende in provincia di Taranto e in Puglia.',
+    return page('/', `${BRAND} Castellaneta | Studio creativo e comunicazione`,
+      'Studio creativo di comunicazione a Castellaneta (TA): social media, reel e video, siti web, branding e Meta Ads per aziende in provincia di Taranto e in Puglia.',
       { sitemap: { priority: 1, changefreq: 'weekly' } }); // i dati dell'agenzia sono già nello script "org" di index.html
   }
   if (path === '/servizi') {
@@ -429,7 +431,7 @@ export const getSeo = (rawPath: string): Seo => {
   }
   if (path === '/contatti') {
     return page(path, `Contatti | Richiedi un preventivo a ${BRAND}`,
-      'Raccontaci il tuo progetto: social media, video, siti web o campagne. Ti rispondiamo entro 24 ore. InLab Communication, agenzia a Castellaneta (TA).',
+      'Raccontaci il tuo progetto: social media, video, siti web o campagne. Ti rispondiamo entro 24 ore. InLab Communication, studio creativo a Castellaneta (TA).',
       { sitemap: { priority: 0.8, changefreq: 'monthly' }, jsonLd: [{ '@context': 'https://schema.org', '@type': 'ContactPage', url: abs(path), about: orgRef }] },
       [['Contatti', '/contatti']]);
   }
@@ -466,7 +468,7 @@ export const getSeo = (rawPath: string): Seo => {
       // T1 (brief SEO 30/11): test del title su 5 pagine del lotto 8; San Marzano, Oria, Bisceglie e
       // Rotondella restano come controllo. Si misura entro il 28/12: per annullare basta svuotare il set.
       const GS_TITLE_TEST = new Set(['Tricase', 'Giovinazzo', 'Rutigliano', 'Maruggio', 'Irsina']);
-      const gsTitle = (c: string) => c === 'Taranto' ? 'Gestione social media a Taranto | Agenzia InLab'
+      const gsTitle = (c: string) => c === 'Taranto' ? 'Gestione social media a Taranto | InLab'
         : c === 'Castrignano del Capo' ? 'Gestione social media a Santa Maria di Leuca | InLab'
         : GS_TITLE_TEST.has(c) ? `Social media manager ${aCity(c)}: gestione social | InLab`
         : [`Gestione social media ${aCity(c)} | InLab`, `Gestione social media ${aCity(c)}`].find((t) => t.length <= 60) || `Gestione social media ${aCity(c)}`;
