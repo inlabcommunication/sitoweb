@@ -313,6 +313,7 @@ nuovo, ma non modifica questo file.
 - **Gestione Social, 04/12:** *social ristorante natale* → `social-ristoranti-natale-capodanno-taranto`. Stagionale: da aggiornare a novembre 2027.
 - **Siti Web / GEO, 08/12:** *come sapere se chatgpt conosce la tua attività* → `come-sapere-se-chatgpt-conosce-la-tua-attivita` (GEO 1). Tenerlo distinto da `seo-ai-overviews-geo-google` (cosa dice Google) e da `ai-overviews-search-console-report` (misurare).
 - **Video & Reels, 11/12:** *reel per officine* → `reel-officine-autoricambi-taranto`. Tenerlo distinto da `idee-reel-ristoranti` (altro settore).
+- **Siti Web / GEO 2, 19/12:** *visite da chatgpt google analytics* → `visite-chatgpt-gemini-ga4-canale-ai-assistant`. Misura le visite dall'AI; tenerlo distinto da `come-sapere-se-chatgpt-conosce-la-tua-attivita` (se l'AI ti conosce) e da `google-business-profile-ga4`.
 - **Novità / GEO, 12/12:** *muse meta italia* → `muse-meta-agente-ai-attivita-locale`. Tenerlo distinto da `come-sapere-se-chatgpt-conosce-la-tua-attivita` (qui: agente che agisce sui siti, non che li descrive).
 - **Novità:** *core update google novembre 2026* → `google-novembre-2026-core-update-scheda-attivita-locale`.
 
