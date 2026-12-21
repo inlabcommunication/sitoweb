@@ -43,6 +43,7 @@ import { registerContent, CITIES, citySlug, authorByName, authorPath, BUSINESS, 
 import { cityInfo, BARI_PROVINCE_CITIES, isBariProvince } from "./data/cities";
 import { DEFAULT_CASES, isPublishedCase, hasPublishedCase } from "./data/caseStudies";
 import { AnimatedStats, FinalCTA } from "./sections/StatsAndCTA";
+import { GoogleReviews } from "./components/GoogleReviews";
 import { cld, cldVideo, cldVideoPoster } from "./lib/media";
 import { workAlt } from "./lib/altText";
 import { CONTACTS, serverMessage } from "./lib/serverMessage";
@@ -786,6 +787,7 @@ const PageHome = () => {
       <AnimatedStats />
 
       {/* CTA FINALE */}
+      <GoogleReviews/>
       <FinalCTA onClick={() => go("/contatti")} />
     </>
   );
@@ -1352,6 +1354,7 @@ const PageChiSiamo = () => {
       </section>
  
       <AgencyStatsRow/>
+      <GoogleReviews/>
       <ServiceCTA title="LAVORIAMO INSIEME?" sub="Raccontaci il tuo progetto. Valutiamo come possiamo aiutarti." btn="Contattaci"/>
     </>
   );
@@ -1534,6 +1537,7 @@ const PageContatti = () => {
           </motion.div>
         </div>
       </section>
+      <GoogleReviews/>
     </>
   );
 };
