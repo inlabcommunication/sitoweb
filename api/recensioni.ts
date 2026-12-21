@@ -8,10 +8,13 @@
  * - Se la chiave manca o Google non risponde: { ok: false } e il sito mostra solo il link alla scheda.
  */
 import type { VercelRequest, VercelResponse } from "./_lib/types";
+import { dailyCap, getAdminDb } from "./_lib/security";
 
 const PLACE_ID = "ChIJteUHKTufnSQRhDWEjdzD-AE";
 const FIELDS = "rating,userRatingCount,googleMapsUri,reviews";
 const MAX_TEXT = 600;
+/** Tetto giornaliero di chiamate a Google (Direttore/Analista 21/12): con la cache CDN se ne usano poche decine */
+const GOOGLE_DAILY_CAP = 200;
 
 type Review = { author: string; authorUrl?: string; photo?: string; rating: number; when: string; text: string; url?: string };
 
@@ -33,6 +36,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   };
   if (!key) return fail("chiave assente");
   try {
+    // Oltre il tetto (o se il contatore non risponde) niente chiamata a Google: il sito mostra il link alla scheda
+    let allowed = false;
+    try { allowed = await dailyCap(getAdminDb(), "places_reviews", GOOGLE_DAILY_CAP); } catch { allowed = false; }
+    if (!allowed) return fail("tetto giornaliero o contatore non disponibile");
     const r = await fetch(`https://places.googleapis.com/v1/places/${PLACE_ID}?languageCode=it`, {
       headers: { "X-Goog-Api-Key": key, "X-Goog-FieldMask": FIELDS },
       signal: AbortSignal.timeout(8000),
