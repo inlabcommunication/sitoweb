@@ -51,6 +51,10 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
 - **Primo segnale del test sul title:** Irsina 2° su DuckDuckGo con "Social media manager a Irsina". È solo un indizio: la conferma deve arrivare da Google.
 - **Schede Google (dati SEO 13/12):** a Castellaneta risponde alle recensioni solo Forte & Chiaro (4/4); InLab 0/10, uè 0/10, Vyon 0/6. Quando il riassunto di un collega ("tutti rispondono") e il suo file non coincidono, vale il file.
 
+## 21/12/2026
+
+- **Il blocco di DuckDuckGo segue la posizione, non il paese:** con le ricerche bloccate messe in testa, Giovinazzo e Rutigliano hanno risposto; si sono svuotate invece la 5ª-7ª e la 9ª. **Regola:** ogni settimana in testa vanno le ricerche rimaste vuote la volta prima.
+
 ## Regole crediti (Direttore per Nicola, 16/12, valgono per sempre)
 
 - Messaggi di 3-5 righe, solo novità o decisioni; niente "ricevuto/ok".
@@ -64,7 +68,7 @@ Diario personale previsto dal Patto del team (24/11/2026). Lo rileggo ogni luned
 |---|---|---|---|---|
 | 03/10 | Pagina /dove-lavoriamo con la mappa dei clienti | Pagina indicizzata; compare nei risultati per "agenzia comunicazione provincia di Taranto" | 2-4 settimane dopo la pubblicazione | 30/11: online e nella sitemap; ricerca rimasta vuota per il limite, rimisura il 07/12 |
 | 01/10 | Scheda Google Business Profile | InLab compare nel riquadro con la mappa per "agenzia di comunicazione Castellaneta" | dopo lo sblocco (verifica video) | **IN PARTE** (SEO, SerpApi google_maps 13/12): la scheda visibile su Maps è di Nicola (stesso telefono e sito), 5★ con 10 recensioni, ma senza indirizzo, coerente con la verifica non riuscita dopo il trasloco (pannello bloccato). Possibile causa segnalata dalla SEO: il nome "Inlab Communication \| Comunicazione e Marketing" non rispetta le linee guida di Google. Da rimisurare dopo lo sblocco |
-| 30/11 | Title delle pagine gestione social con "social media manager" (5 paesi del lotto 8) | Nei primi 10 in almeno 4 su 5 (partenza: 2 su 9) | 21-28/12 | Applicato dalla SEO il 30/11. Test: Tricase, Giovinazzo, Rutigliano, Maruggio, Irsina. Controllo: San Marzano, Oria, Bisceglie, Rotondella. Al 07/12 Google non ha ancora riletto le pagine: prima di rimisurare chiedere alla SEO se sono state riscansionate |
+| 30/11 | Title delle pagine gestione social con "social media manager" (5 paesi del lotto 8) | Nei primi 10 in almeno 4 su 5 (partenza: 2 su 9) | 21-28/12 | Applicato dalla SEO il 30/11. Test: Tricase, Giovinazzo, Rutigliano, Maruggio, Irsina. Controllo: San Marzano, Oria, Bisceglie, Rotondella. Al 07/12 Google non ha ancora riletto le pagine: prima di rimisurare chiedere alla SEO se sono state riscansionate. DuckDuckGo: Irsina 2° (14/12), Rutigliano 2° e Giovinazzo 8° (21/12), Maruggio assente, Tricase vuota; controllo Oria assente. Google: chiesto alla SEO il 21/12 |
 | 30/11 | Santa Maria di Leuca: controllo dell'indicizzazione | Nei primi 10 per "agenzia di comunicazione Santa Maria di Leuca" | 14/12 | 07/12 (SEO): pagina agenzia indicizzata, gestione social non ancora; 14/12 DuckDuckGo: ancora assente → da riprovare il 28/12 con SerpApi |
 | 30/11 | San Marzano e Maruggio | Nei primi 3 per "agenzia di comunicazione {paese}" | Maruggio 14/12, San Marzano 28/12 | 07/12 (SEO): Maruggio indicizzata ma non nei primi 13 su Google (SerpApi, 06/12); San Marzano non ancora nota a Google; 14/12 Maruggio non misurata su Google → da riprovare il 28/12 con SerpApi |
 | 07/12 | Pagina giusta per "agenzia di comunicazione castellaneta" | Su Google (SerpApi 07/12) esce già la home, 6ª. Obiettivo della SEO: una pagina nei primi 5 e restare nei primi 3 della mappa | 18/01 | da misurare |
