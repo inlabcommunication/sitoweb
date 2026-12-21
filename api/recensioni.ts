@@ -21,6 +21,9 @@ const httpsOnly = (u: unknown) => (typeof u === "string" && /^https:\/\//.test(u
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   res.setHeader("X-Content-Type-Options", "nosniff");
   if (req.method !== "GET") { res.setHeader("Allow", "GET"); res.setHeader("Cache-Control", "no-store"); return res.status(405).json({ ok: false }); }
+  // Solo l'indirizzo esatto: con parametri (?x=1, ?x=2…) ogni variante salterebbe la cache CDN e
+  // arriverebbe a Google, a pagamento (nota Analista 21/12)
+  if ((req.url || "").includes("?")) { res.setHeader("Cache-Control", "public, s-maxage=3600"); return res.status(400).json({ ok: false }); }
   const key = process.env.GOOGLE_PLACES_API_KEY;
   const fail = (why: string) => {
     console.warn("[recensioni]", why);
