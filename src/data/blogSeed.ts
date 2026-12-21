@@ -4693,9 +4693,7 @@ Il profilo può anche comparire su Google quando qualcuno cerca il nome della tu
 
 TikTok vive di **video spontanei**: conta meno quanti follower hai e più quanto il video tiene l'attenzione. Un video riuscito può arrivare a molte persone anche se il profilo è nuovo.
 
-Per un'attività locale c'è una funzione da conoscere. Secondo il [comunicato di TikTok](https://newsroom.tiktok.com/nelle-vicinanze?lang=it-IT), la pagina **"Nelle vicinanze"** è partita anche in Italia, tra i primi paesi, per dare più visibilità a piccole imprese e creator locali. Dalla [guida di TikTok](https://support.tiktok.com/en/using-tiktok/exploring-videos/nearby) si capisce come funziona:
-- i video vengono mostrati in base alla posizione, all'argomento e alla data di pubblicazione;
-- non compaiono i video di account privati, quelli visibili solo agli amici e quelli pubblicati da più di 90 giorni.
+Per un'attività locale c'è una funzione da conoscere. Secondo il [comunicato di TikTok](https://newsroom.tiktok.com/nelle-vicinanze?lang=it-IT), la pagina **"Nelle vicinanze"** è partita anche in Italia, tra i primi paesi, per dare più visibilità a piccole imprese e creator locali. È una pagina che mostra cosa succede intorno a chi la apre.
 
 Quindi chi pubblica con costanza dal proprio paese ha una possibilità concreta di essere visto da chi è in zona.
 
@@ -4730,7 +4728,7 @@ Con [Ottica Occhi Blu](/cliente/ottica-occhiblu), negozio di ottica a Castellane
 Può andare bene, se il tuo lavoro si racconta con video spontanei e c'è qualcuno che li gira con piacere. Ma per un pubblico adulto Instagram e Facebook restano di solito il punto di partenza.
 
 **Come faccio a comparire nella pagina "Nelle vicinanze" di TikTok?**
-Non c'è un modo garantito. Aiuta avere un account pubblico, pubblicare spesso contenuti della tua zona e tenere i video recenti, perché quelli con più di 90 giorni non vengono mostrati.
+Non c'è un modo garantito. Aiuta pubblicare spesso video girati nella tua zona, che mostrano il posto e le persone.
 
 ## Da dove partire
 
