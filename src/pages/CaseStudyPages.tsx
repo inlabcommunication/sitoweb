@@ -549,7 +549,7 @@ const CTABottom: React.FC<{ onClick: () => void }> = ({ onClick }) => (
         <a
           href="/contatti"
           className="btn btn-p"
-          onClick={linkClick(onClick)}
+          onClick={(e) => { gaEvent('cta_click', { page_path: location.pathname, cta: 'case_cta' }); linkClick(onClick)(e); }}
           style={{ fontSize: 13, padding: '16px 36px' }}
         >
           Iniziamo insieme <ArrowRight size={15} />

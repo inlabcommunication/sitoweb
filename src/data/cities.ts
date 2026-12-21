@@ -84,7 +84,7 @@ export const CITY_INFO: CityInfo[] = [
       { q: "Quanto tempo serve per vedere risultati a Taranto?", a: "I primi effetti si vedono già dopo il primo mese: contenuti visti da più persone della zona, i primi messaggi e, con le sponsorizzate, i primi contatti. Poi i risultati si rafforzano mese dopo mese, se il lavoro continua. Per questo la comunicazione è un investimento e non una prova di qualche settimana. Ogni mese ti mostriamo i numeri in modo chiaro." },
       { q: "Seguite anche aziende in provincia di Taranto fuori città?", a: "Sì: lavoriamo con attività di Castellaneta, Palagianello, Palagiano, Mottola, Laterza, Ginosa e Massafra. Trovi i lavori qui sopra, divisi per città." },
     ],
-    sezione: { titolo: "Perché un'agenzia di Castellaneta per Taranto", testo: "Siamo a meno di un'ora da Taranto: veniamo di persona per incontri, shooting e riprese, e seguiamo il resto a distanza con un contatto diretto. Conosciamo la provincia perché ci lavoriamo ogni giorno, da Castellaneta a Palagianello, da Mottola a Ginosa: per un'attività di Taranto vuol dire avere un'agenzia vicina, con costi e tempi da agenzia locale." },
+    sezione: { titolo: "Perché uno studio di Castellaneta per Taranto", testo: "Siamo a meno di un'ora da Taranto: veniamo di persona per incontri, shooting e riprese, e seguiamo il resto a distanza con un contatto diretto. Conosciamo la provincia perché ci lavoriamo ogni giorno, da Castellaneta a Palagianello, da Mottola a Ginosa: per un'attività di Taranto vuol dire avere chi crea i tuoi contenuti a pochi chilometri, con costi e tempi da professionisti locali." },
     servizi: {
       'gestione-social': "A Taranto ogni settore ha decine di concorrenti: sui social vince chi si riconosce subito. Costruiamo una linea editoriale chiara, con contenuti che mostrano le persone e il lavoro vero, non post generici.",
       'meta-ads': "Sponsorizzate mirate per quartiere o per raggio intorno all'attività, dal Borgo a Talsano: il budget va solo a chi può venire da te, con report chiari su contatti e richieste.",
@@ -96,7 +96,7 @@ export const CITY_INFO: CityInfo[] = [
     },
     title: 'Agenzia di comunicazione a Taranto e provincia | InLab',
     description: "Agenzia di comunicazione e marketing per attività di Taranto e provincia: social, sponsorizzate, siti, video e branding. Preventivo gratuito.",
-    intro: "Dal Borgo alla Città Vecchia, dal lungomare ai quartieri residenziali: InLab Communication segue social, video, sponsorizzate, siti e branding per attività di Taranto, con un'agenzia a meno di un'ora, a Castellaneta. Lavoriamo già con aziende di Taranto come Emmesse e con attività in tutta la provincia, da Castellaneta a Ginosa.",
+    intro: "Dal Borgo alla Città Vecchia, dal lungomare ai quartieri residenziali: InLab Communication segue social, video, sponsorizzate, siti e branding per attività di Taranto, con uno studio creativo a meno di un'ora, a Castellaneta. Lavoriamo già con aziende di Taranto come Emmesse e con attività in tutta la provincia, da Castellaneta a Ginosa.",
   },
   {
     name: 'Castellaneta', provincia: 'provincia di Taranto',
@@ -108,7 +108,7 @@ export const CITY_INFO: CityInfo[] = [
     // brief SEO 03/11: la sede al posto del blocco Marina, che ha la sua pagina (resta una riga con il link)
     sezione: {
       titolo: 'La nostra sede a Castellaneta',
-      testo: "Siamo in Via Roma 70, a Castellaneta. Qui incontriamo i clienti, prepariamo le strategie e partiamo per le riprese. Per un'attività del paese vuol dire avere l'agenzia a pochi passi: si passa in studio, si gira in negozio la mattina stessa, si guarda insieme il lavoro.",
+      testo: "Siamo in Via Roma 70, a Castellaneta. Qui incontriamo i clienti, prepariamo le strategie e partiamo per le riprese. Per un'attività del paese vuol dire avere lo studio a pochi passi: si passa in studio, si gira in negozio la mattina stessa, si guarda insieme il lavoro.",
       link: { testo: 'Indicazioni su Google Maps', href: 'https://www.google.com/maps/search/?api=1&query=InLab+Communication+Via+Roma+70+Castellaneta' },
       nota: { testo: "Per lidi, ristoranti e strutture della costa c'è la pagina dedicata: Agenzia di comunicazione a Castellaneta Marina.", link: { testo: 'Agenzia di comunicazione a Castellaneta Marina', href: '/agenzia-comunicazione-castellaneta-marina' } },
     },
@@ -124,7 +124,7 @@ export const CITY_INFO: CityInfo[] = [
     },
     altreFaq: [
       { q: "Quanto costa fare un video per la mia attività a Castellaneta?", a: "Dipende da durata, riprese e quante versioni servono per i social. Dopo un primo incontro in sede ti facciamo un preventivo chiaro e gratuito." },
-      { q: "Posso venire in agenzia?", a: "Sì: siamo in Via Roma 70 a Castellaneta. Scrivici o chiamaci per fissare un incontro." },
+      { q: "Posso venire in studio?", a: "Sì: siamo in Via Roma 70 a Castellaneta. Scrivici o chiamaci per fissare un incontro." },
     ],
     servizi: {
       'video': "Video brevi che spiegano e fanno scegliere: presentazioni degli immobili per lo Studio Ventimiglia, video simpatici per l'Ottica Occhi Blu. Li giriamo a Castellaneta, a due passi dalla nostra sede.",
@@ -159,7 +159,7 @@ export const CITY_INFO: CityInfo[] = [
     faq: { q: 'Ha senso fare social per un\'attività di un paese piccolo?', a: 'Sì, se il pubblico è quello giusto: le persone del paese e dei paesi vicini. Con le sponsorizzate si possono raggiungere solo loro, senza sprecare budget.' },
     metodo: "A Palagianello il pubblico è soprattutto del paese e dei comuni vicini, come Palagiano, Mottola e Castellaneta. Per questo lavoriamo su una comunicazione vicina e riconoscibile: scheda Google completa, post che mostrano le persone dietro l'attività e sponsorizzate locali con budget contenuti.",
     faq2: { q: "Serve un sito se ho già la pagina Facebook?", a: "Spesso sì: il sito e la scheda Google fanno trovare l'attività su Google, mentre i social tengono il contatto con chi ti conosce già. Insieme funzionano meglio." },
-    faq3: { q: "Perché scegliere un'agenzia vicina a Palagianello?", a: "Perché conosciamo il paese e le persone: Nicola è di Palagianello. Possiamo venire in negozio per foto e video senza costi di trasferta importanti e seguirti con incontri di persona quando serve." },
+    faq3: { q: "Perché scegliere uno studio vicino a Palagianello?", a: "Perché conosciamo il paese e le persone: Nicola è di Palagianello. Possiamo venire in negozio per foto e video senza costi di trasferta importanti e seguirti con incontri di persona quando serve." },
     description: "Comunicazione a Palagianello con chi è del paese: social, video, sponsorizzate, siti e foto per le attività locali. Preventivo gratuito.",
     intro: "InLab Communication è di casa a Palagianello: Nicola Carpignano, uno dei due professionisti di InLab, è di Palagianello. Seguiamo social, video, sponsorizzate, siti e foto per le attività del paese, da Sublime Tentazione a Masseria Sacramento e DIRAM.",
     casaNostra: {

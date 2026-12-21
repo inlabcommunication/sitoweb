@@ -21,7 +21,8 @@ export const SITE_URL = (
 ).replace(/\/+$/, '');
 
 export const BRAND = 'InLab Communication';
-export const DEFAULT_OG_IMAGE = '/og-image.png';
+// ?v=2: logo nuovo del 15/12, così i social non riusano l'anteprima vecchia
+export const DEFAULT_OG_IMAGE = '/og-image.png?v=2';
 
 export const BUSINESS = {
   name: BRAND,
@@ -269,7 +270,7 @@ export const organizationJsonLd = () => ({
   member: AUTHORS.map(personRef),
   knowsLanguage: 'it',
   url: `${SITE_URL}/`,
-  logo: `${SITE_URL}/logo.png`,
+  logo: `${SITE_URL}/logo.png?v=2`,
   image: abs(DEFAULT_OG_IMAGE),
   email: BUSINESS.email,
   telephone: BUSINESS.telephone,
