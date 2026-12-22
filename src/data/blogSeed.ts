@@ -3373,7 +3373,7 @@ Aiutano nei momenti decisivi: lancio di un evento, apertura della stagione, prom
 
 Apri il tuo profilo Instagram e la scheda Google e guardali con gli occhi di un ospite che non ti conosce: le foto fanno venire voglia di prenotare? Si capisce subito come contattarti? Se la risposta è no, è da lì che partiamo.
 
-Seguiamo masserie e strutture in tutta la Puglia, dalla zona di Crispiano alla Valle d'Itria: trovi come lavoriamo a [Crispiano](/agenzia-comunicazione-crispiano), a [Ostuni](/agenzia-comunicazione-ostuni) e a [Conversano](/agenzia-comunicazione-conversano).
+Seguiamo masserie e strutture in tutta la Puglia, dalla zona di Crispiano alla Valle d'Itria: trovi come lavoriamo a [Crispiano](/agenzia-comunicazione-crispiano), a [Ostuni](/agenzia-comunicazione-ostuni) e a [Conversano](/agenzia-comunicazione-conversano). Se la tua struttura è sulla costa barese, leggi anche come [comunicare un'attività a Polignano a Mare e Monopoli](/blog/comunicare-attivita-polignano-monopoli) tra turisti e clienti del posto.
 
 Scopri la nostra [gestione social](/gestione-social) oppure [raccontaci la tua struttura](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
   },
@@ -4140,7 +4140,7 @@ Seguiamo negozi di ottica e attività del territorio: guarda la nostra gestione 
     tags: ['google', 'core update', 'google business profile', 'seo locale', 'taranto'],
     author: 'Nicola Carpignano',
     date: '2026-11-30',
-    updated: '2026-12-10',
+    updated: '2026-12-22',
     cover: '/blog/google-novembre-2026-core-update-scheda-attivita-locale/cover.jpg',
     coverAlt: 'Le verifiche da fare su sito e scheda Google dopo il core update di novembre 2026',
     published: true,
@@ -4152,7 +4152,9 @@ Seguiamo negozi di ottica e attività del territorio: guarda la nostra gestione 
 
 ## Cos'è il core update di novembre 2026
 
-Google lo ha annunciato sul [Search Status Dashboard](https://status.search.google.com/): è partito il 10 novembre 2026, riguarda tutte le lingue e il rilascio si è concluso il 24 novembre, dopo circa due settimane. Sullo stesso dashboard Google ha già preannunciato un nuovo core update per dicembre 2026. Un core update non è una penalizzazione di un sito preciso: Google rivede in generale come valuta i contenuti, e alcune pagine guadagnano posizioni mentre altre ne perdono.
+Google lo ha annunciato sul [Search Status Dashboard](https://status.search.google.com/): è partito il 10 novembre 2026, riguarda tutte le lingue e il rilascio si è concluso il 24 novembre, dopo circa due settimane.
+
+**Aggiornamento del 22 dicembre 2026.** Subito dopo è arrivato anche il core update di dicembre. Google l'ha avviato il 2 dicembre, ma lo ha comunicato solo il 16. Il rilascio si è concluso il 18 dicembre, come riporta lo [stato del Search Status Dashboard](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X) ripreso da [Search Engine Land](https://searchengineland.com/google-december-2026-core-update-rollout-is-now-complete-504537). Google ha già preannunciato un altro core update per gennaio 2027. Se vedi movimenti nelle visite di dicembre, guarda i dati dal 18 dicembre in poi e fai gli stessi controlli di questa guida. Sullo stesso dashboard Google ha già preannunciato un nuovo core update per dicembre 2026. Un core update non è una penalizzazione di un sito preciso: Google rivede in generale come valuta i contenuti, e alcune pagine guadagnano posizioni mentre altre ne perdono.
 
 Per questi aggiornamenti Google non dà istruzioni specifiche. Il consiglio resta quello della sua [guida ufficiale sui core update](https://developers.google.com/search/docs/appearance/core-updates): pubblicare contenuti utili, scritti per le persone e non solo per i motori di ricerca.
 
@@ -4735,5 +4737,77 @@ Non c'è un modo garantito. Aiuta pubblicare spesso video girati nella tua zona,
 Rispondi alle quattro domande, scegli una piattaforma e pubblica con costanza per un mese. Poi guarda i numeri: messaggi, visite al profilo, richieste. Sono loro a dirti se aggiungere la seconda.
 
 Se vuoi una mano a scegliere e a partire con il piede giusto, [scrivici dalla pagina contatti](/contatti?servizio=gestione-social): raccontaci la tua attività e ti rispondiamo entro 24 ore.`,
+  },
+  {
+    slug: 'comunicare-attivita-polignano-monopoli',
+    title: 'Comunicare un\'attività a Polignano a Mare e Monopoli: turisti d\'estate, clienti del posto tutto l\'anno',
+    excerpt: 'Come comunicare un ristorante, un B&B o un negozio a Polignano a Mare e Monopoli: farsi trovare dai turisti in estate e restare il riferimento di chi vive lì tutto l\'anno.',
+    category: 'Strategia',
+    tags: ['polignano a mare', 'monopoli', 'turismo', 'scheda google', 'social media', 'puglia'],
+    author: 'Nicola Carpignano',
+    date: '2026-12-22',
+    cover: '/blog/comunicare-attivita-polignano-monopoli/cover.jpg',
+    coverAlt: 'Comunicare un\'attività a Polignano a Mare e Monopoli: turisti in estate e clienti del posto tutto l\'anno',
+    published: true,
+    seoTitle: 'Comunicare un\'attività a Polignano e Monopoli | InLab',
+    seoDescription: 'Comunicare un\'attività a Polignano a Mare e Monopoli: scheda Google per i turisti, social in due lingue, stagione e fuori stagione. Cosa fare.',
+    content: `Polignano a Mare e Monopoli hanno lo stesso problema, e la stessa occasione. D'estate arrivano migliaia di turisti che non conoscono nessuno e scelgono dove mangiare o dormire dal telefono. Da ottobre a maggio restano i clienti del posto e dei paesi vicini, che vanno conquistati in un altro modo. In questa guida vediamo come comunicare un'attività in queste due città tenendo insieme le due stagioni.
+
+**Risposta breve: per i turisti conta soprattutto la scheda Google, con foto vere, orari aggiornati, recensioni a cui rispondi e informazioni chiare anche in inglese. Per i clienti del posto contano i social con continuità, le iniziative fuori stagione e il passaparola. La comunicazione va pensata in due tempi: preparare la stagione già in primavera e non sparire d'inverno.**
+
+## Due pubblici diversi nella stessa città
+
+Chi arriva da fuori non cerca il tuo nome: cerca "ristorante vista mare", "colazione centro storico", "B&B vicino alla stazione". Decide in pochi minuti, guardando foto, recensioni e distanza. Chi vive a Polignano, Monopoli o nei paesi vicini invece ti conosce già, o conosce qualcuno che ti conosce: torna se trova un motivo, una novità, un evento.
+
+Per questo una sola strategia per tutto l'anno funziona male. Serve una base sempre attiva e due momenti diversi su cui spingere.
+
+## La scheda Google, la vetrina per chi arriva da fuori
+
+Per i turisti la scheda Google è spesso il primo e unico contatto prima di entrare. Le cose da curare:
+- **foto vere e recenti** di piatti, camere, sala, ingresso ed esterno. Chi arriva deve riconoscere il posto dalla strada;
+- **orari aggiornati**, comprese le aperture straordinarie dei mesi estivi e le chiusure invernali;
+- **risposte alle recensioni**, anche a quelle in inglese, con lo stesso tono gentile;
+- **una descrizione chiara** di cosa offri e dove sei rispetto ai punti più conosciuti della città;
+- **il link giusto**: al menu, al sistema di prenotazione o a WhatsApp.
+
+Se vuoi capire come le AI descrivono la tua attività quando un turista chiede consiglio, trovi il controllo da fare nella guida su [come sapere se ChatGPT conosce la tua attività](/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita).
+
+> **Hai un'attività a Polignano a Mare o a Monopoli e vuoi farti trovare dai turisti senza perdere i clienti del posto?** Impostiamo con te scheda Google, social e calendario delle due stagioni. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
+
+## I social in due lingue, senza complicarsi la vita
+
+Non serve tradurre tutto. Bastano poche regole:
+- **testi brevi in italiano**, con una riga in inglese per le informazioni pratiche: orari, prenotazioni, dove siamo;
+- **video che si capiscono anche senza audio**, con il nome del posto scritto a schermo;
+- **la posizione sempre indicata**, perché i turisti cercano anche per luogo;
+- **le storie in evidenza** con menu, camere, come arrivare: sono le prime cose che un turista apre.
+
+## Stagione e fuori stagione: il calendario
+
+![Il calendario della comunicazione per un'attività a Polignano a Mare e Monopoli](/blog/comunicare-attivita-polignano-monopoli/calendario-polignano-monopoli.webp)
+
+- **Primavera:** si prepara l'estate. Foto nuove, scheda Google aggiornata, primi contenuti per chi sta già organizzando le vacanze.
+- **Estate:** si pubblica con costanza e si risponde in fretta a messaggi e recensioni. È il momento in cui le sponsorizzate rendono di più verso chi è in zona.
+- **Autunno e inverno:** si parla ai clienti del posto. Pranzi della domenica, eventi, novità del menu, ricorrenze. Chi resta attivo d'inverno è il primo a cui si pensa in primavera.
+
+## Un esempio da un settore simile
+
+Non seguiamo attività a Polignano o a Monopoli, ma il metodo è lo stesso che usiamo per le strutture che vivono di eventi e stagioni. Con [Masseria Sacramento](/cliente/masseria-sacramento), a Palagianello, la comunicazione accompagna ogni appuntamento dell'anno: la festa della birra d'estate, le serate del venerdì e del sabato con musica live e il pranzo della domenica. Nel 2026 i follower sono passati da circa 2.400 a oltre 6.000 e il 95% degli eventi è andato sold out.
+
+Siamo uno studio creativo di Castellaneta e seguiamo attività anche fuori provincia: trovi come lavoriamo per chi cerca un'[agenzia di comunicazione a Polignano a Mare](/agenzia-comunicazione-polignano-a-mare), a [Monopoli](/agenzia-comunicazione-monopoli) e a [Castellaneta](/agenzia-comunicazione-castellaneta).
+
+## Domande frequenti
+
+**Devo avere il profilo social in inglese?**
+No. Basta una riga in inglese per le informazioni pratiche e video che si capiscono senza audio. Il resto può restare in italiano.
+
+**D'inverno conviene fermare la comunicazione?**
+No. D'inverno si parla a un pubblico diverso, i clienti del posto, e si costruisce la reputazione che servirà in estate. Fermarsi vuol dire ripartire da zero ogni primavera.
+
+## Da dove partire
+
+Apri la tua scheda Google e controlla foto, orari e risposte alle recensioni. Poi scrivi su un foglio cosa vuoi comunicare in estate e cosa d'inverno: è la base del tuo calendario.
+
+Se vuoi una mano a impostare le due stagioni, [scrivici dalla pagina contatti](/contatti): raccontaci la tua attività e ti rispondiamo entro 24 ore.`,
   },
 ];
