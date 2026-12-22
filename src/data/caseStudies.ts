@@ -75,7 +75,7 @@ export const DEFAULT_CASES: CaseStudy[] = [
     locations: ['Ginosa'],
     problem: 'Trasformare un cambio insegna da H28 a Paresteta in un evento locale capace di generare attenzione e presenza fisica in negozio.',
     result: 'Campagna in 5 fasi tra teaser, QR code, video lancio e attività offline. Lead raccolti, partecipazione all\'inaugurazione, percezione del brand rafforzata.',
-    seoTitle: 'Paresteta: dal rebranding all\'inaugurazione',
+    seoTitle: 'Paresteta Ginosa: dal rebranding all\'inaugurazione',
     seoDescription: 'Caso studio Paresteta: campagna in 5 fasi tra teaser, QR code, video lancio e attività offline per trasformare un cambio insegna in un evento locale.',
     hero: {
       label: 'Caso 01 — Eventi · Branding · Lead generation',
