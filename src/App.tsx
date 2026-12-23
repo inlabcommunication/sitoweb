@@ -45,7 +45,7 @@ import { DEFAULT_CASES, isPublishedCase, hasPublishedCase } from "./data/caseStu
 import { AnimatedStats, FinalCTA } from "./sections/StatsAndCTA";
 import { GoogleReviews } from "./components/GoogleReviews";
 import { cld, cldVideo, cldVideoPoster } from "./lib/media";
-import { workAlt } from "./lib/altText";
+import { workAlt, reelAlt } from "./lib/altText";
 import { CONTACTS, serverMessage } from "./lib/serverMessage";
 // Pagine dei casi studio caricate solo quando servono (chunk separato)
 const CasePage = lazy(() => import("./pages/CaseStudyPages").then(m => ({ default: m.CasePage })));
@@ -2186,7 +2186,7 @@ const PageCliente = ({id}: {id: string}) => {
           <div style={{maxWidth:1280,margin:"0 auto"}}>
             <p className="section-label">Reel</p>
             <h2 className="h2-mob" style={{fontFamily:"var(--fd)",fontSize:"clamp(2.6rem,5vw,5rem)",lineHeight:.9,marginBottom:"2.5rem"}}>CONTENUTI<br/><span className="stroke">VIRALI</span></h2>
-            <ReelsGrid reels={reels}/>
+            <ReelsGrid reels={reels} alt={reelAlt(client)}/>
           </div>
         </section>
       )}
