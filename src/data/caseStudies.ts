@@ -74,7 +74,7 @@ export const DEFAULT_CASES: CaseStudy[] = [
     sector: 'Negozio',
     locations: ['Ginosa'],
     problem: 'Trasformare un cambio insegna da H28 a Paresteta in un evento locale capace di generare attenzione e presenza fisica in negozio.',
-    result: 'Campagna in 5 fasi tra teaser, QR code, video lancio e attività offline. Lead raccolti, partecipazione all\'inaugurazione, percezione del brand rafforzata.',
+    result: 'Campagna in più fasi tra teaser, QR code, video lancio e attività offline. Lead raccolti, partecipazione all\'inaugurazione, percezione del brand rafforzata.',
     seoTitle: 'Paresteta Ginosa: dal rebranding all\'inaugurazione',
     seoDescription: 'Caso studio Paresteta: campagna in 5 fasi tra teaser, QR code, video lancio e attività offline per trasformare un cambio insegna in un evento locale.',
     hero: {
@@ -109,12 +109,8 @@ export const DEFAULT_CASES: CaseStudy[] = [
         type: 'stats', tag: 'Risultato', title: 'Un cambio insegna', titleAccent: 'diventato esperienza.',
         body: 'Una campagna capace di trasformare un semplice cambio insegna in un vero evento locale, aumentando curiosità, partecipazione e percezione del brand.',
         items: [
-          { value: '200+', label: 'Contatti raccolti' },
-          { value: '100000+', label: 'Visualizzazioni' },
-          { value: 'Crescita', label: 'Social del brand' },
-          { value: 'Evento', label: 'Locale trasformato in esperienza' },
+          // cifre tolte finché non sono confermate (Direttore 25/12)
         ],
-        note: 'Metriche indicative — da confermare prima della pubblicazione.',
       },
     ],
   },
@@ -170,12 +166,8 @@ export const DEFAULT_CASES: CaseStudy[] = [
         type: 'stats', tag: 'Risultato', title: 'Uno studio', titleAccent: 'che ispira fiducia.',
         body: 'Un sito che presenta lo studio al meglio, un flusso costante di richieste di appuntamento e una percezione del brand più solida nel territorio.',
         items: [
-          { value: '30000+', label: 'Persone raggiunte' },
-          { value: '★ 4.9', label: 'Reputazione online' },
-          { value: '↑', label: 'Engagement contenuti' },
-          { value: 'Più', label: 'Richieste appuntamento' },
+          // cifre tolte finché non sono confermate (Direttore 25/12)
         ],
-        note: 'Metriche indicative — da confermare prima della pubblicazione.',
       },
     ],
   },

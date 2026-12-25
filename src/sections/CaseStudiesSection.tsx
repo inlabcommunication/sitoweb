@@ -170,7 +170,7 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({ onCaseCl
                         marginBottom: 8,
                       }}>Il risultato</p>
                       <p style={{ fontSize: 14, color: 'var(--m)', lineHeight: 1.7 }}>
-                        {cs.result}
+                        {String(cs.result).replace('Campagna in 5 fasi', 'Campagna in più fasi')}
                       </p>
                     </div>)}
                     <span style={{
