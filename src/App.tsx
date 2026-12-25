@@ -278,7 +278,7 @@ const Navbar = () => {
         </div>
  
         <div style={{display:"flex",gap:10,alignItems:"center"}}>
-          <Link to="/contatti"><button className="btn btn-p" style={{padding:"11px 22px"}}>Parliamo <ArrowUpRight size={13}/></button></Link>
+          <a href="/contatti" className="btn btn-p" style={{padding:"11px 22px"}} onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"nav"}); linkClick(()=>go("/contatti"))(e);}}>Parliamo <ArrowUpRight size={13}/></a>
           <button ref={menuBtn} className="show-mob" aria-label={open?"Chiudi menu":"Apri menu"} aria-expanded={open} aria-controls="menu-mobile"
             style={{display:"none",background:"none",border:"none",color:"var(--t)",minWidth:44,minHeight:44,padding:10,alignItems:"center",justifyContent:"center",cursor:"pointer"}} onClick={()=>setOpen(!open)}>
             {open?<X size={24}/>:<Menu size={24}/>}
@@ -426,8 +426,8 @@ const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,anchor,anc
           {sub && <p style={{maxWidth:440,fontSize:17,lineHeight:1.75,color:"var(--m)",fontWeight:300}}>{sub}</p>}
           {sub2 && <p style={{maxWidth:440,fontSize:17,lineHeight:1.75,color:"var(--m)",fontWeight:300,marginTop:"1rem"}}>{sub2}</p>}
           <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
-            {cta1 && <button className="btn btn-p" onClick={()=>cta1to&&go(cta1to)}>{cta1} <ArrowRight size={14}/></button>}
-            {cta2 && <button className="btn btn-g" onClick={()=>cta2to&&go(cta2to)}>{cta2}</button>}
+            {cta1 && (cta1to ? <a href={cta1to} className="btn btn-p" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero"}); linkClick(()=>go(cta1to))(e);}}>{cta1} <ArrowRight size={14}/></a> : <button className="btn btn-p">{cta1} <ArrowRight size={14}/></button>)}
+            {cta2 && (cta2to ? <a href={cta2to} className="btn btn-g" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero"}); linkClick(()=>go(cta2to))(e);}}>{cta2}</a> : <button className="btn btn-g">{cta2}</button>)}
             {/* H1 (analisi CRO 14/12): link a un'ancora della stessa pagina, es. «Vai al modulo» su /contatti */}
             {anchor && <a href={anchor} className="btn btn-p">{anchorLabel} <ArrowRight size={14} style={{transform:"rotate(90deg)"}}/></a>}
           </div>
@@ -721,6 +721,7 @@ const PageHome = () => {
       <HeroFlow
         onPrimaryCta={() => go("/clienti")}
         primaryHref="/clienti"
+        primaryCta="home_lavori"
         tag={hero.tag}
         description={hero.description}
         ctaPrimary={hero.cta?.primary}
@@ -790,7 +791,7 @@ const PageHome = () => {
 
       {/* CTA FINALE */}
       <GoogleReviews/>
-      <FinalCTA onClick={() => go("/contatti")} />
+      <FinalCTA href="/contatti" cta="home_finale" onClick={() => go("/contatti")} />
     </>
   );
 };
@@ -1631,7 +1632,7 @@ const PageAgenziaCitta = ({city}: {city: string}) => {
               ? "InLab Communication ha sede a Castellaneta: seguiamo social, video, campagne, siti web e branding per le attività del paese e di Castellaneta Marina, con strategia su misura, lavoro fatto da noi e risultati che misuriamo insieme."
               : `InLab Communication segue social, video, campagne, siti web e branding per attività di ${city} e della ${provincia}, da Castellaneta: strategia su misura, lavoro fatto da noi e risultati che misuriamo insieme.`}
           </p>
-          <button className="btn btn-p" onClick={()=>go("/contatti")}>Richiedi un preventivo gratuito <ArrowRight size={14}/></button>
+          <a href="/contatti" className="btn btn-p" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero_agenzia"}); linkClick(()=>go("/contatti"))(e);}}>Richiedi un preventivo gratuito <ArrowRight size={14}/></a>
         </div>
       </section>
 
@@ -1964,8 +1965,8 @@ const PageCittaSEO = ({city, service}) => {
           </motion.p>
           <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
             {/* GS-3 (Nicola 23/11): "consulenza gratuita" solo sulle pagine gestione social, per misurarne l'effetto */}
-            <button className="btn btn-p" onClick={()=>go(svc.slug==="gestione-social"?CONTACT_GS:"/contatti")}>{svc.slug==="gestione-social"?"Richiedi una consulenza gratuita":"Richiedi un preventivo gratuito"} <ArrowRight size={14}/></button>
-            <button className="btn btn-g" onClick={()=>go("/"+svc.slug)}>Scopri il servizio</button>
+            <a href={svc.slug==="gestione-social"?CONTACT_GS:"/contatti"} className="btn btn-p" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero_citta"}); linkClick(()=>go(svc.slug==="gestione-social"?CONTACT_GS:"/contatti"))(e);}}>{svc.slug==="gestione-social"?"Richiedi una consulenza gratuita":"Richiedi un preventivo gratuito"} <ArrowRight size={14}/></a>
+            <a href={"/"+svc.slug} className="btn btn-g" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero_citta"}); linkClick(()=>go("/"+svc.slug))(e);}}>Scopri il servizio</a>
           </div>
         </div>
       </section>
@@ -2291,7 +2292,7 @@ const PageCasiStudio = () => {
       <ClientsWall showHeader={false} onClientClick={(id) => go(`/cliente/${id}`)} />
       <CaseStudiesSection onCaseClick={(id) => go("/casi-studio/" + id)} />
       <OtherClients />
-      <FinalCTA href="/contatti" onClick={() => go("/contatti")} />
+      <FinalCTA href="/contatti" cta="clienti_finale" onClick={() => go("/contatti")} />
     </>
   );
 };

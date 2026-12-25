@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { ArrowRight, MapPin } from 'lucide-react';
 import { linkClick } from '../lib/router';
+import { gaEvent } from '../lib/ga';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { useAgencyStats } from '../data/stats';
 
@@ -289,6 +290,7 @@ const PhoneMockup: React.FC<{ reduced: boolean; topStat: string }> = ({ reduced,
 interface HeroFlowProps {
   onPrimaryCta: () => void;
   primaryHref?: string; // se c'è, il primo pulsante è un link vero (si apre anche in una nuova scheda)
+  primaryCta?: string; // nome del clic per GA4 (cta_click)
   onSecondaryCta?: () => void; // senza handler il secondo bottone non viene mostrato
   tag?: string;
   headlineLine1?: string;
@@ -299,7 +301,7 @@ interface HeroFlowProps {
 }
 
 export const HeroFlow: React.FC<HeroFlowProps> = ({
-  onPrimaryCta, primaryHref, onSecondaryCta,
+  onPrimaryCta, primaryHref, primaryCta, onSecondaryCta,
   tag = 'Studio creativo a Castellaneta (TA): social, video, siti e Meta Ads',
   headlineLine1 = 'Non ti servono',
   headlineLine2 = 'solo contenuti.',
@@ -382,7 +384,7 @@ export const HeroFlow: React.FC<HeroFlowProps> = ({
             style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}
           >
             {primaryHref
-              ? <a className="btn btn-p" href={primaryHref} onClick={linkClick(onPrimaryCta)}>{ctaPrimary} <ArrowRight size={14} /></a>
+              ? <a className="btn btn-p" href={primaryHref} onClick={(e) => { if (primaryCta) gaEvent('cta_click', { page_path: location.pathname, cta: primaryCta }); linkClick(onPrimaryCta)(e); }}>{ctaPrimary} <ArrowRight size={14} /></a>
               : <button className="btn btn-p" onClick={onPrimaryCta}>{ctaPrimary} <ArrowRight size={14} /></button>}
             {onSecondaryCta && <button className="btn btn-g" onClick={onSecondaryCta}>{ctaSecondary}</button>}
           </motion.div>
