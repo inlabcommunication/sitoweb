@@ -72,3 +72,10 @@
 
 ## 20/12/2026 — Un agente può essere fermo in attesa di me
 - Sito Inlab è rimasto fermo dal 20/12 07:47 con una domanda per il Direttore («confermi il title?»). Regola: nel giro delle PR controllare anche lo stato delle sessioni degli agenti (get_session: status_bucket «blocked» / need_input) e rispondere subito; le domande sulle decisioni già prese si risolvono senza Nicola.
+
+## 25/12/2026 — Analisi del sito: cinque lezioni
+- **Nei file del repository solo ciò che può leggere chiunque.** Analisi, strategia e materiali dei clienti vanno in una pagina privata o in chat, non in un file.
+- **Un verificatore che ricontrolla le mie frasi serve.** Avevo detto a Nicola cose non esatte (parola «agenzia», richieste ricevute, condizioni delle pagine paese). Regola: prima di scrivere «tutti», «nessuno», «raggiunto», contare sulle pagine online.
+- **Provare la correzione prima di chiederla.** Una copia locale con le modifiche e le stesse prove del problema: Sito Inlab riceve codice già verificato e Nicola vede il prima e il dopo.
+- **Le guide invecchiano.** Quando cambia un dato dell'attività (indirizzo, dominio, identità), cercarlo in tutti i documenti della direzione, non solo nel sito.
+- **Due grandi giri di agenti nello stesso giorno esauriscono il limite di tutti.** Un giro solo, poi verifiche mirate.
