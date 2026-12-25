@@ -1377,16 +1377,21 @@ const PageContatti = () => {
   const [honeypot,setHoneypot]=useState("");
   // Token firmato dal server all'apertura del modulo (anti-bot sul tempo di compilazione)
   const formToken=React.useRef("");
+  const tokenAt=React.useRef(0);
+  const TOKEN_MAX_AGE=12*60*60*1000; // un codice più vecchio di 12 ore il server lo scarta
   const getFormToken=async()=>{
     if(formToken.current) return formToken.current;
-    try{ const r=await fetch('/api/lead'); const d=await r.json(); formToken.current=String(d.token||""); }catch{ /* riprova all'invio */ }
+    try{ const r=await fetch('/api/lead'); const d=await r.json(); formToken.current=String(d.token||""); if(formToken.current) tokenAt.current=Date.now(); }catch{ /* riprova all'invio */ }
     return formToken.current;
   };
   useEffect(()=>{ getFormToken(); },[]);
-  // Se il token non era arrivato all'apertura, lo chiede ora e attende il tempo minimo
+  // Codice mancante o vecchio: se ne chiede uno nuovo (due tentativi) e si attende il tempo minimo.
+  // Se non arriva, "" e l'invio non parte (prima il server scartava e il visitatore leggeva «inviato»).
   const tokenForSubmit=async()=>{
-    if(formToken.current) return formToken.current;
-    const t=await getFormToken();
+    if(formToken.current && Date.now()-tokenAt.current<TOKEN_MAX_AGE) return formToken.current;
+    formToken.current="";
+    const t=(await getFormToken()) || (await getFormToken());
+    if(!t) return "";
     await new Promise(r=>setTimeout(r,3200));
     return t;
   };
@@ -1416,6 +1421,8 @@ const PageContatti = () => {
     setError("");
     setSending(true);
     try {
+      const token = await tokenForSubmit();
+      if (!token) { setError("Invio non riuscito. Riprova tra qualche istante, oppure scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319."); return; }
       // Il lead viene salvato dal server (/api/lead), con controlli anti-spam
       const r = await fetch('/api/lead', {
         method: 'POST',
@@ -1423,7 +1430,7 @@ const PageContatti = () => {
         body: JSON.stringify({
           name: form.nome, email: form.email, phone: form.tel, company: form.azienda,
           service: form.servizio, howFound: form.come, message: form.msg, privacy: form.privacy,
-          website: honeypot, formToken: await tokenForSubmit(), page: window.location.pathname, attribution: getAttribution(),
+          website: honeypot, formToken: token, page: window.location.pathname, attribution: getAttribution(),
         }),
       });
       // M1: con un errore si mostra il messaggio del server (tetto pieno, database fermo: email e telefono)
