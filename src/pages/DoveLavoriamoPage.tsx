@@ -95,7 +95,10 @@ export const PageDoveLavoriamo: React.FC<Props> = ({ activities, agencyCities, a
   // Prima i puntini vuoti, così quelli pieni (e i loro nomi) restano sopra
   onMap.sort((x, y) => Number(isEmpty(y)) - Number(isEmpty(x)));
   // Città con pagina agenzia raggruppate per provincia (R7); "Lavoriamo anche a" tiene solo le altre
-  const provinces = PROVINCE.map((pr) => ({ ...pr, cities: agencyCities.filter((c) => pr.match.test(cityInfo(c)?.provincia || '')) })).filter((pr) => pr.cities.length);
+  // Province senza clienti: solo il verbo cambia, da «seguiamo / lavoriamo con» a «ci rivolgiamo a» (Direttore 25/12, H)
+  const hasClientsIn = (pr: { match: RegExp }) => [...groups.keys()].some((c) => pr.match.test(cityInfo(c)?.provincia || ''));
+  const soften = (t: string) => t.replace(/\b(seguiamo|lavoriamo con) (\S)/gi, (_m, v: string, ch: string) => `${v[0] === v[0].toUpperCase() ? 'Ci' : 'ci'} rivolgiamo ${/[aà]/i.test(ch) ? 'ad' : 'a'} ${ch}`);
+  const provinces = PROVINCE.map((pr) => ({ ...pr, testo: hasClientsIn(pr) ? pr.testo : soften(pr.testo), cities: agencyCities.filter((c) => pr.match.test(cityInfo(c)?.provincia || '')) })).filter((pr) => pr.cities.length);
   const inProvince = new Set(provinces.flatMap((pr) => pr.cities));
   const others = [...agencyCities, ...MAP_CITIES.map((c) => c.name)].filter((c, i, a) => a.indexOf(c) === i && !groups.has(c) && !inProvince.has(c));
 

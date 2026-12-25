@@ -1785,7 +1785,7 @@ const PageAgenziaCitta = ({city}: {city: string}) => {
         </section>
       )}
 
-      {info && <CityDetails info={info}/>}
+      {info && <CityDetails info={info} hasClients={localClients.length>0}/>}
 
       {isHome && (
         <section style={{padding:"5rem 2rem",borderBottom:".5px solid var(--b)"}}>
@@ -1900,12 +1900,13 @@ const BlogCityLinks = ({city}: {city: string}) => {
 };
 
 // Settori e domanda frequente della città (testi in src/data/cities.ts)
-const CityDetails = ({info}: {info: NonNullable<ReturnType<typeof cityInfo>>}) => (
+// hasClients: senza clienti in quel paese non si dice «con cui lavoriamo» (Direttore 25/12, H)
+const CityDetails = ({info,hasClients=true}: {info: NonNullable<ReturnType<typeof cityInfo>>; hasClients?: boolean}) => (
   <section style={{padding:"6rem 2rem",borderBottom:".5px solid var(--b)"}}>
     <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1fr",gap:"4rem",alignItems:"start"}} className="grid-1-mob">
       <div>
         <p className="section-label">Settori</p>
-        <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,3.6vw,3.4rem)",lineHeight:.95,marginBottom:"1.5rem",textTransform:"uppercase"}}>Le attività con cui lavoriamo a {info.name}</h2>
+        <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,3.6vw,3.4rem)",lineHeight:.95,marginBottom:"1.5rem",textTransform:"uppercase"}}>{hasClients?"Le attività con cui lavoriamo a":"Le attività che possiamo seguire a"} {info.name}</h2>
         <ul style={{listStyle:"none",padding:0,margin:0}}>
           {info.settori.map(t=>(
             <li key={t} style={{display:"flex",gap:"1rem",padding:"1rem 0",borderBottom:".5px solid var(--b)",fontSize:15,color:"var(--m)",lineHeight:1.6}}>
@@ -2059,7 +2060,7 @@ const PageCittaSEO = ({city, service}) => {
         </section>
       )}
 
-      {info && <CityDetails info={info}/>}
+      {info && <CityDetails info={info} hasClients={localClients.length>0}/>}
 
       {AGENCY_CITIES.includes(cityName) && (
         <section style={{padding:"3rem 2rem",borderBottom:".5px solid var(--b)"}}>
