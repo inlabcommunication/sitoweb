@@ -151,7 +151,7 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({ onCaseCl
                   <div style={{ direction: 'ltr' }}>
                     {cs.problem && (<div style={{ marginBottom: '1.5rem' }}>
                       <p style={{
-                        fontSize: 9,
+                        fontSize: 12,
                         letterSpacing: '.2em',
                         textTransform: 'uppercase',
                         color: 'var(--a)',
@@ -163,7 +163,7 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({ onCaseCl
                     </div>)}
                     {cs.result && (<div style={{ marginBottom: '1.8rem' }}>
                       <p style={{
-                        fontSize: 9,
+                        fontSize: 12,
                         letterSpacing: '.2em',
                         textTransform: 'uppercase',
                         color: 'var(--a)',

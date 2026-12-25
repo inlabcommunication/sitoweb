@@ -920,7 +920,7 @@ const PageGestioneSocial = () => (
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <div style={{color:"var(--a)",marginBottom:".8rem"}}>{item.icon}</div>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".35rem"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.6}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.6}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -994,7 +994,7 @@ const PageMetaAds = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1055,7 +1055,7 @@ const PageSitiWeb = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1117,7 +1117,7 @@ const PageAutomazioniAI = () => (
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <div style={{width:8,height:8,borderRadius:"50%",background:"var(--a)",marginBottom:".8rem"}}/>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1177,7 +1177,7 @@ const PageShooting = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1238,7 +1238,7 @@ const PageVideo = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1364,7 +1364,7 @@ const PageChiSiamo = () => {
                   style={{padding:"1.5rem"}}>
                   <div style={{color:"var(--a)",marginBottom:".7rem"}}>{c.icon}</div>
                   <div style={{fontSize:13,fontWeight:500,marginBottom:".3rem"}}>{c.t}</div>
-                  <div style={{fontSize:12,color:"var(--m)",lineHeight:1.6}}>{c.d}</div>
+                  <div style={{fontSize:14,color:"var(--m)",lineHeight:1.6}}>{c.d}</div>
                 </motion.div>
               ))}
             </div>
@@ -2400,7 +2400,7 @@ const PageBranding = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
