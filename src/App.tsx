@@ -400,7 +400,7 @@ const withDefinition = (text?: string) => {
   return t.includes(first) ? t.replace(first, `${first} ${AGENCY_DEFINITION}`) : [AGENCY_DEFINITION, t].filter(Boolean).join(" ");
 };
 
-const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,anchor,anchorLabel,accent=false}: any) => {
+const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,anchor,anchorLabel,callLine=false,accent=false}: any) => {
   const {go}=useRouter();
   return (
     <section style={{minHeight:"92vh",display:"flex",flexDirection:"column",justifyContent:"center",padding:"9rem 2rem 5rem",position:"relative",overflow:"hidden",borderBottom:".5px solid var(--b)"}}>
@@ -429,6 +429,7 @@ const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,anchor,anc
             {cta2 && (cta2to ? <a href={cta2to} className="btn btn-g" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero"}); linkClick(()=>go(cta2to))(e);}}>{cta2}</a> : <button className="btn btn-g">{cta2}</button>)}
             {/* H1 (analisi CRO 14/12): link a un'ancora della stessa pagina, es. «Vai al modulo» su /contatti */}
             {anchor && <a href={anchor} className="btn btn-p">{anchorLabel} <ArrowRight size={14} style={{transform:"rotate(90deg)"}}/></a>}
+            {callLine && <div style={{flexBasis:"100%"}}><CallNicola/></div>}
           </div>
         </motion.div>
       </div>
@@ -466,6 +467,21 @@ const DoveLavoriamo = ({slug}: {slug: string}) => (
 
 // Link ai contatti dalle pagine gestione social: il modulo preseleziona il servizio (brief SEO 12/11, GS-2)
 const CONTACT_GS = "/contatti?servizio=gestione-social";
+// Telefono in vista (Direttore 25/12, F): numero dai contatti della dashboard, area di tocco 44 px
+const CallNicola = ({center=false}: {center?: boolean}) => {
+  const contact = (useContent() as any).contact || {};
+  const raw = String(contact.phones?.[0]?.value || BUSINESS.telephone || "");
+  const tel = raw.replace(/[^\d+]/g, "");
+  if (!tel) return null;
+  const shown = raw.replace(/^\s*(\+|00)39\s*/, "").trim();
+  return (
+    <p style={{fontSize:14,color:"var(--m)",marginTop:center?"1rem":0,textAlign:center?"center":undefined}}>
+      Preferisci parlarne a voce?{" "}
+      <a href={`tel:${tel}`} style={{display:"inline-flex",alignItems:"center",minHeight:44,color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>Chiama Nicola: {shown}</a>
+    </p>
+  );
+};
+
 const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progetto senza impegno.",btn="Richiedi un preventivo",to="/contatti",cta="service_cta"}) => {
   const {go}=useRouter();
   return (
@@ -477,6 +493,7 @@ const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progett
             <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2.5rem,5vw,5rem)",lineHeight:.9,marginBottom:"1rem"}}>{title}</h2>
             <p style={{fontSize:16,color:"var(--m)",marginBottom:"2rem"}}>{sub}</p>
             <a href={to} className="btn btn-p" style={{fontSize:13,padding:"16px 36px"}} onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta}); linkClick(()=>go(to))(e);}}>{btn} <ArrowRight size={15}/></a>
+            <CallNicola center/>
           </div>
         </div>
       </div>
@@ -860,7 +877,7 @@ const PageGestioneSocial = () => (
       italic="con la giusta comunicazione social."
       sub="Non pubblichiamo solo post. Costruiamo una presenza sui social che fa capire chi sei, cosa offri e perché scegliere te."
       cta1="Richiedi una consulenza gratuita" cta1to={CONTACT_GS}
-      cta2="Vedi i risultati" cta2to="/clienti"
+      cta2="Vedi i risultati" cta2to="/clienti" callLine
     />
     <Marquee items={["Analisi","✦","Strategia","✦","Contenuti","✦","Pubblicazione","✦","Ottimizzazione","✦","Crescita","✦"]}/>
     <StatsRow stats={[{n:"95%",l:"Eventi sold out nel 2026 · Masseria Sacramento",to:"/cliente/masseria-sacramento"},{n:"4 mesi",l:"Di agenda piena, secondo il titolare · Inox Racing Puglia",to:"/cliente/inox-racing-puglia"},{n:"1.3M",l:"Visualizzazioni di un reel · Autofficina Putignano",to:"/cliente/nunzio-putignano"}]}/>
