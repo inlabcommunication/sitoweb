@@ -2498,8 +2498,8 @@ export default function App({ ssrPath }: { ssrPath?: string } = {}) {
     // prima dell'avvio (index.html).
     requestAnimationFrame(() => document.documentElement.classList.add('hy'));
     loadContent();
+    initGa(); // prima: legge ?escludimi=1 prima che le statistiche interne contino la visita
     initAnalytics();
-    initGa();
     const onPop = () => setRoute(getCurrentPath());
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
