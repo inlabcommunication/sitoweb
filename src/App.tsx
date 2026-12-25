@@ -178,6 +178,7 @@ const G = () => (
       .chat-bubble{display:none!important}
       /* area di tocco di almeno 44 px per i link del footer (richiesta analista, approvata) */
       footer .foot-link{display:inline-flex;align-items:center;min-height:44px}
+      .riga-link::after{content:"";position:absolute;inset:0}
       .foot-list{gap:0!important}
     }
     @media(max-width:480px){
@@ -718,7 +719,8 @@ const PageHome = () => {
   return (
     <>
       <HeroFlow
-        onPrimaryCta={() => go("/contatti")}
+        onPrimaryCta={() => go("/clienti")}
+        primaryHref="/clienti"
         tag={hero.tag}
         description={hero.description}
         ctaPrimary={hero.cta?.primary}
@@ -1389,6 +1391,9 @@ const PageContatti = () => {
     return t;
   };
   const [sent,setSent]=useState(false);
+  // Dopo l'invio la conferma va in vista (da telefono restava fuori dallo schermo)
+  const okRef=React.useRef<HTMLHeadingElement>(null);
+  useEffect(()=>{ if(!sent) return; document.getElementById("modulo")?.scrollIntoView({block:"start",behavior:"instant" as ScrollBehavior}); okRef.current?.focus({preventScroll:true}); },[sent]);
   const [error,setError]=useState("");
   // Performance 07/12: errori campo per campo (testo sotto il campo, aria-invalid, focus sul primo da correggere)
   const [fieldErr,setFieldErr]=useState<Record<string,string>>({});
@@ -1455,11 +1460,11 @@ const PageContatti = () => {
               ...(contact.location ? [{icon:<MapPin size={18}/>,label:"Sede",val:contact.location,href:""}] : []),
             ].filter((c: any) => c.val).map((c: any,i: number)=>(
               <motion.div key={i} initial={{opacity:0,x:-16}} whileInView={{opacity:1,x:0}} viewport={{once:true}} transition={{delay:i*.1}}
-                style={{display:"flex",gap:"1rem",alignItems:"flex-start",padding:"1.2rem 0",borderBottom:".5px solid var(--b)"}}>
+                style={{position:"relative",display:"flex",gap:"1rem",alignItems:"flex-start",padding:"1.2rem 0",borderBottom:".5px solid var(--b)"}}>
                 <div style={{width:40,height:40,background:"rgba(205,178,255,0.08)",border:".5px solid rgba(205,178,255,.2)",borderRadius:10,display:"flex",alignItems:"center",justifyContent:"center",color:"var(--a)",flexShrink:0}}>{c.icon}</div>
                 <div>
                   <div style={{fontSize:12,letterSpacing:".15em",textTransform:"uppercase",color:"var(--m)",marginBottom:2}}>{c.label}</div>
-                  {c.href ? <a href={c.href} style={{fontSize:16,fontWeight:400,color:"var(--t)",textDecoration:"none"}}>{c.val}</a> : <div style={{fontSize:16,fontWeight:400}}>{c.val}</div>}
+                  {c.href ? <a href={c.href} className="riga-link" style={{fontSize:16,fontWeight:400,color:"var(--t)",textDecoration:"none"}}>{c.val}</a> : <div style={{fontSize:16,fontWeight:400}}>{c.val}</div>}
                 </div>
               </motion.div>
             ))}
@@ -1551,7 +1556,7 @@ const PageContatti = () => {
                 <div style={{width:60,height:60,background:"rgba(205,178,255,0.12)",border:".5px solid rgba(205,178,255,.3)",borderRadius:"50%",display:"flex",alignItems:"center",justifyContent:"center",margin:"0 auto 1.5rem",color:"var(--a)"}}>
                   <Check size={28}/>
                 </div>
-                <h3 style={{fontFamily:"var(--fd)",fontSize:"2.5rem",marginBottom:".8rem"}}>MESSAGGIO INVIATO!</h3>
+                <h3 ref={okRef} tabIndex={-1} style={{fontFamily:"var(--fd)",fontSize:"2.5rem",marginBottom:".8rem",outline:"none"}}>MESSAGGIO INVIATO!</h3>
                 <p style={{fontSize:14,color:"var(--m)",lineHeight:1.7}}>Grazie, abbiamo ricevuto la tua richiesta. Ti ricontatteremo per capire meglio il progetto e valutare la direzione più adatta.</p>
               </motion.div>
             )}
@@ -2497,7 +2502,9 @@ export default function App({ ssrPath }: { ssrPath?: string } = {}) {
   useEffect(() => {
     if (firstRoute.current) { firstRoute.current = false; return; }
     trackPageview();
-    window.scrollTo({top:0,behavior:"smooth"});
+    // "instant": con "smooth" motion ripristinava lo scorrimento e la pagina nuova si apriva a metà
+    window.scrollTo({top:0,behavior:"instant" as ScrollBehavior});
+    document.getElementById("contenuto")?.focus({preventScroll:true});
   }, [route]);
 
   const go=useCallback((to)=>navigate(to),[]);
