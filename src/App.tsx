@@ -858,7 +858,7 @@ const PageGestioneSocial = () => (
       h1="FAI CRESCERE"
       h1b="IL TUO BRAND"
       italic="con la giusta comunicazione social."
-      sub="Non pubblichiamo solo post. Costruiamo una presenza digitale strategica che trasforma follower in clienti reali."
+      sub="Non pubblichiamo solo post. Costruiamo una presenza sui social che fa capire chi sei, cosa offri e perché scegliere te."
       cta1="Richiedi una consulenza gratuita" cta1to={CONTACT_GS}
       cta2="Vedi i risultati" cta2to="/clienti"
     />
@@ -1230,7 +1230,7 @@ const PageVideo = () => (
  
     <ServiceExamples slug="video"/>
     <DoveLavoriamo slug="video"/>
-    <ServiceCTA title="IL PROSSIMO VIDEO VIRALE È IL TUO." sub="Mostraci il tuo brand. Ti diciamo come lo raccontiamo." btn="Parliamo del tuo video"/>
+    <ServiceCTA title="IL TUO PROSSIMO VIDEO, FATTO BENE." sub="Mostraci il tuo brand. Ti diciamo come lo raccontiamo." btn="Parliamo del tuo video"/>
   </>
 );
  
