@@ -1411,12 +1411,16 @@ const PageContatti = () => {
     if(sending) return; // un solo invio alla volta (anche con Invio dalla tastiera)
     const fe:Record<string,string>={};
     if(!form.nome.trim()) fe.nome="Scrivi il tuo nome.";
-    if(!form.email.trim()) fe.email="Scrivi la tua email.";
-    else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) fe.email="Questa email non sembra completa: controlla la @ e il dominio (es. nome@azienda.it).";
+    // basta l'email OPPURE il telefono; l'email, se scritta, deve essere valida
+    const telDigits=form.tel.replace(/\D/g,"");
+    const telOk=telDigits.length>=9&&telDigits.length<=15;
+    if(form.email.trim()&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) fe.email="Questa email non sembra completa: controlla la @ e il dominio (es. nome@azienda.it).";
+    else if(!form.email.trim()&&!form.tel.trim()) fe.email="Scrivi la tua email o il tuo telefono.";
+    else if(!form.email.trim()&&!telOk) fe.tel="Questo numero non sembra completo: controlla le cifre.";
     if(!form.msg.trim()) fe.msg="Raccontaci in breve il progetto.";
     if(!form.privacy) fe.privacy="Per inviare serve accettare la privacy policy.";
     setFieldErr(fe);
-    const first=["nome","email","msg","privacy"].find(k=>fe[k]);
+    const first=["nome","email","tel","msg","privacy"].find(k=>fe[k]);
     if(first){ setError(""); document.getElementById(first==="privacy"?"privacy":"f-"+first)?.focus(); return; }
     setError("");
     setSending(true);
@@ -1502,8 +1506,8 @@ const PageContatti = () => {
                 <form noValidate onSubmit={e=>{e.preventDefault();submit();}} style={{display:"flex",flexDirection:"column",gap:"1rem"}}>
                   {[
                     {id:"nome",label:"Nome e cognome *",type:"text",ph:"Mario Rossi",ac:"name",req:true},
-                    {id:"email",label:"Email *",type:"email",ph:"mario@azienda.it",ac:"email",req:true},
-                    {id:"tel",label:"Telefono",type:"tel",ph:"Il tuo numero (facoltativo)",ac:"tel",req:false},
+                    {id:"email",label:"Email",type:"email",ph:"mario@azienda.it",ac:"email",req:false},
+                    {id:"tel",label:"Telefono",type:"tel",ph:"Il tuo numero",ac:"tel",req:false,hint:"Lasciane almeno uno: ti ricontattiamo lì."},
                     {id:"azienda",label:"Azienda / Brand",type:"text",ph:"Nome della tua attività",ac:"organization",req:false},
                   ].map(f=>(
                     <div key={f.id}>
@@ -1514,6 +1518,7 @@ const PageContatti = () => {
                         onBlur={e=>e.target.style.borderColor=fieldErr[f.id]?"#ff8888":"var(--b)"}
                       />
                       {errText(f.id,"f-"+f.id)}
+                      {(f as any).hint && <p style={{fontSize:13,color:"var(--m)",marginTop:6,lineHeight:1.5}}>{(f as any).hint}</p>}
                     </div>
                   ))}
                   <div>
