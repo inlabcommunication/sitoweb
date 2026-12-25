@@ -443,7 +443,7 @@ const StatsRow = ({stats}) => (
         <motion.div key={i} initial={{opacity:0,y:16}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.07}}
           style={{borderLeft:".5px solid var(--b)",paddingLeft:"1.5rem"}}>
           <div style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,4vw,3.2rem)",lineHeight:1,color:i===0?"var(--a)":"var(--t)"}}>{s.n}</div>
-          <div style={{fontSize:12,letterSpacing:".1em",textTransform:"uppercase",color:"var(--m)",marginTop:6}}>{s.l}</div>
+          <div style={{fontSize:12,letterSpacing:".1em",textTransform:"uppercase",color:"var(--m)",marginTop:6}}>{s.to ? <Link to={s.to} style={{color:"inherit",textDecoration:"underline",textUnderlineOffset:3}}>{s.l}</Link> : s.l}</div>
         </motion.div>
       ))}
     </div>
@@ -863,7 +863,7 @@ const PageGestioneSocial = () => (
       cta2="Vedi i risultati" cta2to="/clienti"
     />
     <Marquee items={["Analisi","✦","Strategia","✦","Contenuti","✦","Pubblicazione","✦","Ottimizzazione","✦","Crescita","✦"]}/>
-    <StatsRow stats={[{n:"3.2M+",l:"Views generate"},{n:"47",l:"Brand gestiti"},{n:"+280%",l:"Crescita media follower"},{n:"94%",l:"Clienti rinnovano"}]}/>
+    <StatsRow stats={[{n:"95%",l:"Eventi sold out nel 2026 · Masseria Sacramento",to:"/cliente/masseria-sacramento"},{n:"4 mesi",l:"Di agenda piena, secondo il titolare · Inox Racing Puglia",to:"/cliente/inox-racing-puglia"},{n:"1.3M",l:"Visualizzazioni di un reel · Autofficina Putignano",to:"/cliente/nunzio-putignano"}]}/>
  
     {/* Process */}
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
@@ -940,7 +940,7 @@ const PageMetaAds = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi case study" cta2to="/clienti"
     />
     <Marquee items={["Facebook Ads","✦","Instagram Ads","✦","Retargeting","✦","Lead Generation","✦","E-commerce","✦","Brand Awareness","✦"]}/>
-    <StatsRow stats={[{n:"3.2×",l:"ROAS medio clienti"},{n:"-42%",l:"Costo per lead medio"},{n:"28",l:"Campagne attive ora"},{n:"€2M+",l:"Budget gestito"}]}/>
+    <StatsRow stats={[{n:"Contatti",l:"Moduli e messaggi"},{n:"Zona",l:"Pubblico scelto per paese"},{n:"Test",l:"Più versioni a confronto"},{n:"Report",l:"Numeri ogni mese"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -1001,7 +1001,7 @@ const PageSitiWeb = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi portfolio web" cta2to="/clienti"
     />
     <Marquee items={["Design","✦","Sviluppo","✦","SEO","✦","Performance","✦","CMS","✦","E-commerce","✦","Web App","✦"]}/>
-    <StatsRow stats={[{n:"<2s",l:"Tempo di caricamento medio"},{n:"98",l:"Score PageSpeed medio"},{n:"100%",l:"Siti mobile-first"}]}/>
+    <StatsRow stats={[{n:"Su misura",l:"Progettato da zero"},{n:"Telefono",l:"Prima di tutto"},{n:"Google",l:"Pagine curate per la ricerca"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -1062,7 +1062,7 @@ const PageAutomazioniAI = () => (
       cta1="Scopri le possibilità" cta1to="/contatti" cta2="Vedi esempi" cta2to="/clienti"
     />
     <Marquee items={["ChatGPT","✦","Make","✦","Zapier","✦","WhatsApp Business","✦","CRM","✦","Email automatiche","✦","Chatbot","✦"]}/>
-    <StatsRow stats={[{n:"-60%",l:"Tempo su task ripetitivi"},{n:"24/7",l:"Risposte automatiche attive"},{n:"+180%",l:"Lead gestiti senza effort"},{n:"3 sett.",l:"Tempo medio implementazione"}]}/>
+    <StatsRow stats={[{n:"24/7",l:"Risposte automatiche"},{n:"Chat",l:"Assistente sul sito"},{n:"Flussi",l:"Attività ripetitive in automatico"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -1124,7 +1124,7 @@ const PageShooting = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi il portfolio" cta2to="/clienti"
     />
     <Marquee items={["Brand Photography","✦","Product Shooting","✦","Food Photography","✦","Corporate","✦","Reportage","✦","Social Content","✦"]}/>
-    <StatsRow stats={[{n:"200+",l:"Shooting completati"},{n:"47",l:"Brand fotografati"},{n:"100%",l:"Clienti soddisfatti"},{n:"48h",l:"Consegna materiale"}]}/>
+    <StatsRow stats={[{n:"Sul posto",l:"Nella tua attività"},{n:"Web e stampa",l:"Formati pronti"},{n:"Food",l:"Piatti e locali"},{n:"Brand",l:"Persone, spazi e prodotti"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -1139,7 +1139,7 @@ const PageShooting = () => (
             {n:2,title:"Scouting location e organizzazione",desc:"Scegliamo le location più adatte — in studio, in esterno, nella tua sede. Pianifichiamo orari, luce, props e tutto il necessario per uno shooting fluido e produttivo."},
             {n:3,title:"Shooting diretto",desc:"Gestiamo ogni aspetto della giornata di riprese: direzione dei soggetti, luce naturale e artificiale, composizione. Lavoriamo veloce e con metodo."},
             {n:4,title:"Selezione e post-produzione",desc:"Selezioniamo i migliori scatti e li lavoriamo in post-produzione: correzione colore, ritocco, ottimizzazione per web e stampa. Stile coerente con il tuo brand."},
-            {n:5,title:"Consegna e formati multipli",desc:"Consegna entro 48 ore su Google Drive. Formati ottimizzati per social (Instagram, Facebook, LinkedIn), sito web, stampa. File originali sempre disponibili."},
+            {n:5,title:"Consegna e formati multipli",desc:"Consegna su Google Drive. Formati ottimizzati per social (Instagram, Facebook, LinkedIn), sito web, stampa. File originali sempre disponibili."},
           ].map(s=><ProcessStep key={s.n} {...s}/>)}
         </div>
       </div>
@@ -1184,7 +1184,7 @@ const PageVideo = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi i video" cta2to="/clienti"
     />
     <Marquee items={["Reel Instagram","✦","TikTok","✦","YouTube","✦","Video Istituzionale","✦","Spot Pubblicitario","✦","Documentario","✦"]}/>
-    <StatsRow stats={[{n:"3.2M+",l:"Views organiche generate"},{n:"840K",l:"Record su singolo video"},{n:"12",l:"Reel virali prodotti"},{n:"×8",l:"Engagement medio vs media"}]}/>
+    <StatsRow stats={[{n:"1.4M",l:"Reel più visto · Studio Ventimiglia",to:"/cliente/studio-ventimiglia-solution"},{n:"10+",l:"Reel oltre 100 mila visualizzazioni"},{n:"3.2M+",l:"Visualizzazioni dei reel"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -2342,7 +2342,7 @@ const PageBranding = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi i clienti" cta2to="/clienti"
     />
     <Marquee items={["Logo & Naming","✦","Brand Identity","✦","Palette colori","✦","Tono di voce","✦","Brand guidelines","✦","Visual system","✦"]}/>
-    <StatsRow stats={[{n:"100%",l:"Progetti con brand guidelines"},{n:"48h",l:"Prime proposte visive"},{n:"3+",l:"Revisioni incluse"},{n:"∞",l:"File sorgenti consegnati"}]}/>
+    <StatsRow stats={[{n:"Logo",l:"Con tutte le varianti"},{n:"Guida",l:"Regole d'uso del marchio"},{n:"File",l:"Sorgenti inclusi"}]}/>
 
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
