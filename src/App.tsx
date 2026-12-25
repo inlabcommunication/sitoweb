@@ -320,7 +320,7 @@ const Footer = () => {
             </div>
             <p style={{fontSize:13,color:"var(--m)",lineHeight:1.7,maxWidth:260}}>Studio creativo di comunicazione con sede a Castellaneta (TA). Strategia, creatività e tecnologia per far crescere il tuo brand.</p>
             {/* Indirizzo fisso da BUSINESS (stesso valore del JSON-LD), non dalla dashboard */}
-            <a href={BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"flex",alignItems:"center",gap:6,marginTop:"0.5rem",minHeight:44,fontSize:12,color:"var(--m)",width:"fit-content"}}>
+            <a href={BUSINESS.directionsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"flex",alignItems:"center",gap:6,marginTop:"0.5rem",minHeight:44,fontSize:12,color:"var(--m)",width:"fit-content"}}>
               <MapPin size={12}/> {BUSINESS.street}, {BUSINESS.city} (TA)
             </a>
             {/* NAP visibile su ogni pagina (richiesta SEO 01/10): stessi valori del JSON-LD */}
@@ -357,7 +357,6 @@ const Footer = () => {
           <div style={{display:"flex",gap:"1.5rem"}}>
             {[
               {label:"Instagram",url:"https://www.instagram.com/inlab.communication/"},
-              {label:"LinkedIn",url:"https://www.linkedin.com/company/inlab-communication/"},
               {label:"Facebook",url:"https://www.facebook.com/inlab.communication"},
             ].map(s=>(
               <a key={s.label} href={s.url} target="_blank" rel="noreferrer noopener" className="foot-link" style={{fontSize:12,letterSpacing:".14em",textTransform:"uppercase",color:"var(--m)",transition:"color .2s"}}
@@ -1822,7 +1821,7 @@ const DoveSiamo = () => (
   <div>
     <p className="section-label">Dove siamo</p>
     <p style={{fontSize:16,color:"var(--t)",lineHeight:1.7,marginBottom:".6rem"}}>InLab Communication — {BUSINESS.street}, {BUSINESS.postalCode} {BUSINESS.city} (TA)</p>
-    <a href={BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"inline-flex",alignItems:"center",gap:6,minHeight:44,fontSize:14,color:"var(--a)"}}>
+    <a href={BUSINESS.directionsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"inline-flex",alignItems:"center",gap:6,minHeight:44,fontSize:14,color:"var(--a)"}}>
       <MapPin size={14}/> Apri in Google Maps <ArrowUpRight size={13}/>
     </a>
   </div>
