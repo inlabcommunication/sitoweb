@@ -45,7 +45,7 @@ import { DEFAULT_CASES, isPublishedCase, hasPublishedCase } from "./data/caseStu
 import { AnimatedStats, FinalCTA } from "./sections/StatsAndCTA";
 import { GoogleReviews } from "./components/GoogleReviews";
 import { cld, cldVideo, cldVideoPoster } from "./lib/media";
-import { workAlt } from "./lib/altText";
+import { workAlt, reelAlt } from "./lib/altText";
 import { CONTACTS, serverMessage } from "./lib/serverMessage";
 // Pagine dei casi studio caricate solo quando servono (chunk separato)
 const CasePage = lazy(() => import("./pages/CaseStudyPages").then(m => ({ default: m.CasePage })));
@@ -178,6 +178,7 @@ const G = () => (
       .chat-bubble{display:none!important}
       /* area di tocco di almeno 44 px per i link del footer (richiesta analista, approvata) */
       footer .foot-link{display:inline-flex;align-items:center;min-height:44px}
+      .riga-link::after{content:"";position:absolute;inset:0}
       .foot-list{gap:0!important}
     }
     @media(max-width:480px){
@@ -277,7 +278,7 @@ const Navbar = () => {
         </div>
  
         <div style={{display:"flex",gap:10,alignItems:"center"}}>
-          <Link to="/contatti"><button className="btn btn-p" style={{padding:"11px 22px"}}>Parliamo <ArrowUpRight size={13}/></button></Link>
+          <a href="/contatti" className="btn btn-p" style={{padding:"11px 22px"}} onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"nav"}); linkClick(()=>go("/contatti"))(e);}}>Parliamo <ArrowUpRight size={13}/></a>
           <button ref={menuBtn} className="show-mob" aria-label={open?"Chiudi menu":"Apri menu"} aria-expanded={open} aria-controls="menu-mobile"
             style={{display:"none",background:"none",border:"none",color:"var(--t)",minWidth:44,minHeight:44,padding:10,alignItems:"center",justifyContent:"center",cursor:"pointer"}} onClick={()=>setOpen(!open)}>
             {open?<X size={24}/>:<Menu size={24}/>}
@@ -319,7 +320,7 @@ const Footer = () => {
             </div>
             <p style={{fontSize:13,color:"var(--m)",lineHeight:1.7,maxWidth:260}}>Studio creativo di comunicazione con sede a Castellaneta (TA). Strategia, creatività e tecnologia per far crescere il tuo brand.</p>
             {/* Indirizzo fisso da BUSINESS (stesso valore del JSON-LD), non dalla dashboard */}
-            <a href={BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"flex",alignItems:"center",gap:6,marginTop:"0.5rem",minHeight:44,fontSize:12,color:"var(--m)",width:"fit-content"}}>
+            <a href={BUSINESS.directionsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"flex",alignItems:"center",gap:6,marginTop:"0.5rem",minHeight:44,fontSize:12,color:"var(--m)",width:"fit-content"}}>
               <MapPin size={12}/> {BUSINESS.street}, {BUSINESS.city} (TA)
             </a>
             {/* NAP visibile su ogni pagina (richiesta SEO 01/10): stessi valori del JSON-LD */}
@@ -356,7 +357,6 @@ const Footer = () => {
           <div style={{display:"flex",gap:"1.5rem"}}>
             {[
               {label:"Instagram",url:"https://www.instagram.com/inlab.communication/"},
-              {label:"LinkedIn",url:"https://www.linkedin.com/company/inlab-communication/"},
               {label:"Facebook",url:"https://www.facebook.com/inlab.communication"},
             ].map(s=>(
               <a key={s.label} href={s.url} target="_blank" rel="noreferrer noopener" className="foot-link" style={{fontSize:12,letterSpacing:".14em",textTransform:"uppercase",color:"var(--m)",transition:"color .2s"}}
@@ -425,8 +425,8 @@ const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,anchor,anc
           {sub && <p style={{maxWidth:440,fontSize:17,lineHeight:1.75,color:"var(--m)",fontWeight:300}}>{sub}</p>}
           {sub2 && <p style={{maxWidth:440,fontSize:17,lineHeight:1.75,color:"var(--m)",fontWeight:300,marginTop:"1rem"}}>{sub2}</p>}
           <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
-            {cta1 && <button className="btn btn-p" onClick={()=>cta1to&&go(cta1to)}>{cta1} <ArrowRight size={14}/></button>}
-            {cta2 && <button className="btn btn-g" onClick={()=>cta2to&&go(cta2to)}>{cta2}</button>}
+            {cta1 && (cta1to ? <a href={cta1to} className="btn btn-p" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero"}); linkClick(()=>go(cta1to))(e);}}>{cta1} <ArrowRight size={14}/></a> : <button className="btn btn-p">{cta1} <ArrowRight size={14}/></button>)}
+            {cta2 && (cta2to ? <a href={cta2to} className="btn btn-g" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero"}); linkClick(()=>go(cta2to))(e);}}>{cta2}</a> : <button className="btn btn-g">{cta2}</button>)}
             {/* H1 (analisi CRO 14/12): link a un'ancora della stessa pagina, es. «Vai al modulo» su /contatti */}
             {anchor && <a href={anchor} className="btn btn-p">{anchorLabel} <ArrowRight size={14} style={{transform:"rotate(90deg)"}}/></a>}
           </div>
@@ -718,7 +718,9 @@ const PageHome = () => {
   return (
     <>
       <HeroFlow
-        onPrimaryCta={() => go("/contatti")}
+        onPrimaryCta={() => go("/clienti")}
+        primaryHref="/clienti"
+        primaryCta="home_lavori"
         tag={hero.tag}
         description={hero.description}
         ctaPrimary={hero.cta?.primary}
@@ -788,7 +790,7 @@ const PageHome = () => {
 
       {/* CTA FINALE */}
       <GoogleReviews/>
-      <FinalCTA onClick={() => go("/contatti")} />
+      <FinalCTA href="/contatti" cta="home_finale" onClick={() => go("/contatti")} />
     </>
   );
 };
@@ -1308,7 +1310,7 @@ const PageChiSiamo = () => {
               <motion.div key={i} className="card" initial={{opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.1}}
                 style={{padding:"2.5rem"}}>
                 <div style={{display:"flex",alignItems:"center",gap:"1rem",marginBottom:"1.5rem"}}>
-                  <div style={{width:56,height:56,background:"rgba(205,178,255,0.12)",border:".5px solid rgba(205,178,255,.3)",borderRadius:"50%",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:"var(--fd)",fontSize:22,color:"var(--a)"}}>
+                  <div style={{width:56,height:56,flexShrink:0,background:"rgba(205,178,255,0.12)",border:".5px solid rgba(205,178,255,.3)",borderRadius:"50%",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:"var(--fd)",fontSize:22,color:"var(--a)"}}>
                     {p.photo ? <img src={cld(p.photo, 400)} alt={p.name} style={{width:"100%",height:"100%",objectFit:"cover",borderRadius:"50%"}}/> : p.initials}
                   </div>
                   <div>
@@ -1375,29 +1377,52 @@ const PageContatti = () => {
   const [honeypot,setHoneypot]=useState("");
   // Token firmato dal server all'apertura del modulo (anti-bot sul tempo di compilazione)
   const formToken=React.useRef("");
+  const tokenAt=React.useRef(0);
+  const TOKEN_MAX_AGE=12*60*60*1000; // un codice più vecchio di 12 ore il server lo scarta
   const getFormToken=async()=>{
     if(formToken.current) return formToken.current;
-    try{ const r=await fetch('/api/lead'); const d=await r.json(); formToken.current=String(d.token||""); }catch{ /* riprova all'invio */ }
+    try{ const r=await fetch('/api/lead'); const d=await r.json(); formToken.current=String(d.token||""); if(formToken.current) tokenAt.current=Date.now(); }catch{ /* riprova all'invio */ }
     return formToken.current;
   };
   useEffect(()=>{ getFormToken(); },[]);
-  // Se il token non era arrivato all'apertura, lo chiede ora e attende il tempo minimo
+  // Codice mancante o vecchio: se ne chiede uno nuovo (due tentativi) e si attende il tempo minimo.
+  // Se non arriva, "" e l'invio non parte (prima il server scartava e il visitatore leggeva «inviato»).
   const tokenForSubmit=async()=>{
-    if(formToken.current) return formToken.current;
-    const t=await getFormToken();
+    if(formToken.current && Date.now()-tokenAt.current<TOKEN_MAX_AGE) return formToken.current;
+    formToken.current="";
+    const t=(await getFormToken()) || (await getFormToken());
+    if(!t) return "";
     await new Promise(r=>setTimeout(r,3200));
     return t;
   };
   const [sent,setSent]=useState(false);
+  // Dopo l'invio la conferma va in vista (da telefono restava fuori dallo schermo)
+  const okRef=React.useRef<HTMLHeadingElement>(null);
+  useEffect(()=>{ if(!sent) return; document.getElementById("modulo")?.scrollIntoView({block:"start",behavior:"instant" as ScrollBehavior}); okRef.current?.focus({preventScroll:true}); },[sent]);
   const [error,setError]=useState("");
+  // Performance 07/12: errori campo per campo (testo sotto il campo, aria-invalid, focus sul primo da correggere)
+  const [fieldErr,setFieldErr]=useState<Record<string,string>>({});
+  const errText=(k:string,id:string)=>fieldErr[k]?<p id={id+"-err"} style={{fontSize:14,color:"#ff8888",marginTop:6,lineHeight:1.5}}>{fieldErr[k]}</p>:null;
+  const errProps=(k:string,id:string)=>fieldErr[k]?{"aria-invalid":true,"aria-describedby":id+"-err"}:{};
+  const border=(k:string)=>fieldErr[k]?"1px solid #ff8888":".5px solid var(--b)";
+  const edit=(k:string,v:unknown)=>{setForm({...form,[k]:v}); if(fieldErr[k]) setFieldErr({...fieldErr,[k]:""});};
   const [sending,setSending]=useState(false);
   const submit=async()=>{
-    if(!form.nome||!form.email||!form.msg){setError("Compila i campi obbligatori (nome, email, messaggio)."); return;}
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)){setError("Inserisci un indirizzo email valido."); return;}
-    if(!form.privacy){setError("Accetta la privacy policy per inviare."); return;}
+    if(sending) return; // un solo invio alla volta (anche con Invio dalla tastiera)
+    const fe:Record<string,string>={};
+    if(!form.nome.trim()) fe.nome="Scrivi il tuo nome.";
+    if(!form.email.trim()) fe.email="Scrivi la tua email.";
+    else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) fe.email="Questa email non sembra completa: controlla la @ e il dominio (es. nome@azienda.it).";
+    if(!form.msg.trim()) fe.msg="Raccontaci in breve il progetto.";
+    if(!form.privacy) fe.privacy="Per inviare serve accettare la privacy policy.";
+    setFieldErr(fe);
+    const first=["nome","email","msg","privacy"].find(k=>fe[k]);
+    if(first){ setError(""); document.getElementById(first==="privacy"?"privacy":"f-"+first)?.focus(); return; }
     setError("");
     setSending(true);
     try {
+      const token = await tokenForSubmit();
+      if (!token) { setError("Invio non riuscito. Riprova tra qualche istante, oppure scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319."); return; }
       // Il lead viene salvato dal server (/api/lead), con controlli anti-spam
       const r = await fetch('/api/lead', {
         method: 'POST',
@@ -1405,7 +1430,7 @@ const PageContatti = () => {
         body: JSON.stringify({
           name: form.nome, email: form.email, phone: form.tel, company: form.azienda,
           service: form.servizio, howFound: form.come, message: form.msg, privacy: form.privacy,
-          website: honeypot, formToken: await tokenForSubmit(), page: window.location.pathname, attribution: getAttribution(),
+          website: honeypot, formToken: token, page: window.location.pathname, attribution: getAttribution(),
         }),
       });
       // M1: con un errore si mostra il messaggio del server (tetto pieno, database fermo: email e telefono)
@@ -1442,11 +1467,11 @@ const PageContatti = () => {
               ...(contact.location ? [{icon:<MapPin size={18}/>,label:"Sede",val:contact.location,href:""}] : []),
             ].filter((c: any) => c.val).map((c: any,i: number)=>(
               <motion.div key={i} initial={{opacity:0,x:-16}} whileInView={{opacity:1,x:0}} viewport={{once:true}} transition={{delay:i*.1}}
-                style={{display:"flex",gap:"1rem",alignItems:"flex-start",padding:"1.2rem 0",borderBottom:".5px solid var(--b)"}}>
+                style={{position:"relative",display:"flex",gap:"1rem",alignItems:"flex-start",padding:"1.2rem 0",borderBottom:".5px solid var(--b)"}}>
                 <div style={{width:40,height:40,background:"rgba(205,178,255,0.08)",border:".5px solid rgba(205,178,255,.2)",borderRadius:10,display:"flex",alignItems:"center",justifyContent:"center",color:"var(--a)",flexShrink:0}}>{c.icon}</div>
                 <div>
                   <div style={{fontSize:12,letterSpacing:".15em",textTransform:"uppercase",color:"var(--m)",marginBottom:2}}>{c.label}</div>
-                  {c.href ? <a href={c.href} style={{fontSize:16,fontWeight:400,color:"var(--t)",textDecoration:"none"}}>{c.val}</a> : <div style={{fontSize:16,fontWeight:400}}>{c.val}</div>}
+                  {c.href ? <a href={c.href} className="riga-link" style={{fontSize:16,fontWeight:400,color:"var(--t)",textDecoration:"none"}}>{c.val}</a> : <div style={{fontSize:16,fontWeight:400}}>{c.val}</div>}
                 </div>
               </motion.div>
             ))}
@@ -1466,20 +1491,29 @@ const PageContatti = () => {
             {!sent ? (
               <>
                 <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,3.5vw,3rem)",lineHeight:.9,marginBottom:"2rem"}}>RACCONTACI<br/><span className="stroke">IL PROGETTO</span></h2>
-                <div style={{display:"flex",flexDirection:"column",gap:"1rem"}}>
+                {/* campo trappola anti-bot: invisibile alle persone. Nome senza significato
+                    apposta: con "website" la compilazione automatica (es. Safari) lo riempiva
+                    e il server scartava in silenzio richieste vere. Sta FUORI dal <form>
+                    (Analista 09/12): la compilazione automatica lavora sui campi del form */}
+                <input type="text" name="inlab_hp_field" value={honeypot} onChange={e=>setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true"
+                  data-1p-ignore="" data-lpignore="true"
+                  style={{position:"absolute",left:"-10000px",width:1,height:1,opacity:0}}/>
+                {/* Performance 07/12: <form> vero (Invio dalla tastiera, compilazione automatica); noValidate per tenere i nostri messaggi */}
+                <form noValidate onSubmit={e=>{e.preventDefault();submit();}} style={{display:"flex",flexDirection:"column",gap:"1rem"}}>
                   {[
                     {id:"nome",label:"Nome e cognome *",type:"text",ph:"Mario Rossi",ac:"name",req:true},
                     {id:"email",label:"Email *",type:"email",ph:"mario@azienda.it",ac:"email",req:true},
-                    {id:"tel",label:"Telefono",type:"tel",ph:"+39 329 565 4319",ac:"tel",req:false},
+                    {id:"tel",label:"Telefono",type:"tel",ph:"Il tuo numero (facoltativo)",ac:"tel",req:false},
                     {id:"azienda",label:"Azienda / Brand",type:"text",ph:"Nome della tua attività",ac:"organization",req:false},
                   ].map(f=>(
                     <div key={f.id}>
                       <label htmlFor={"f-"+f.id} style={{fontSize:12,fontWeight:500,letterSpacing:".13em",textTransform:"uppercase",color:"var(--m)",display:"block",marginBottom:6}}>{f.label}</label>
-                      <input id={"f-"+f.id} className="form-field" autoComplete={f.ac} required={f.req} aria-required={f.req} type={f.type} placeholder={f.ph} value={(form as any)[f.id]} onChange={e=>setForm({...form,[f.id]:e.target.value})}
-                        style={{width:"100%",background:"rgba(255,255,255,0.04)",border:".5px solid var(--b)",borderRadius:12,padding:"12px 16px",color:"var(--t)",fontSize:16,fontFamily:"var(--fb)",transition:"border-color .2s"}}
+                      <input id={"f-"+f.id} className="form-field" autoComplete={f.ac} required={f.req} aria-required={f.req} {...errProps(f.id,"f-"+f.id)} type={f.type} placeholder={f.ph} value={(form as any)[f.id]} onChange={e=>edit(f.id,e.target.value)}
+                        style={{width:"100%",background:"rgba(255,255,255,0.04)",border:border(f.id),borderRadius:12,padding:"12px 16px",color:"var(--t)",fontSize:16,fontFamily:"var(--fb)",transition:"border-color .2s"}}
                         onFocus={e=>e.target.style.borderColor="rgba(205,178,255,.4)"}
-                        onBlur={e=>e.target.style.borderColor="var(--b)"}
+                        onBlur={e=>e.target.style.borderColor=fieldErr[f.id]?"#ff8888":"var(--b)"}
                       />
+                      {errText(f.id,"f-"+f.id)}
                     </div>
                   ))}
                   <div>
@@ -1501,36 +1535,35 @@ const PageContatti = () => {
                   </div>
                   <div>
                     <label htmlFor="f-msg" style={{fontSize:12,fontWeight:500,letterSpacing:".13em",textTransform:"uppercase",color:"var(--m)",display:"block",marginBottom:6}}>Raccontaci il progetto *</label>
-                    {/* campo trappola anti-bot: invisibile alle persone. Nome senza significato
-                        apposta: con "website" la compilazione automatica (es. Safari) lo riempiva
-                        e il server scartava in silenzio richieste vere */}
-                    <input type="text" name="inlab_hp_field" value={honeypot} onChange={e=>setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true"
-                      style={{position:"absolute",left:"-10000px",width:1,height:1,opacity:0}}/>
-                    <textarea id="f-msg" className="form-field" required aria-required="true" rows={4} placeholder="Cosa stai cercando? Qual è il tuo obiettivo?" value={form.msg} onChange={e=>setForm({...form,msg:e.target.value})}
-                      style={{width:"100%",background:"rgba(255,255,255,0.04)",border:".5px solid var(--b)",borderRadius:12,padding:"12px 16px",color:"var(--t)",fontSize:16,fontFamily:"var(--fb)",resize:"vertical",transition:"border-color .2s"}}
+                    <textarea id="f-msg" className="form-field" required aria-required="true" {...errProps("msg","f-msg")} rows={4} placeholder="Cosa stai cercando? Qual è il tuo obiettivo?" value={form.msg} onChange={e=>edit("msg",e.target.value)}
+                      style={{width:"100%",background:"rgba(255,255,255,0.04)",border:border("msg"),borderRadius:12,padding:"12px 16px",color:"var(--t)",fontSize:16,fontFamily:"var(--fb)",resize:"vertical",transition:"border-color .2s"}}
                       onFocus={e=>e.target.style.borderColor="rgba(205,178,255,.4)"}
-                      onBlur={e=>e.target.style.borderColor="var(--b)"}
+                      onBlur={e=>e.target.style.borderColor=fieldErr.msg?"#ff8888":"var(--b)"}
                     />
+                    {errText("msg","f-msg")}
                   </div>
+                  <div>
                   <div style={{display:"flex",alignItems:"flex-start",gap:10}}>
-                    <input type="checkbox" id="privacy" checked={form.privacy} onChange={e=>setForm({...form,privacy:e.target.checked})}
+                    <input type="checkbox" id="privacy" {...errProps("privacy","privacy")} checked={form.privacy} onChange={e=>edit("privacy",e.target.checked)}
                       style={{marginTop:3,accentColor:"var(--a)",width:14,height:14,flexShrink:0}}/>
                     <label htmlFor="privacy" style={{fontSize:12,color:"var(--m)",lineHeight:1.6,cursor:"pointer"}}>
                       Ho letto e accetto la <a href="/privacy" target="_blank" rel="noopener" style={{color:"var(--a)",textDecoration:"underline"}}>privacy policy</a>. I dati forniti saranno utilizzati esclusivamente per rispondere alla richiesta.
                     </label>
                   </div>
-                  {error && <div role="alert" style={{fontSize:12,color:"#ff8888",padding:"10px 14px",background:"rgba(255,100,100,0.08)",borderRadius:10,border:".5px solid rgba(255,100,100,0.2)"}}>{error}</div>}
-                  <button className="btn btn-p" style={{width:"100%",justifyContent:"center",padding:"16px",fontSize:12,marginTop:"0.5rem",opacity:sending?0.6:1,pointerEvents:sending?"none":"auto"}} onClick={submit} disabled={sending}>
+                  {errText("privacy","privacy")}
+                  </div>
+                  {error && <div role="alert" style={{fontSize:14,color:"#ff8888",padding:"10px 14px",background:"rgba(255,100,100,0.08)",borderRadius:10,border:".5px solid rgba(255,100,100,0.2)"}}>{error}</div>}
+                  <button type="submit" className="btn btn-p" style={{width:"100%",justifyContent:"center",padding:"16px",fontSize:12,marginTop:"0.5rem",opacity:sending?0.6:1,pointerEvents:sending?"none":"auto"}} disabled={sending}>
                     {sending ? "Invio in corso…" : <>Invia messaggio <ArrowRight size={15}/></>}
                   </button>
-                </div>
+                </form>
               </>
             ) : (
               <motion.div initial={{opacity:0,y:16}} animate={{opacity:1,y:0}} style={{textAlign:"center",padding:"2rem 0"}}>
                 <div style={{width:60,height:60,background:"rgba(205,178,255,0.12)",border:".5px solid rgba(205,178,255,.3)",borderRadius:"50%",display:"flex",alignItems:"center",justifyContent:"center",margin:"0 auto 1.5rem",color:"var(--a)"}}>
                   <Check size={28}/>
                 </div>
-                <h3 style={{fontFamily:"var(--fd)",fontSize:"2.5rem",marginBottom:".8rem"}}>MESSAGGIO INVIATO!</h3>
+                <h3 ref={okRef} tabIndex={-1} style={{fontFamily:"var(--fd)",fontSize:"2.5rem",marginBottom:".8rem",outline:"none"}}>MESSAGGIO INVIATO!</h3>
                 <p style={{fontSize:14,color:"var(--m)",lineHeight:1.7}}>Grazie, abbiamo ricevuto la tua richiesta. Ti ricontatteremo per capire meglio il progetto e valutare la direzione più adatta.</p>
               </motion.div>
             )}
@@ -1598,7 +1631,7 @@ const PageAgenziaCitta = ({city}: {city: string}) => {
               ? "InLab Communication ha sede a Castellaneta: seguiamo social, video, campagne, siti web e branding per le attività del paese e di Castellaneta Marina, con strategia su misura, lavoro fatto da noi e risultati che misuriamo insieme."
               : `InLab Communication segue social, video, campagne, siti web e branding per attività di ${city} e della ${provincia}, da Castellaneta: strategia su misura, lavoro fatto da noi e risultati che misuriamo insieme.`}
           </p>
-          <button className="btn btn-p" onClick={()=>go("/contatti")}>Richiedi un preventivo gratuito <ArrowRight size={14}/></button>
+          <a href="/contatti" className="btn btn-p" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero_agenzia"}); linkClick(()=>go("/contatti"))(e);}}>Richiedi un preventivo gratuito <ArrowRight size={14}/></a>
         </div>
       </section>
 
@@ -1788,7 +1821,7 @@ const DoveSiamo = () => (
   <div>
     <p className="section-label">Dove siamo</p>
     <p style={{fontSize:16,color:"var(--t)",lineHeight:1.7,marginBottom:".6rem"}}>InLab Communication — {BUSINESS.street}, {BUSINESS.postalCode} {BUSINESS.city} (TA)</p>
-    <a href={BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"inline-flex",alignItems:"center",gap:6,minHeight:44,fontSize:14,color:"var(--a)"}}>
+    <a href={BUSINESS.directionsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"inline-flex",alignItems:"center",gap:6,minHeight:44,fontSize:14,color:"var(--a)"}}>
       <MapPin size={14}/> Apri in Google Maps <ArrowUpRight size={13}/>
     </a>
   </div>
@@ -1931,8 +1964,8 @@ const PageCittaSEO = ({city, service}) => {
           </motion.p>
           <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
             {/* GS-3 (Nicola 23/11): "consulenza gratuita" solo sulle pagine gestione social, per misurarne l'effetto */}
-            <button className="btn btn-p" onClick={()=>go(svc.slug==="gestione-social"?CONTACT_GS:"/contatti")}>{svc.slug==="gestione-social"?"Richiedi una consulenza gratuita":"Richiedi un preventivo gratuito"} <ArrowRight size={14}/></button>
-            <button className="btn btn-g" onClick={()=>go("/"+svc.slug)}>Scopri il servizio</button>
+            <a href={svc.slug==="gestione-social"?CONTACT_GS:"/contatti"} className="btn btn-p" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero_citta"}); linkClick(()=>go(svc.slug==="gestione-social"?CONTACT_GS:"/contatti"))(e);}}>{svc.slug==="gestione-social"?"Richiedi una consulenza gratuita":"Richiedi un preventivo gratuito"} <ArrowRight size={14}/></a>
+            <a href={"/"+svc.slug} className="btn btn-g" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero_citta"}); linkClick(()=>go("/"+svc.slug))(e);}}>Scopri il servizio</a>
           </div>
         </div>
       </section>
@@ -2186,7 +2219,7 @@ const PageCliente = ({id}: {id: string}) => {
           <div style={{maxWidth:1280,margin:"0 auto"}}>
             <p className="section-label">Reel</p>
             <h2 className="h2-mob" style={{fontFamily:"var(--fd)",fontSize:"clamp(2.6rem,5vw,5rem)",lineHeight:.9,marginBottom:"2.5rem"}}>CONTENUTI<br/><span className="stroke">VIRALI</span></h2>
-            <ReelsGrid reels={reels}/>
+            <ReelsGrid reels={reels} alt={reelAlt(client)}/>
           </div>
         </section>
       )}
@@ -2258,7 +2291,7 @@ const PageCasiStudio = () => {
       <ClientsWall showHeader={false} onClientClick={(id) => go(`/cliente/${id}`)} />
       <CaseStudiesSection onCaseClick={(id) => go("/casi-studio/" + id)} />
       <OtherClients />
-      <FinalCTA href="/contatti" onClick={() => go("/contatti")} />
+      <FinalCTA href="/contatti" cta="clienti_finale" onClick={() => go("/contatti")} />
     </>
   );
 };
@@ -2464,8 +2497,8 @@ export default function App({ ssrPath }: { ssrPath?: string } = {}) {
     // prima dell'avvio (index.html).
     requestAnimationFrame(() => document.documentElement.classList.add('hy'));
     loadContent();
+    initGa(); // prima: legge ?escludimi=1 prima che le statistiche interne contino la visita
     initAnalytics();
-    initGa();
     const onPop = () => setRoute(getCurrentPath());
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
@@ -2476,7 +2509,9 @@ export default function App({ ssrPath }: { ssrPath?: string } = {}) {
   useEffect(() => {
     if (firstRoute.current) { firstRoute.current = false; return; }
     trackPageview();
-    window.scrollTo({top:0,behavior:"smooth"});
+    // "instant": con "smooth" motion ripristinava lo scorrimento e la pagina nuova si apriva a metà
+    window.scrollTo({top:0,behavior:"instant" as ScrollBehavior});
+    document.getElementById("contenuto")?.focus({preventScroll:true});
   }, [route]);
 
   const go=useCallback((to)=>navigate(to),[]);

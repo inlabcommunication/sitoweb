@@ -2,6 +2,7 @@ import type { Firestore } from 'firebase/firestore/lite';
 import { isFirebaseConfigured } from './firebaseConfig';
 import { getLiteDb, liteFirestore } from './firestoreLite';
 import { newSessionId } from './sessionId';
+import { disableGa } from './ga';
 
 // Riferimenti risolti dopo il primo caricamento lazy di Firestore lite, così
 // session_end (su pagehide) può scrivere in modo sincrono.
@@ -72,9 +73,9 @@ const writeFlag = (v: string) => {
   }
 };
 export const isTrackingDisabled = () => readFlag() === '1';
-export const setTrackingDisabled = (off: boolean) => writeFlag(off ? '1' : '0');
+export const setTrackingDisabled = (off: boolean) => { writeFlag(off ? '1' : '0'); if (off) disableGa(); };
 /** Admin in dashboard: il dispositivo smette di essere contato, se non c'è già una scelta esplicita. */
-export const disableTrackingForAdmin = () => { if (readFlag() === null) writeFlag('1'); };
+export const disableTrackingForAdmin = () => { if (readFlag() === null) { writeFlag('1'); disableGa(); } };
 
 // Visitatori non umani (richiesta di Nicola 25/10): bot e crawler, browser
 // automatici o headless, Lighthouse/PageSpeed. Calcolato una volta sola.

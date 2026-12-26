@@ -3,7 +3,7 @@ import type React from 'react';
 import { motion } from 'motion/react';
 import { BarChart3, Users, Edit3, LogOut, ExternalLink, Settings2, FolderOpen, Newspaper } from 'lucide-react';
 import { auth, db, isFirebaseConfigured } from '../lib/firebase';
-import { doc, getDoc } from 'firebase/firestore';
+import { doc, getDoc, collection, query, where, getCountFromServer } from 'firebase/firestore';
 import { signInWithEmailAndPassword, signOut, onAuthStateChanged } from 'firebase/auth';
 import { Analytics } from './Analytics';
 import { Leads } from './Leads';
@@ -36,6 +36,16 @@ const DashboardStyles = () => (
     .btn-g:hover { border-color: rgba(255,255,255,.3); }
     .section-label { font-size: 10px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--m); }
     .tag-a { background: rgba(205,178,255,.12); color: var(--a); border: .5px solid rgba(205,178,255,.25); display: inline-block; padding: 3px 10px; border-radius: 100px; font-size: 10px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; }
+    /* Telefono: il menu va a capo sotto il logo e scorre in orizzontale */
+    @media (max-width: 700px) {
+      .dash-head { height: auto !important; flex-wrap: wrap; padding: 8px 1rem !important; row-gap: 6px; }
+      .dash-head > div:first-child { flex: 1 1 100%; min-width: 0; order: 2; }
+      .dash-head > div:first-child > a { display: none !important; }
+      .dash-nav { overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; -webkit-overflow-scrolling: touch; max-width: 100%; }
+      .dash-nav::-webkit-scrollbar { display: none; }
+      .dash-nav > button { flex: 0 0 auto; white-space: nowrap; min-height: 40px; }
+      .dash-head > div:last-child { order: 1; margin-left: auto; }
+    }
   `}</style>
 );
 
@@ -45,7 +55,15 @@ export const AdminApp = () => {
   const [user, setUser] = useState<any>(null);
   const [checking, setChecking] = useState(true);
   const [isAdmin, setIsAdmin] = useState(false);
-  const [tab, setTab] = useState<Tab>('analytics');
+  const [tab, setTab] = useState<Tab>('leads');
+  // Lead nuovi: una sola richiesta di conteggio (numero accanto a «Lead» e nel titolo della scheda)
+  const [newLeads, setNewLeads] = useState<number | null>(null);
+  const countNew = async () => {
+    if (!db) return;
+    try { setNewLeads((await getCountFromServer(query(collection(db, 'leads'), where('status', '==', 'new')))).data().count); } catch { /* il numero è facoltativo */ }
+  };
+  useEffect(() => { if (isAdmin) countNew(); }, [isAdmin]);
+  useEffect(() => { document.title = newLeads ? `(${newLeads}) Lead – InLab` : 'Dashboard – InLab'; }, [newLeads]);
 
   useEffect(() => {
     // La dashboard non deve finire su Google
@@ -91,7 +109,7 @@ export const AdminApp = () => {
       <DashboardStyles />
 
       {/* ── Navbar ── */}
-      <header style={{
+      <header className="dash-head" style={{
         position: 'sticky', top: 0, zIndex: 50,
         background: 'rgba(30,29,29,0.97)', backdropFilter: 'blur(12px)',
         borderBottom: '.5px solid var(--b)', padding: '0 2rem',
@@ -107,7 +125,7 @@ export const AdminApp = () => {
           </a>
 
           {/* Nav */}
-          <nav style={{ display: 'flex', gap: 2 }}>
+          <nav className="dash-nav" style={{ display: 'flex', gap: 2 }}>
             {NAV_TABS.map(t => (
               <button key={t.id} onClick={() => setTab(t.id)}
                 style={{
@@ -123,6 +141,7 @@ export const AdminApp = () => {
                   position: 'relative',
                 }}>
                 {t.icon} {t.label}
+                {t.id === 'leads' && !!newLeads && <span aria-label={`${newLeads} nuovi`} style={{ marginLeft: 2, minWidth: 18, height: 18, padding: '0 5px', borderRadius: 100, background: 'var(--a)', color: '#000', fontSize: 10, fontWeight: 700, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', letterSpacing: 0 }}>{newLeads}</span>}
                 {/* Indicatore attivo */}
                 {tab === t.id && (
                   <span style={{ position: 'absolute', bottom: 0, left: '50%', transform: 'translateX(-50%)', width: 20, height: 2, background: 'var(--a)', borderRadius: 2 }} />
@@ -151,7 +170,7 @@ export const AdminApp = () => {
       {/* ── Contenuto ── */}
       <motion.div key={tab} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.18 }}>
         {tab === 'analytics' && <Analytics />}
-        {tab === 'leads'     && <Leads />}
+        {tab === 'leads'     && <Leads onStatusChange={countNew} />}
         {tab === 'editor'    && <ContentEditor />}
         {tab === 'blog'      && <BlogEditor />}
         {tab === 'archivio'  && <MediaLibraryPage />}
