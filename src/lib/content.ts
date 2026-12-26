@@ -85,6 +85,13 @@ export const slimForPage = (saved: any) => {
     const items = out?.[key]?.items;
     if (Array.isArray(items)) out = { ...out, [key]: { ...out[key], items: slimReels(items) } };
   }
+  // Cifre dei casi studio «da confermare»: il sito non le mostra, quindi non vanno nemmeno nel JSON
+  // della pagina. Solo qui (non nei dati salvati): la dashboard le conserva finché Nicola non le conferma.
+  const cases = out?.cases?.items;
+  if (Array.isArray(cases)) out = { ...out, cases: { ...out.cases, items: cases.map((cs: any) => !Array.isArray(cs?.blocks) ? cs : {
+    ...cs,
+    blocks: cs.blocks.map((b: any) => b?.type === 'stats' && /da confermare/i.test(String(b.note || '')) ? { ...b, items: [], note: '' } : b),
+  }) } };
   return out;
 };
 
