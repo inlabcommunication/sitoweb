@@ -1785,7 +1785,7 @@ const PageAgenziaCitta = ({city}: {city: string}) => {
         </section>
       )}
 
-      {info && <CityDetails info={info} hasClients={localClients.length>0}/>}
+      {info && <CityDetails info={info} hasClients={localClients.length>0||localCases.length>0}/>}
 
       {isHome && (
         <section style={{padding:"5rem 2rem",borderBottom:".5px solid var(--b)"}}>
@@ -2060,7 +2060,7 @@ const PageCittaSEO = ({city, service}) => {
         </section>
       )}
 
-      {info && <CityDetails info={info} hasClients={localClients.length>0}/>}
+      {info && <CityDetails info={info} hasClients={localClients.length>0||localCases.length>0}/>}
 
       {AGENCY_CITIES.includes(cityName) && (
         <section style={{padding:"3rem 2rem",borderBottom:".5px solid var(--b)"}}>
