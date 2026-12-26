@@ -234,6 +234,12 @@ const identityFix = (content: any) => {
   const out = { ...content };
   if (String(out?.hero?.tag || '').trim() === oldTag) out.hero = { ...out.hero, tag: newTag };
   if (String(out?.brand?.fullLocation || '').trim() === oldLoc) out.brand = { ...out.brand, fullLocation: newLoc };
+  // Il vecchio «record» da 840 mila contraddice il reel da 1,4 milioni di /video (Direttore 26/12):
+  // vale solo per il valore vecchio esatto, un numero diverso scritto in dashboard resta com'è.
+  if (Array.isArray(out?.stats) && out.stats.some((x: any) => Number(x?.value) === 840000)) {
+    out.stats = out.stats.map((x: any) => Number(x?.value) === 840000
+      ? { ...x, value: 1400000, label: 'Visualizzazioni di un solo reel', short: 'visualizzazioni di un reel' } : x);
+  }
   return out;
 };
 
