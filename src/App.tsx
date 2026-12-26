@@ -400,7 +400,7 @@ const withDefinition = (text?: string) => {
   return t.includes(first) ? t.replace(first, `${first} ${AGENCY_DEFINITION}`) : [AGENCY_DEFINITION, t].filter(Boolean).join(" ");
 };
 
-const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,anchor,anchorLabel,accent=false}: any) => {
+const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,anchor,anchorLabel,callLine=false,accent=false}: any) => {
   const {go}=useRouter();
   return (
     <section style={{minHeight:"92vh",display:"flex",flexDirection:"column",justifyContent:"center",padding:"9rem 2rem 5rem",position:"relative",overflow:"hidden",borderBottom:".5px solid var(--b)"}}>
@@ -429,6 +429,7 @@ const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,anchor,anc
             {cta2 && (cta2to ? <a href={cta2to} className="btn btn-g" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero"}); linkClick(()=>go(cta2to))(e);}}>{cta2}</a> : <button className="btn btn-g">{cta2}</button>)}
             {/* H1 (analisi CRO 14/12): link a un'ancora della stessa pagina, es. «Vai al modulo» su /contatti */}
             {anchor && <a href={anchor} className="btn btn-p">{anchorLabel} <ArrowRight size={14} style={{transform:"rotate(90deg)"}}/></a>}
+            {callLine && <div style={{flexBasis:"100%"}}><CallNicola/></div>}
           </div>
         </motion.div>
       </div>
@@ -443,7 +444,7 @@ const StatsRow = ({stats}) => (
         <motion.div key={i} initial={{opacity:0,y:16}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.07}}
           style={{borderLeft:".5px solid var(--b)",paddingLeft:"1.5rem"}}>
           <div style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,4vw,3.2rem)",lineHeight:1,color:i===0?"var(--a)":"var(--t)"}}>{s.n}</div>
-          <div style={{fontSize:12,letterSpacing:".1em",textTransform:"uppercase",color:"var(--m)",marginTop:6}}>{s.l}</div>
+          <div style={{fontSize:12,letterSpacing:".1em",textTransform:"uppercase",color:"var(--m)",marginTop:6}}>{s.to ? <Link to={s.to} style={{color:"inherit",textDecoration:"underline",textUnderlineOffset:3}}>{s.l}</Link> : s.l}</div>
         </motion.div>
       ))}
     </div>
@@ -466,6 +467,21 @@ const DoveLavoriamo = ({slug}: {slug: string}) => (
 
 // Link ai contatti dalle pagine gestione social: il modulo preseleziona il servizio (brief SEO 12/11, GS-2)
 const CONTACT_GS = "/contatti?servizio=gestione-social";
+// Telefono in vista (Direttore 25/12, F): numero dai contatti della dashboard, area di tocco 44 px
+const CallNicola = ({center=false}: {center?: boolean}) => {
+  const contact = (useContent() as any).contact || {};
+  const raw = String(contact.phones?.[0]?.value || BUSINESS.telephone || "");
+  const tel = raw.replace(/[^\d+]/g, "");
+  if (!tel) return null;
+  const shown = raw.replace(/^\s*(\+|00)39\s*/, "").trim();
+  return (
+    <p style={{fontSize:14,color:"var(--m)",marginTop:center?"1rem":0,textAlign:center?"center":undefined}}>
+      Preferisci parlarne a voce?{" "}
+      <a href={`tel:${tel}`} style={{display:"inline-flex",alignItems:"center",minHeight:44,color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>Chiama Nicola: {shown}</a>
+    </p>
+  );
+};
+
 const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progetto senza impegno.",btn="Richiedi un preventivo",to="/contatti",cta="service_cta"}) => {
   const {go}=useRouter();
   return (
@@ -477,6 +493,7 @@ const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progett
             <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2.5rem,5vw,5rem)",lineHeight:.9,marginBottom:"1rem"}}>{title}</h2>
             <p style={{fontSize:16,color:"var(--m)",marginBottom:"2rem"}}>{sub}</p>
             <a href={to} className="btn btn-p" style={{fontSize:13,padding:"16px 36px"}} onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta}); linkClick(()=>go(to))(e);}}>{btn} <ArrowRight size={15}/></a>
+            <CallNicola center/>
           </div>
         </div>
       </div>
@@ -858,12 +875,12 @@ const PageGestioneSocial = () => (
       h1="FAI CRESCERE"
       h1b="IL TUO BRAND"
       italic="con la giusta comunicazione social."
-      sub="Non pubblichiamo solo post. Costruiamo una presenza digitale strategica che trasforma follower in clienti reali."
+      sub="Non pubblichiamo solo post. Costruiamo una presenza sui social che fa capire chi sei, cosa offri e perché scegliere te."
       cta1="Richiedi una consulenza gratuita" cta1to={CONTACT_GS}
-      cta2="Vedi i risultati" cta2to="/clienti"
+      cta2="Vedi i risultati" cta2to="/clienti" callLine
     />
     <Marquee items={["Analisi","✦","Strategia","✦","Contenuti","✦","Pubblicazione","✦","Ottimizzazione","✦","Crescita","✦"]}/>
-    <StatsRow stats={[{n:"3.2M+",l:"Views generate"},{n:"47",l:"Brand gestiti"},{n:"+280%",l:"Crescita media follower"},{n:"94%",l:"Clienti rinnovano"}]}/>
+    <StatsRow stats={[{n:"95%",l:"Eventi sold out nel 2026 · Masseria Sacramento",to:"/cliente/masseria-sacramento"},{n:"4 mesi",l:"Di agenda piena, secondo il titolare · Inox Racing Puglia",to:"/cliente/inox-racing-puglia"},{n:"1.3M",l:"Visualizzazioni di un reel · Autofficina Putignano",to:"/cliente/nunzio-putignano"}]}/>
  
     {/* Process */}
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
@@ -903,7 +920,7 @@ const PageGestioneSocial = () => (
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <div style={{color:"var(--a)",marginBottom:".8rem"}}>{item.icon}</div>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".35rem"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.6}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.6}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -940,7 +957,7 @@ const PageMetaAds = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi case study" cta2to="/clienti"
     />
     <Marquee items={["Facebook Ads","✦","Instagram Ads","✦","Retargeting","✦","Lead Generation","✦","E-commerce","✦","Brand Awareness","✦"]}/>
-    <StatsRow stats={[{n:"3.2×",l:"ROAS medio clienti"},{n:"-42%",l:"Costo per lead medio"},{n:"28",l:"Campagne attive ora"},{n:"€2M+",l:"Budget gestito"}]}/>
+    <StatsRow stats={[{n:"Contatti",l:"Moduli e messaggi"},{n:"Zona",l:"Pubblico scelto per paese"},{n:"Test",l:"Più versioni a confronto"},{n:"Report",l:"Numeri ogni mese"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -977,7 +994,7 @@ const PageMetaAds = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1001,7 +1018,7 @@ const PageSitiWeb = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi portfolio web" cta2to="/clienti"
     />
     <Marquee items={["Design","✦","Sviluppo","✦","SEO","✦","Performance","✦","CMS","✦","E-commerce","✦","Web App","✦"]}/>
-    <StatsRow stats={[{n:"<2s",l:"Tempo di caricamento medio"},{n:"98",l:"Score PageSpeed medio"},{n:"100%",l:"Siti mobile-first"}]}/>
+    <StatsRow stats={[{n:"Su misura",l:"Progettato da zero"},{n:"Telefono",l:"Prima di tutto"},{n:"Google",l:"Pagine curate per la ricerca"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -1038,7 +1055,7 @@ const PageSitiWeb = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1062,7 +1079,7 @@ const PageAutomazioniAI = () => (
       cta1="Scopri le possibilità" cta1to="/contatti" cta2="Vedi esempi" cta2to="/clienti"
     />
     <Marquee items={["ChatGPT","✦","Make","✦","Zapier","✦","WhatsApp Business","✦","CRM","✦","Email automatiche","✦","Chatbot","✦"]}/>
-    <StatsRow stats={[{n:"-60%",l:"Tempo su task ripetitivi"},{n:"24/7",l:"Risposte automatiche attive"},{n:"+180%",l:"Lead gestiti senza effort"},{n:"3 sett.",l:"Tempo medio implementazione"}]}/>
+    <StatsRow stats={[{n:"24/7",l:"Risposte automatiche"},{n:"Chat",l:"Assistente sul sito"},{n:"Flussi",l:"Attività ripetitive in automatico"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -1100,7 +1117,7 @@ const PageAutomazioniAI = () => (
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <div style={{width:8,height:8,borderRadius:"50%",background:"var(--a)",marginBottom:".8rem"}}/>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1124,7 +1141,7 @@ const PageShooting = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi il portfolio" cta2to="/clienti"
     />
     <Marquee items={["Brand Photography","✦","Product Shooting","✦","Food Photography","✦","Corporate","✦","Reportage","✦","Social Content","✦"]}/>
-    <StatsRow stats={[{n:"200+",l:"Shooting completati"},{n:"47",l:"Brand fotografati"},{n:"100%",l:"Clienti soddisfatti"},{n:"48h",l:"Consegna materiale"}]}/>
+    <StatsRow stats={[{n:"Sul posto",l:"Nella tua attività"},{n:"Web e stampa",l:"Formati pronti"},{n:"Food",l:"Piatti e locali"},{n:"Brand",l:"Persone, spazi e prodotti"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -1139,7 +1156,7 @@ const PageShooting = () => (
             {n:2,title:"Scouting location e organizzazione",desc:"Scegliamo le location più adatte — in studio, in esterno, nella tua sede. Pianifichiamo orari, luce, props e tutto il necessario per uno shooting fluido e produttivo."},
             {n:3,title:"Shooting diretto",desc:"Gestiamo ogni aspetto della giornata di riprese: direzione dei soggetti, luce naturale e artificiale, composizione. Lavoriamo veloce e con metodo."},
             {n:4,title:"Selezione e post-produzione",desc:"Selezioniamo i migliori scatti e li lavoriamo in post-produzione: correzione colore, ritocco, ottimizzazione per web e stampa. Stile coerente con il tuo brand."},
-            {n:5,title:"Consegna e formati multipli",desc:"Consegna entro 48 ore su Google Drive. Formati ottimizzati per social (Instagram, Facebook, LinkedIn), sito web, stampa. File originali sempre disponibili."},
+            {n:5,title:"Consegna e formati multipli",desc:"Consegna su Google Drive. Formati ottimizzati per social (Instagram, Facebook, LinkedIn), sito web, stampa. File originali sempre disponibili."},
           ].map(s=><ProcessStep key={s.n} {...s}/>)}
         </div>
       </div>
@@ -1160,7 +1177,7 @@ const PageShooting = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1184,7 +1201,7 @@ const PageVideo = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi i video" cta2to="/clienti"
     />
     <Marquee items={["Reel Instagram","✦","TikTok","✦","YouTube","✦","Video Istituzionale","✦","Spot Pubblicitario","✦","Documentario","✦"]}/>
-    <StatsRow stats={[{n:"3.2M+",l:"Views organiche generate"},{n:"840K",l:"Record su singolo video"},{n:"12",l:"Reel virali prodotti"},{n:"×8",l:"Engagement medio vs media"}]}/>
+    <StatsRow stats={[{n:"1.4M",l:"Reel più visto · Studio Ventimiglia",to:"/cliente/studio-ventimiglia-solution"},{n:"10+",l:"Reel oltre 100 mila visualizzazioni"},{n:"3.2M+",l:"Visualizzazioni dei reel"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -1221,7 +1238,7 @@ const PageVideo = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1230,7 +1247,7 @@ const PageVideo = () => (
  
     <ServiceExamples slug="video"/>
     <DoveLavoriamo slug="video"/>
-    <ServiceCTA title="IL PROSSIMO VIDEO VIRALE È IL TUO." sub="Mostraci il tuo brand. Ti diciamo come lo raccontiamo." btn="Parliamo del tuo video"/>
+    <ServiceCTA title="IL TUO PROSSIMO VIDEO, FATTO BENE." sub="Mostraci il tuo brand. Ti diciamo come lo raccontiamo." btn="Parliamo del tuo video"/>
   </>
 );
  
@@ -1347,7 +1364,7 @@ const PageChiSiamo = () => {
                   style={{padding:"1.5rem"}}>
                   <div style={{color:"var(--a)",marginBottom:".7rem"}}>{c.icon}</div>
                   <div style={{fontSize:13,fontWeight:500,marginBottom:".3rem"}}>{c.t}</div>
-                  <div style={{fontSize:12,color:"var(--m)",lineHeight:1.6}}>{c.d}</div>
+                  <div style={{fontSize:14,color:"var(--m)",lineHeight:1.6}}>{c.d}</div>
                 </motion.div>
               ))}
             </div>
@@ -1411,12 +1428,16 @@ const PageContatti = () => {
     if(sending) return; // un solo invio alla volta (anche con Invio dalla tastiera)
     const fe:Record<string,string>={};
     if(!form.nome.trim()) fe.nome="Scrivi il tuo nome.";
-    if(!form.email.trim()) fe.email="Scrivi la tua email.";
-    else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) fe.email="Questa email non sembra completa: controlla la @ e il dominio (es. nome@azienda.it).";
+    // basta l'email OPPURE il telefono; l'email, se scritta, deve essere valida
+    const telDigits=form.tel.replace(/\D/g,"");
+    const telOk=telDigits.length>=9&&telDigits.length<=15;
+    if(form.email.trim()&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) fe.email="Questa email non sembra completa: controlla la @ e il dominio (es. nome@azienda.it).";
+    else if(!form.email.trim()&&!form.tel.trim()) fe.email="Scrivi la tua email o il tuo telefono.";
+    else if(!form.email.trim()&&!telOk) fe.tel="Questo numero non sembra completo: controlla le cifre.";
     if(!form.msg.trim()) fe.msg="Raccontaci in breve il progetto.";
     if(!form.privacy) fe.privacy="Per inviare serve accettare la privacy policy.";
     setFieldErr(fe);
-    const first=["nome","email","msg","privacy"].find(k=>fe[k]);
+    const first=["nome","email","tel","msg","privacy"].find(k=>fe[k]);
     if(first){ setError(""); document.getElementById(first==="privacy"?"privacy":"f-"+first)?.focus(); return; }
     setError("");
     setSending(true);
@@ -1502,8 +1523,8 @@ const PageContatti = () => {
                 <form noValidate onSubmit={e=>{e.preventDefault();submit();}} style={{display:"flex",flexDirection:"column",gap:"1rem"}}>
                   {[
                     {id:"nome",label:"Nome e cognome *",type:"text",ph:"Mario Rossi",ac:"name",req:true},
-                    {id:"email",label:"Email *",type:"email",ph:"mario@azienda.it",ac:"email",req:true},
-                    {id:"tel",label:"Telefono",type:"tel",ph:"Il tuo numero (facoltativo)",ac:"tel",req:false},
+                    {id:"email",label:"Email",type:"email",ph:"mario@azienda.it",ac:"email",req:false},
+                    {id:"tel",label:"Telefono",type:"tel",ph:"Il tuo numero",ac:"tel",req:false,hint:"Lasciane almeno uno: ti ricontattiamo lì."},
                     {id:"azienda",label:"Azienda / Brand",type:"text",ph:"Nome della tua attività",ac:"organization",req:false},
                   ].map(f=>(
                     <div key={f.id}>
@@ -1514,6 +1535,7 @@ const PageContatti = () => {
                         onBlur={e=>e.target.style.borderColor=fieldErr[f.id]?"#ff8888":"var(--b)"}
                       />
                       {errText(f.id,"f-"+f.id)}
+                      {(f as any).hint && <p style={{fontSize:13,color:"var(--m)",marginTop:6,lineHeight:1.5}}>{(f as any).hint}</p>}
                     </div>
                   ))}
                   <div>
@@ -1763,7 +1785,7 @@ const PageAgenziaCitta = ({city}: {city: string}) => {
         </section>
       )}
 
-      {info && <CityDetails info={info}/>}
+      {info && <CityDetails info={info} hasClients={localClients.length>0}/>}
 
       {isHome && (
         <section style={{padding:"5rem 2rem",borderBottom:".5px solid var(--b)"}}>
@@ -1878,12 +1900,13 @@ const BlogCityLinks = ({city}: {city: string}) => {
 };
 
 // Settori e domanda frequente della città (testi in src/data/cities.ts)
-const CityDetails = ({info}: {info: NonNullable<ReturnType<typeof cityInfo>>}) => (
+// hasClients: senza clienti in quel paese non si dice «con cui lavoriamo» (Direttore 25/12, H)
+const CityDetails = ({info,hasClients=true}: {info: NonNullable<ReturnType<typeof cityInfo>>; hasClients?: boolean}) => (
   <section style={{padding:"6rem 2rem",borderBottom:".5px solid var(--b)"}}>
     <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1fr",gap:"4rem",alignItems:"start"}} className="grid-1-mob">
       <div>
         <p className="section-label">Settori</p>
-        <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,3.6vw,3.4rem)",lineHeight:.95,marginBottom:"1.5rem",textTransform:"uppercase"}}>Le attività con cui lavoriamo a {info.name}</h2>
+        <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,3.6vw,3.4rem)",lineHeight:.95,marginBottom:"1.5rem",textTransform:"uppercase"}}>{hasClients?"Le attività con cui lavoriamo a":"Le attività che possiamo seguire a"} {info.name}</h2>
         <ul style={{listStyle:"none",padding:0,margin:0}}>
           {info.settori.map(t=>(
             <li key={t} style={{display:"flex",gap:"1rem",padding:"1rem 0",borderBottom:".5px solid var(--b)",fontSize:15,color:"var(--m)",lineHeight:1.6}}>
@@ -2037,7 +2060,7 @@ const PageCittaSEO = ({city, service}) => {
         </section>
       )}
 
-      {info && <CityDetails info={info}/>}
+      {info && <CityDetails info={info} hasClients={localClients.length>0}/>}
 
       {AGENCY_CITIES.includes(cityName) && (
         <section style={{padding:"3rem 2rem",borderBottom:".5px solid var(--b)"}}>
@@ -2342,7 +2365,7 @@ const PageBranding = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi i clienti" cta2to="/clienti"
     />
     <Marquee items={["Logo & Naming","✦","Brand Identity","✦","Palette colori","✦","Tono di voce","✦","Brand guidelines","✦","Visual system","✦"]}/>
-    <StatsRow stats={[{n:"100%",l:"Progetti con brand guidelines"},{n:"48h",l:"Prime proposte visive"},{n:"3+",l:"Revisioni incluse"},{n:"∞",l:"File sorgenti consegnati"}]}/>
+    <StatsRow stats={[{n:"Logo",l:"Con tutte le varianti"},{n:"Guida",l:"Regole d'uso del marchio"},{n:"File",l:"Sorgenti inclusi"}]}/>
 
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -2378,7 +2401,7 @@ const PageBranding = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
