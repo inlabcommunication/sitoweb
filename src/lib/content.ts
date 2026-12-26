@@ -240,6 +240,10 @@ const identityFix = (content: any) => {
     out.stats = out.stats.map((x: any) => Number(x?.value) === 840000
       ? { ...x, value: 1400000, label: 'Visualizzazioni di un solo reel', short: 'visualizzazioni di un reel' } : x);
   }
+  // Esempi delle pagine servizio (es. Paresteta su /meta-ads): «Campagna in 5 fasi» → «in più fasi»
+  if (out?.serviceExamples && JSON.stringify(out.serviceExamples).includes('Campagna in 5 fasi')) {
+    out.serviceExamples = JSON.parse(JSON.stringify(out.serviceExamples).split('Campagna in 5 fasi').join('Campagna in più fasi'));
+  }
   return out;
 };
 
