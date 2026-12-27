@@ -9,6 +9,7 @@ import type Anthropic from "@anthropic-ai/sdk";
 import { ipKey, dailyCap, getAdminDb, isAllowedOrigin, jsonBody, rateLimit, requireAdmin, securityHeaders, str } from "./_lib/security";
 import { cleanPath, notifyLeadCapped } from "./_lib/notify";
 import { cleanAttribution, fonteOf } from "./_lib/attribution";
+import { cleanPhone } from "./_lib/phone";
 
 // Limiti anti-abuso (sovrascrivibili da variabili d'ambiente su Vercel)
 const LIMIT_PER_IP_10MIN = Number(process.env.CHAT_LIMIT_PER_IP_10MIN || 15);
@@ -20,11 +21,6 @@ const MAX_TOTAL_CHARS = 12000;
 const EMAIL_RE = /^[^\s@<>"']{1,64}@[^\s@<>"']{1,190}\.[a-z]{2,24}$/i;
 /** Numero di telefono plausibile, altrimenti "": 9-15 cifre, che inizia con +, 0 o 3
  *  (fissi e cellulari italiani o prefisso internazionale), così date e importi non passano. */
-const cleanPhone = (v: string): string => {
-  const t = v.replace(/[^\d+]/g, "").replace(/^00/, "+");
-  const digits = t.replace(/\D/g, "");
-  return /^(\+|0|3)/.test(t) && digits.length >= 9 && digits.length <= 15 && !t.slice(1).includes("+") ? t : "";
-};
 
 const SYSTEM_PROMPT = `Sei "INLAB AI", l'assistente virtuale di InLab Communication, uno studio creativo di comunicazione con sede a Castellaneta (Taranto), in Puglia.
 

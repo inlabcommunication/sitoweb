@@ -124,7 +124,7 @@ export const SERVICES_SEO = [
   { slug: 'shooting', label: 'Foto & Shooting', keyword: 'shooting fotografico',
     description: 'Shooting fotografici professionali per brand, prodotti, food ed eventi in provincia di Taranto: immagini curate per social, sito web e campagne.' },
   { slug: 'video', label: 'Video & Reels', keyword: 'video e reel per social',
-    description: 'Produzione video e reel per social: idea, riprese, montaggio e caption. Contenuti che le persone guardano davvero, fino a milioni di views organiche.' },
+    description: 'Produzione video e reel per social: idea, riprese, montaggio e caption. Tra i lavori, un reel da 1,4 milioni di visualizzazioni.' },
   { slug: 'branding', label: 'Branding & Identità', keyword: 'branding e identità visiva',
     description: 'Branding e identità visiva per aziende e attività in Puglia: nome, logo, palette e tono di voce per un brand riconoscibile e coerente su ogni canale.' },
 ];

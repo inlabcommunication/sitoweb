@@ -54,7 +54,7 @@ export const WEBSITE_CONTENT = {
     { value: 3200000, prefix: "", suffix: "+", label: "Visualizzazioni generate", short: "visualizzazioni" },
     { value: 47, prefix: "", suffix: "+", label: "Brand e attività seguiti", short: "brand seguiti" },
     { value: 7, prefix: "", suffix: "", label: "Servizi integrati", short: "servizi integrati" },
-    { value: 840000, prefix: "", suffix: "", label: "Record su un singolo video", short: "record su un video" },
+    { value: 1400000, prefix: "", suffix: "", label: "Visualizzazioni di un solo reel", short: "visualizzazioni di un reel" },
   ],
 
   metodo: {

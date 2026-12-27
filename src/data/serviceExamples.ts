@@ -42,7 +42,7 @@ export const SERVICE_EXAMPLES: Record<string, ServiceExample[]> = {
   ],
   'meta-ads': [
     { kind: 'case', caseId: 'ricciardi', title: 'Studio Dentistico Ricciardi', desc: 'Campagne di lead generation collegate al nuovo sito per portare richieste di appuntamento qualificate.' },
-    { kind: 'case', caseId: 'paresteta', title: 'Paresteta', desc: 'Campagna in 5 fasi con teaser, QR code e video lancio per portare persone all\'inaugurazione.' },
+    { kind: 'case', caseId: 'paresteta', title: 'Paresteta', desc: 'Campagna in più fasi con teaser, QR code e video lancio per portare persone all\'inaugurazione.' },
   ],
   'branding': [
     { kind: 'case', caseId: 'paresteta', title: 'Paresteta', desc: 'Dal cambio insegna al nuovo brand: un rebranding trasformato in evento locale.' },

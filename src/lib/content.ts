@@ -85,6 +85,13 @@ export const slimForPage = (saved: any) => {
     const items = out?.[key]?.items;
     if (Array.isArray(items)) out = { ...out, [key]: { ...out[key], items: slimReels(items) } };
   }
+  // Cifre dei casi studio «da confermare»: il sito non le mostra, quindi non vanno nemmeno nel JSON
+  // della pagina. Solo qui (non nei dati salvati): la dashboard le conserva finché Nicola non le conferma.
+  const cases = out?.cases?.items;
+  if (Array.isArray(cases)) out = { ...out, cases: { ...out.cases, items: cases.map((cs: any) => !Array.isArray(cs?.blocks) ? cs : {
+    ...cs,
+    blocks: cs.blocks.map((b: any) => b?.type === 'stats' && /da confermare/i.test(String(b.note || '')) ? { ...b, items: [], note: '' } : b),
+  }) } };
   return out;
 };
 
@@ -227,6 +234,16 @@ const identityFix = (content: any) => {
   const out = { ...content };
   if (String(out?.hero?.tag || '').trim() === oldTag) out.hero = { ...out.hero, tag: newTag };
   if (String(out?.brand?.fullLocation || '').trim() === oldLoc) out.brand = { ...out.brand, fullLocation: newLoc };
+  // Il vecchio «record» da 840 mila contraddice il reel da 1,4 milioni di /video (Direttore 26/12):
+  // vale solo per il valore vecchio esatto, un numero diverso scritto in dashboard resta com'è.
+  if (Array.isArray(out?.stats) && out.stats.some((x: any) => Number(x?.value) === 840000)) {
+    out.stats = out.stats.map((x: any) => Number(x?.value) === 840000
+      ? { ...x, value: 1400000, label: 'Visualizzazioni di un solo reel', short: 'visualizzazioni di un reel' } : x);
+  }
+  // Esempi delle pagine servizio (es. Paresteta su /meta-ads): «Campagna in 5 fasi» → «in più fasi»
+  if (out?.serviceExamples && JSON.stringify(out.serviceExamples).includes('Campagna in 5 fasi')) {
+    out.serviceExamples = JSON.parse(JSON.stringify(out.serviceExamples).split('Campagna in 5 fasi').join('Campagna in più fasi'));
+  }
   return out;
 };
 

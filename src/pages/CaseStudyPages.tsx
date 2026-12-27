@@ -379,7 +379,9 @@ const Block: React.FC<{ b: CaseBlock; name: string; photoAlt: string; reelText: 
     }
 
     case 'stats': {
-      const items = (b.items || []).filter((x) => x.value || x.label);
+      // Cifre non ancora confermate (nota «da confermare»): non si mostrano né le cifre né la nota
+      const unconfirmed = /da confermare/i.test(b.note || '');
+      const items = unconfirmed ? [] : (b.items || []).filter((x) => x.value || x.label);
       if (!items.length && !b.body) return null;
       return (
         <Section glow>
@@ -396,7 +398,7 @@ const Block: React.FC<{ b: CaseBlock; name: string; photoAlt: string; reelText: 
               </motion.div>
             ))}
           </div>
-          {b.note && <p style={{ marginTop: '2rem', fontSize: 12, color: 'var(--m)', fontStyle: 'italic', textAlign: 'center' }}>{b.note}</p>}
+          {b.note && !unconfirmed && <p style={{ marginTop: '2rem', fontSize: 12, color: 'var(--m)', fontStyle: 'italic', textAlign: 'center' }}>{b.note}</p>}
         </Section>
       );
     }

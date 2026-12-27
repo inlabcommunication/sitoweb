@@ -277,7 +277,7 @@ const PhoneMockup: React.FC<{ reduced: boolean; topStat: string }> = ({ reduced,
 
           <div style={{ marginTop: 'auto', borderRadius: 18, padding: '12px 14px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: 'rgba(205,178,255,.12)', border: '1px solid rgba(205,178,255,.22)' }}>
             <span style={{ fontSize: 11, letterSpacing: '.12em', textTransform: 'uppercase', color: 'rgba(240,237,230,.65)' }}>Piano mensile</span>
-            <span style={{ fontFamily: 'var(--fd)', fontSize: 22, color: 'var(--a)' }}>+47%</span>
+            <span style={{ fontFamily: 'var(--fd)', fontSize: 22, color: 'var(--a)' }}>Pronto</span>
           </div>
         </div>
       </div>
