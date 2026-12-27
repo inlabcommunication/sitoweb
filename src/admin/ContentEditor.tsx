@@ -310,6 +310,7 @@ export const ContentEditor = () => {
   const [block, setBlock] = useState<string>('hero');
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState(false);
+  const [publishMsg, setPublishMsg] = useState<{ ok: boolean; msg: string } | null>(null);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
   const [preview, setPreview] = useState(true);
@@ -330,9 +331,15 @@ export const ContentEditor = () => {
     const ok = await saveContent(content);
     if (ok) {
       // Rigenera le pagine per Google (nuovi clienti/casi studio) se il Deploy Hook è configurato
+      setPublishMsg(null);
       import('../lib/firebase').then(({ auth }) => auth?.currentUser?.getIdToken())
-        .then((token) => token && fetch('/api/publish', { method: 'POST', headers: { Authorization: `Bearer ${token}` } }))
-        .catch(() => { /* facoltativo: senza hook le pagine si aggiornano al prossimo deploy */ });
+        .then((token) => token ? fetch('/api/publish', { method: 'POST', headers: { Authorization: `Bearer ${token}` } }) : null)
+        .then((r) => setPublishMsg(!r ? { ok: false, msg: 'Pagine per Google non aggiornate: esci e rientra.' }
+          : r.ok ? { ok: true, msg: 'Pagine per Google in aggiornamento (1-2 minuti).' }
+          : r.status === 501 ? { ok: false, msg: 'Aggiornamento automatico non configurato: le pagine per Google si aggiornano al prossimo deploy.' }
+          : r.status === 429 ? { ok: false, msg: 'Troppi aggiornamenti in poco tempo: le pagine per Google si aggiornano più tardi.' }
+          : { ok: false, msg: `Pagine per Google non aggiornate (errore ${r.status}).` }))
+        .catch(() => setPublishMsg({ ok: false, msg: 'Pagine per Google non aggiornate: connessione non riuscita.' }));
       setOriginal(content);
       setSaved(true);
       setTimeout(() => setSaved(false), 2500);
@@ -408,7 +415,8 @@ export const ContentEditor = () => {
           <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: '#cdb2ff' }}>
             {currentBlockLabel}
           </div>
-          <div style={{ display: 'flex', gap: 6 }}>
+          <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+            {publishMsg && <span role="status" style={{ fontSize: 10, color: publishMsg.ok ? '#4ade80' : '#ffb86b', maxWidth: 260, lineHeight: 1.3 }}>{publishMsg.msg}</span>}
             {dirty && (
               <button onClick={() => setContent(original)}
                 style={{ padding: '5px 10px', background: 'rgba(255,255,255,0.04)', border: '.5px solid #333', borderRadius: 100, color: '#666', fontSize: 10, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 4 }}>

@@ -179,6 +179,8 @@ export const saveContent = async (newContent: SiteContent): Promise<boolean> => 
   try {
     const prepared = { ...normalizeSiteContent(newContent, true), schemaVersion: CONTENT_SCHEMA } as SiteContent;
     await setDoc(doc(db, 'app', 'site_content'), prepared);
+    // l'anteprima (stessa scheda) deve rileggere subito il database, non la copia di sessione di 30 minuti
+    try { sessionStorage.removeItem(SESSION_KEY); } catch { /* niente copia */ }
     cached = prepared;
     cachedSlim = false;
     listeners.forEach((fn) => fn(prepared));

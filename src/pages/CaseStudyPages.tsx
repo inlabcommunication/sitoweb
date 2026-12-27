@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, Check } from 'lucide-react';
 import { BrowserMockup } from '../components/BrowserMockup';
 import { ReelsGrid, Gallery, hasReel } from '../components/ReelCard';
 import type { CaseBlock, CaseStudy } from '../data/caseStudies';
-import { workAlt } from '../lib/altText';
+import { workAlt, reelAlt } from '../lib/altText';
 import { cld } from '../lib/media';
 import { getAttribution } from '../lib/attribution';
 import { gaEvent } from '../lib/ga';
@@ -260,7 +260,7 @@ const DownloadForm: React.FC<{ caseId: string; cta: string }> = ({ caseId, cta }
   );
 };
 
-const Block: React.FC<{ b: CaseBlock; name: string; photoAlt: string; caseId: string }> = ({ b, name, photoAlt, caseId }) => {
+const Block: React.FC<{ b: CaseBlock; name: string; photoAlt: string; reelText: string; caseId: string }> = ({ b, name, photoAlt, reelText, caseId }) => {
   switch (b.type) {
     case 'text':
       if (!b.body && !b.boxBody) return null;
@@ -407,7 +407,7 @@ const Block: React.FC<{ b: CaseBlock; name: string; photoAlt: string; caseId: st
       return (
         <Section>
           <Title b={b} />
-          <div style={{ marginTop: '2rem' }}><ReelsGrid reels={items} /></div>
+          <div style={{ marginTop: '2rem' }}><ReelsGrid reels={items} alt={reelText} /></div>
         </Section>
       );
     }
@@ -509,7 +509,7 @@ export const CasePage: React.FC<CasePageProps> = ({ cs, onBack, onContact, onCli
         </div>
       </section>
 
-      {(cs.blocks || []).map((b, i) => <Block key={i} b={b} name={cs.client} caseId={cs.id} photoAlt={workAlt({ name: cs.client, location: cs.locations?.[0] })} />)}
+      {(cs.blocks || []).map((b, i) => <Block key={i} b={b} name={cs.client} caseId={cs.id} photoAlt={workAlt({ name: cs.client, location: cs.locations?.[0] })} reelText={reelAlt({ name: cs.client, location: cs.locations?.[0] })} />)}
 
       <CTABottom onClick={onContact} />
     </>
