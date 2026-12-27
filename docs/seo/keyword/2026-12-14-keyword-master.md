@@ -1,5 +1,7 @@
 # Keyword Master InLab — 14/12/2026
 
+> **Correzione del 27/12 (dal Direttore):** l'unico `generate_lead` dei 90 giorni era una **prova del 01/10**, non una richiesta vera. Le richieste vere salvate fino al 03/11 sono **0**. Dove questo documento dice "1 lead", la base giusta è **0 lead veri**.
+
 Documento n. 2 del mandato. Aggiorna la ricerca del 26/10 (`keyword/2026-10-26-ricerca-keyword.md`) con i dati reali di 90 giorni.
 
 **Fonti:**

@@ -1,5 +1,7 @@
 # Recensioni Google sul sito: parere SEO (21/12/2026)
 
+> **Correzione del 27/12 (dal Direttore):** l'unico `generate_lead` dei 90 giorni era una **prova del 01/10**, non una richiesta vera. Le richieste vere salvate fino al 03/11 sono **0**. Dove questo documento dice "1 lead", la base giusta è **0 lead veri**.
+
 Richiesta di Nicola (21/12, tramite Direttore): recensioni Google visibili sul sito, aggiornate in automatico.
 Dati: scheda InLab 5,0 con 10 recensioni, 7 con testo, tutte di circa 2 mesi fa, 0 risposte (SerpApi, 21/12).
 

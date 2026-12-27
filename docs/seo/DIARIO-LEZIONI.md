@@ -38,3 +38,4 @@ Lo rileggo ogni lunedì, prima dell'analisi settimanale. Ogni voce indica: cosa 
 | 24/11/2026 | sì (prima stesura) | il messaggio commerciale di Nicola (tempi dei risultati) viene prima delle formule di prudenza |
 | 14/12/2026 | sì | nei messaggi riassumo dalla tabella, non a memoria: avevo scritto "i concorrenti rispondono tutti", la tabella diceva solo Forte & Chiaro (corretto dal Competitor) |
 | 22/12/2026 | sì | core update di dicembre dal 2 al 18/12 (fonte: Blog, comunicato Google del 16/12): il calo dei clic del 14-19/12 cade dentro l'update, quindi i confronti si fanno dal 19/12 in poi |
+| 27/12/2026 | sì | una percentuale va calcolata sul gruppo di cui si parla: il 95,1% era di tutto il sito, le pagine paese erano al 94,9%. Un test di title su pagine che Google non rilegge non si può valutare |

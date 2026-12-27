@@ -25,7 +25,7 @@ Fonti: Search Console (URL Inspection su tutte le 288 pagine della sitemap; pres
   - Castellaneta (03/10), Massafra (06/10), /contatti (24/11), gestione-social-taranto (22/10), Paresteta (18/11);
   - le 5 pagine T1 (24–26/11).
   - **L'indicizzazione manuale chiesta a Nicola il 14/12 non risulta fatta.**
-- **Regola di ripartenza delle pagine paese:** la condizione 1 (≥95% indicizzate) è raggiunta, con 95,1%.
+- **Regola di ripartenza delle pagine paese:** ~~la condizione 1 (≥95% indicizzate) è raggiunta, con 95,1%~~. **Correzione del 27/12:** il 95,1% è di tutto il sito. Contando solo le pagine paese sono indicizzate 185 su 195 (94,9%), quindi la condizione 1 **non** è raggiunta. Mancano anche le altre tre condizioni. Decide Nicola; il Direttore le riguarda a fine marzo.
 
 ## Correzioni a cose scritte prima
 
