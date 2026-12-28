@@ -79,3 +79,8 @@
 - **Provare la correzione prima di chiederla.** Una copia locale con le modifiche e le stesse prove del problema: Sito Inlab riceve codice già verificato e Nicola vede il prima e il dopo.
 - **Le guide invecchiano.** Quando cambia un dato dell'attività (indirizzo, dominio, identità), cercarlo in tutti i documenti della direzione, non solo nel sito.
 - **Due grandi giri di agenti nello stesso giorno esauriscono il limite di tutti.** Un giro solo, poi verifiche mirate.
+
+## 28/12/2026 — Le attese si verificano, e il permesso lo dà Nicola
+- **Un'attesa va giustificata con un dato.** La #167 aspettava il 28/12 per un test che non aveva ancora dati. Regola: prima di scrivere «dopo il…», controllare che ciò che si aspetta esista; altrimenti si pubblica.
+- **Sito Inlab carica e apre PR solo con la parola di Nicola.** Due miei messaggi non sono bastati. Ora il permesso permanente c'è; se si blocca di nuovo, chiedere subito a Nicola la frase da incollare, senza riprovare.
+- **Quando un pulsante diventa un link, controllare il testo su due righe:** i `<button>` centrano da soli, gli `<a>` no.
