@@ -26,7 +26,8 @@ body{width:${w}px;${h?`height:${h}px;`:''}background:#1e1d1d;color:#F0EDE6;font-
 .logo b{display:inline-flex;width:34px;height:34px;border-radius:9px;background:#cdb2ff;color:#000;align-items:center;justify-content:center;font-size:15px;letter-spacing:0}
 .card{background:#262525;border:1px solid rgba(255,255,255,.08);border-radius:22px}
 </style></head><body><div class="bgglow"></div><div class="grid"></div>${body}</body></html>`;
-const logo = (pos) => `<div class="logo" style="${pos}"><b>IL</b>InLab Communication</div>`;
+const LOGO = 'data:image/webp;base64,' + fs.readFileSync(path.join(__dirname, '../../public/brand/inlab.webp')).toString('base64');
+const logo = (pos) => `<img class="logo" style="${pos};height:40px;width:auto" src="${LOGO}" alt="">`;
 
 function hero(s){ // 1200x675 → copertina 1600x900 (16:9)
   return base(1200,675,`
