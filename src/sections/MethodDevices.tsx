@@ -114,7 +114,7 @@ const ScreenPlan = () => (
 
 const ScreenReport = () => (
   <div className="md-pc-screen">
-    <div className="md-pc-top"><b>Report</b><span>risultati del mese</span></div>
+    <div className="md-pc-top"><b>Report</b><span>esempio · risultati del mese</span></div>
     <div className="md-pc-row">
       {[['Copertura', '+47%'], ['Contatti', '+32'], ['Costo lead', '−18%']].map(([l, v], i) => (
         <motion.div key={l} className="md-card md-kpi" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 * i }}>

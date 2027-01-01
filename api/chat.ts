@@ -9,6 +9,7 @@ import type Anthropic from "@anthropic-ai/sdk";
 import { ipKey, dailyCap, getAdminDb, isAllowedOrigin, jsonBody, rateLimit, requireAdmin, securityHeaders, str } from "./_lib/security";
 import { cleanPath, notifyLeadCapped } from "./_lib/notify";
 import { cleanAttribution, fonteOf } from "./_lib/attribution";
+import { cleanPhone } from "./_lib/phone";
 
 // Limiti anti-abuso (sovrascrivibili da variabili d'ambiente su Vercel)
 const LIMIT_PER_IP_10MIN = Number(process.env.CHAT_LIMIT_PER_IP_10MIN || 15);
@@ -20,16 +21,11 @@ const MAX_TOTAL_CHARS = 12000;
 const EMAIL_RE = /^[^\s@<>"']{1,64}@[^\s@<>"']{1,190}\.[a-z]{2,24}$/i;
 /** Numero di telefono plausibile, altrimenti "": 9-15 cifre, che inizia con +, 0 o 3
  *  (fissi e cellulari italiani o prefisso internazionale), così date e importi non passano. */
-const cleanPhone = (v: string): string => {
-  const t = v.replace(/[^\d+]/g, "").replace(/^00/, "+");
-  const digits = t.replace(/\D/g, "");
-  return /^(\+|0|3)/.test(t) && digits.length >= 9 && digits.length <= 15 && !t.slice(1).includes("+") ? t : "";
-};
 
-const SYSTEM_PROMPT = `Sei "INLAB AI", l'assistente virtuale di InLab Communication, un'agenzia di comunicazione con sede a Castellaneta (Taranto), in Puglia.
+const SYSTEM_PROMPT = `Sei "INLAB AI", l'assistente virtuale di InLab Communication, uno studio creativo di comunicazione con sede a Castellaneta (Taranto), in Puglia.
 
 CHI È INLAB:
-Agenzia che aiuta aziende e brand della Puglia a comunicare meglio attraverso strategia digitale, contenuti, advertising e tecnologia.
+Studio creativo che aiuta aziende e brand della Puglia a comunicare meglio attraverso strategia digitale, contenuti, advertising e tecnologia.
 
 SERVIZI:
 - Gestione Social (Instagram, Facebook, TikTok, LinkedIn — strategia, piano editoriale, contenuti, community)
@@ -68,6 +64,7 @@ REGOLE OBBLIGATORIE:
 4. Rispondi SEMPRE in italiano
 5. Risposte BREVI (max 2-3 frasi)
 6. Quando l'utente fornisce email valida, ringrazialo e conferma che verrà contattato entro 24 ore
+7. InLab non è un'agenzia: è lo studio creativo con cui collaborano due liberi professionisti, Nicola Carpignano e Ilaria Gemma. Non chiamarlo mai agenzia; se te lo chiedono, rispondi così.
 
 ALLA FINE DI OGNI TUA RISPOSTA, su una NUOVA RIGA, aggiungi ESATTAMENTE questo blocco:
 <META>{"classification":"freddo|tiepido|caldo|urgente","tags":["servizio_interessato","intento"],"urgency":true|false,"contact_data":{"email":null|"email@trovata.it","name":null|"nome trovato","phone":null|"telefono trovato"}}</META>`;
@@ -84,6 +81,9 @@ function extractMetaAndCleanResponse(rawText: string): { visibleText: string; me
       // solo la lunghezza: il META può contenere nome, email e telefono del visitatore (nota analista 13/11)
       console.warn("Meta JSON parse failed, length:", metaMatch[1].length);
     }
+  } else if (rawText.includes("<META>")) {
+    // blocco tagliato (risposta interrotta): non va mostrato al visitatore
+    visibleText = rawText.slice(0, rawText.indexOf("<META>")).trim();
   }
   return { visibleText, meta };
 }
@@ -168,6 +168,8 @@ async function callGemini(apiKey: string, model: string, systemPrompt: string, m
   throw Object.assign(lastError || new Error("All Gemini models unavailable"), { chatCode: quotaHit ? "AI_QUOTA" : "AI_MODEL", attempts });
 }
 
+// AI non disponibile ma contatto salvato: niente email/telefono da riscrivere, lo ricontattiamo noi
+const LEAD_KEPT_REPLY = "Ho segnato il tuo contatto: ti scriviamo noi. Se preferisci, chiama il +39 329 565 4319.";
 const FALLBACK_REPLY = "Mi dispiace, c'è stato un problema tecnico. Scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319 🙂";
 /** Modalità «scrivici» (audit 24/11, P3): senza database non ci sono i limiti condivisi, quindi niente AI */
 const OFFLINE_REPLY = "In questo momento l'assistente non è disponibile. Scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319: ti rispondiamo noi 🙂";
@@ -182,6 +184,52 @@ function sanitizeMessages(input: unknown): { role: "user" | "assistant"; content
   if (!msgs.length || msgs[msgs.length - 1].role !== "user") return null;
   const total = msgs.reduce((n, m) => n + m.content.length, 0);
   return total <= MAX_TOTAL_CHARS ? msgs : null;
+}
+
+type LeadInput = { sessionId: string | null; messages: { role: string; content: string }[]; replyText: string; meta: any; email: string | null; phone: string; name: string | null; page: any; attribution: any };
+
+/** Salva (o aggiorna) il lead della conversazione. true = salvato, false = errore, null = niente da salvare. */
+async function saveLead(db: ReturnType<typeof getAdminDb>, { sessionId, messages, replyText, meta: m, email, phone, name, page, attribution }: LeadInput): Promise<boolean | null> {
+  if (!sessionId) return null;
+  try {
+    // Si salvano solo i messaggi del visitatore e le risposte generate qui dal server: le battute
+    // «assistant» che arrivano dal browser potrebbero essere inventate (audit 24/11, L2).
+    const reply = { role: "assistant" as const, content: replyText };
+    const userTurns = messages.filter((x) => x.role === "user");
+    const leadsRef = db.collection("leads");
+    // Un solo lead per conversazione: se esiste già si aggiornano conversazione e contatti mancanti
+    const existing = await leadsRef.where("session_id", "==", sessionId).limit(1).get();
+    if (!existing.empty) {
+      const old = existing.docs[0].data();
+      // conversazione già salvata dal server + l'ultimo messaggio del visitatore + la risposta di adesso
+      const saved = Array.isArray(old.conversation) ? old.conversation : [];
+      const conversation = [...saved, messages[messages.length - 1], reply].slice(-30);
+      await existing.docs[0].ref.update({
+        conversation, updated_at: new Date().toISOString(),
+        ...(email && !old.email ? { email } : {}),
+        ...(phone && !old.phone ? { phone } : {}),
+        ...(name && !old.name ? { name } : {}),
+      });
+    } else if (email || phone) {
+      const classification = ["freddo", "tiepido", "caldo", "urgente"].includes(m.classification) ? m.classification : "freddo";
+      const conversation = [...userTurns, reply].slice(-30);
+      const tags = Array.isArray(m.tags) ? m.tags.map((t: unknown) => str(t, 40)).filter(Boolean).slice(0, 6) : [];
+      await leadsRef.add({
+        email, name, phone,
+        intent: `[${classification.toUpperCase()}] ${tags.join(", ")}`,
+        conversation, source: "chatbot", status: "new", page,
+        attribution, fonte: fonteOf(attribution),
+        session_id: sessionId, created_at: new Date().toISOString(),
+      });
+      // Notifica immediata (P0-1): solo alla creazione, così ogni conversazione ne manda una
+      const said = messages.filter((x) => x.role === "user").slice(-4).map((x) => `- ${x.content}`).join("\n");
+      await notifyLeadCapped(db, { source: "chatbot", name, email, phone, service: `${classification}${tags.length ? `: ${tags.join(", ")}` : ""}`, message: `Ultimi messaggi del visitatore:\n${said}`, page, fonte: fonteOf(attribution), landing: attribution?.landing });
+    } else return null; // niente da salvare
+  } catch (e) {
+    console.error("Save lead failed:", e);
+    return false;
+  }
+  return true;
 }
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
@@ -235,20 +283,43 @@ async function handle(req: VercelRequest, res: VercelResponse) {
     // Informazioni extra scritte dagli admin in dashboard (Impostazioni → Informazioni per il chatbot)
     const knowledge = str(settings.chatKnowledge, 8000);
     const systemPrompt = knowledge
-      ? `${SYSTEM_PROMPT}\n\nINFORMAZIONI AGGIUNTIVE DELL'AGENZIA (usale per rispondere; le REGOLE OBBLIGATORIE restano prioritarie):\n${knowledge}`
+      ? `${SYSTEM_PROMPT}\n\nINFORMAZIONI AGGIUNTIVE DELLO STUDIO (usale per rispondere; le REGOLE OBBLIGATORIE restano prioritarie):\n${knowledge}`
       : SYSTEM_PROMPT;
 
+    // AI non disponibile (chiave mancante, quota finita, errore): se il visitatore ha già lasciato
+    // email o telefono il contatto si salva lo stesso, così non va perso.
+    const aiFailed = async (status: number, payload: Record<string, unknown>) => {
+      const userMsgs = messages.filter((x) => x.role === "user").map((x) => String(x.content)).reverse();
+      let email: string | null = null, phone = "";
+      for (const t of userMsgs) {
+        const e = t.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/)?.[0] ?? "";
+        if (!email && EMAIL_RE.test(e)) email = e.toLowerCase();
+        if (!phone) phone = cleanPhone(t.match(/(?:\+|00)?\d[\d .-]{7,18}\d/)?.[0] ?? "");
+      }
+      if (email || phone) {
+        const saved = await saveLead(db!, { sessionId, messages, replyText: LEAD_KEPT_REPLY, meta: {}, email, phone, name: null, page, attribution });
+        if (saved) return res.status(200).json({ reply: LEAD_KEPT_REPLY, meta: { contact_data: { email }, lead: true } });
+      }
+      return res.status(status).json({ ...payload, reply: FALLBACK_REPLY });
+    };
+
     let result;
+    try {
     if (provider === "anthropic") {
       const apiKey = process.env.ANTHROPIC_API_KEY;
-      if (!apiKey) return res.status(503).json({ error: "Not configured", code: "NO_KEY", reply: FALLBACK_REPLY });
+      if (!apiKey) return await aiFailed(503, { error: "Not configured", code: "NO_KEY" });
       const model = /^claude-[a-z0-9.-]+$/.test(settings.anthropicModel || "") ? settings.anthropicModel : (process.env.ANTHROPIC_MODEL || "claude-haiku-4-5-20251001");
       result = await callAnthropic(apiKey, model, systemPrompt, messages, maxTokens);
     } else {
       const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) return res.status(503).json({ error: "Not configured", code: "NO_KEY", reply: FALLBACK_REPLY });
+      if (!apiKey) return await aiFailed(503, { error: "Not configured", code: "NO_KEY" });
       const model = process.env.GEMINI_MODEL || (/^gemini-[a-z0-9.-]+$/.test(settings.geminiModel || "") ? settings.geminiModel : "gemini-flash-latest");
       result = await callGemini(apiKey, model, systemPrompt, messages, maxTokens);
+    }
+    } catch (error: any) {
+      console.error("Chat API error:", error);
+      const showAttempts = Array.isArray(error?.attempts) && !!req.headers.authorization && !!(await requireAdmin(req).catch(() => null));
+      return await aiFailed(500, { error: "Internal error", code: error?.chatCode || "SERVER", ...(showAttempts ? { attempts: error.attempts.slice(0, 8) } : {}) });
     }
 
     const { visibleText, meta } = extractMetaAndCleanResponse(result.rawText);
@@ -262,50 +333,14 @@ async function handle(req: VercelRequest, res: VercelResponse) {
     const phone = cleanPhone(str(m?.contact_data?.phone, 40)) || cleanPhone(lastUserMsg.match(/(?:\+|00)?\d[\d .-]{7,18}\d/)?.[0] ?? "");
     const name = str(m?.contact_data?.name, 100) || null;
 
-    if (sessionId && db) {
-      try {
-        // Si salvano solo i messaggi del visitatore e le risposte generate qui dal server: le battute
-        // «assistant» che arrivano dal browser potrebbero essere inventate (audit 24/11, L2).
-        const reply = { role: "assistant" as const, content: visibleText };
-        const userTurns = messages.filter((x) => x.role === "user");
-        const leadsRef = db.collection("leads");
-        // Un solo lead per conversazione: se esiste già si aggiornano conversazione e contatti mancanti
-        const existing = await leadsRef.where("session_id", "==", sessionId).limit(1).get();
-        if (!existing.empty) {
-          const old = existing.docs[0].data();
-          // conversazione già salvata dal server + l'ultimo messaggio del visitatore + la risposta di adesso
-          const saved = Array.isArray(old.conversation) ? old.conversation : [];
-          const conversation = [...saved, messages[messages.length - 1], reply].slice(-30);
-          await existing.docs[0].ref.update({
-            conversation, updated_at: new Date().toISOString(),
-            ...(email && !old.email ? { email } : {}),
-            ...(phone && !old.phone ? { phone } : {}),
-            ...(name && !old.name ? { name } : {}),
-          });
-        } else if (email || phone) {
-          const classification = ["freddo", "tiepido", "caldo", "urgente"].includes(m.classification) ? m.classification : "freddo";
-          const conversation = [...userTurns, reply].slice(-30);
-          const tags = Array.isArray(m.tags) ? m.tags.map((t: unknown) => str(t, 40)).filter(Boolean).slice(0, 6) : [];
-          await leadsRef.add({
-            email, name, phone,
-            intent: `[${classification.toUpperCase()}] ${tags.join(", ")}`,
-            conversation, source: "chatbot", status: "new", page,
-            attribution, fonte: fonteOf(attribution),
-            session_id: sessionId, created_at: new Date().toISOString(),
-          });
-          // Notifica immediata (P0-1): solo alla creazione, così ogni conversazione ne manda una
-          const said = messages.filter((x) => x.role === "user").slice(-4).map((x) => `- ${x.content}`).join("\n");
-          await notifyLeadCapped(db, { source: "chatbot", name, email, phone, service: `${classification}${tags.length ? `: ${tags.join(", ")}` : ""}`, message: `Ultimi messaggi del visitatore:\n${said}`, page, fonte: fonteOf(attribution), landing: attribution?.landing });
-        }
-      } catch (e) {
-        console.error("Save lead failed:", e);
-      }
-    }
+    const saved = await saveLead(db, { sessionId, messages, replyText: visibleText, meta: m, email, phone, name, page, attribution });
+    // Contatto lasciato ma non salvato: non si promette di ricontattare, si danno email e telefono
+    const reply = (email || phone) && saved === false ? FALLBACK_REPLY : visibleText;
 
     // Al browser mandiamo solo la risposta e il minimo indispensabile (niente usage, provider o errori interni)
     // lead: true quando la conversazione ha lasciato un contatto (email o telefono), per il
     // conteggio in GA4 (richiesta SEO 03/11); il numero di telefono non torna al browser.
-    return res.status(200).json({ reply: visibleText, meta: { contact_data: { email }, lead: !!(email || phone) } });
+    return res.status(200).json({ reply, meta: { contact_data: { email }, lead: !!(email || phone) && saved !== false } });
   } catch (error: any) {
     console.error("Chat API error:", error);
     // "code" indica solo la fase che ha fallito (nessun dettaglio interno), utile per la diagnosi

@@ -42,7 +42,7 @@ const pageUrl = (p?: string | null) => (p ? p : '—');
 // Lead caricati per volta (audit 24/11, P2): una pagina da 500, poi «Carica altri»
 const PAGE = 500;
 
-export const Leads = () => {
+export const Leads = ({ onStatusChange }: { onStatusChange?: () => void } = {}) => {
   const [leads, setLeads] = useState<Lead[]>([]);
   const [loading, setLoading] = useState(true);
   const [selected, setSelected] = useState<Lead | null>(null);
@@ -90,8 +90,11 @@ export const Leads = () => {
     }
   };
 
-  // Confronta il progetto in cui il server salva i lead con quello letto dalla dashboard
-  const runCheck = async () => {
+  // Confronta il progetto in cui il server salva i lead con quello letto dalla dashboard.
+  // Parte da sola all'apertura (senza rileggere i lead) e si vede solo se c'è un problema;
+  // col pulsante si vede sempre e i lead si ricaricano.
+  const [checkShown, setCheckShown] = useState(false);
+  const verify = async () => {
     setChecking(true);
     try {
       const token = await auth?.currentUser?.getIdToken();
@@ -103,11 +106,11 @@ export const Leads = () => {
     } finally {
       setChecking(false);
     }
-    load();
   };
+  const runCheck = async () => { setCheckShown(true); await verify(); load(); onStatusChange?.(); };
   const dashboardProject = firebaseConfig.projectId || '';
 
-  useEffect(() => { load(); }, []);
+  useEffect(() => { load(); verify(); }, []);
   // Tetto giornaliero dei lead (Direttore 25/11): se è raggiunto, un avviso in cima alla pagina
   useEffect(() => {
     (async () => {
@@ -126,6 +129,7 @@ export const Leads = () => {
     await updateDoc(doc(db, 'leads', id), { ...patch, updated_at: new Date().toISOString() });
     setLeads(leads.map((l) => (l.id === id ? { ...l, ...patch } : l)));
     if (selected?.id === id) setSelected({ ...selected, ...patch });
+    if ('status' in patch) onStatusChange?.();
   };
 
   const deleteLead = async (id: string) => {
@@ -134,6 +138,7 @@ export const Leads = () => {
     await deleteDoc(doc(db, 'leads', id));
     setLeads(leads.filter((l) => l.id !== id));
     if (selected?.id === id) setSelected(null);
+    onStatusChange?.();
   };
 
   const exportCsv = () => {
@@ -173,11 +178,21 @@ export const Leads = () => {
         <b>Tetto raggiunto oggi:</b> oggi sono già stati salvati {cap.limit} lead, il massimo giornaliero. Fino a mezzanotte (UTC) i nuovi invii non vengono salvati e chi scrive vede email e telefono di InLab. Se non aspettavi così tanti contatti è probabilmente spam: avvisa Sito Inlab.
       </div>}
       {loadError && <div role="alert" style={{ padding: '12px 16px', marginBottom: '1rem', borderRadius: 12, border: '.5px solid #ff9b9b', color: '#ffb4b4', fontSize: 13 }}>{loadError}</div>}
-      {check && (() => {
+      {!loading && counts.new > 0 && (() => {
+        const oldest = Math.min(...leads.filter((l) => statusOf(l) === 'new').map((l) => new Date(l.created_at).getTime()).filter((t) => !isNaN(t)));
+        const days = isFinite(oldest) ? Math.floor((Date.now() - oldest) / 86400000) : 0;
+        const wait = days === 0 ? 'da oggi' : days === 1 ? 'da 1 giorno' : `da ${days} giorni`;
+        return <div style={{ padding: '12px 16px', marginBottom: '1rem', borderRadius: 12, border: '.5px solid rgba(205,178,255,.45)', color: 'var(--t)', fontSize: 14, lineHeight: 1.6 }}>
+          <b>{counts.new === 1 ? '1 richiesta nuova' : `${counts.new} richieste nuove`}</b>, {counts.new === 1 ? 'aspetta' : 'la più vecchia aspetta'} {wait}.
+        </div>;
+      })()}
+      {check && !loading && (() => {
         const mismatch = !!(check.project && dashboardProject && check.project !== dashboardProject);
         // con altre pagine ancora da caricare il server ne vede di più per forza: non è un problema
         const missing = !check.error && !hasMore && (check.total ?? 0) > leads.length;
         const ok = !check.error && !mismatch && !missing;
+        const discarded = !!check.discarded && check.discarded.trappola_token_valido > 0;
+        if (ok && !discarded && !checkShown) return null;
         return (
           <div role="status" style={{ padding: '12px 16px', marginBottom: '1rem', borderRadius: 12, border: `.5px solid ${ok ? '#a3e4a3' : '#ffd699'}`, color: 'var(--t)', fontSize: 13, lineHeight: 1.6 }}>
             {check.error ? <>Il server non riesce a leggere il database: <b>{check.error}</b>. Controlla la variabile FIREBASE_SERVICE_ACCOUNT_KEY su Vercel.</> : <>

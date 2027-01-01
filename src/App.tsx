@@ -39,12 +39,13 @@ import { BLOG_CITY_LINKS, BLOG_TITLES } from "./data/blogCityLinks.generated";
 import { clientServiceSlugs, clientsInCity, locationCities } from './lib/localClients';
 import { CaseStudiesSection } from "./sections/CaseStudiesSection";
 import { ReelsGrid, Gallery, hasReel } from "./components/ReelCard";
-import { registerContent, CITIES, citySlug, authorByName, authorPath, BUSINESS, AGENCY_CITIES, agencyPath, AUTHORS, serviceCities, aCity } from "./seo/routes";
+import { registerContent, CITIES, citySlug, authorByName, authorPath, BUSINESS, AGENCY_CITIES, agencyPath, AUTHORS, serviceCities, aCity, LEGAL_NOTICE } from "./seo/routes";
 import { cityInfo, BARI_PROVINCE_CITIES, isBariProvince } from "./data/cities";
 import { DEFAULT_CASES, isPublishedCase, hasPublishedCase } from "./data/caseStudies";
 import { AnimatedStats, FinalCTA } from "./sections/StatsAndCTA";
+import { GoogleReviews } from "./components/GoogleReviews";
 import { cld, cldVideo, cldVideoPoster } from "./lib/media";
-import { workAlt } from "./lib/altText";
+import { workAlt, reelAlt } from "./lib/altText";
 import { CONTACTS, serverMessage } from "./lib/serverMessage";
 // Pagine dei casi studio caricate solo quando servono (chunk separato)
 const CasePage = lazy(() => import("./pages/CaseStudyPages").then(m => ({ default: m.CasePage })));
@@ -95,7 +96,7 @@ const G = () => (
     .card{background:var(--s);border:.5px solid var(--b);border-radius:24px;padding:2rem;transition:border-color .3s,transform .3s}
     .card:hover{border-color:rgba(205,178,255,0.3);transform:translateY(-3px)}
  
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:13px 26px;border-radius:100px;font-size:12px;font-weight:500;letter-spacing:.13em;text-transform:uppercase;transition:all .2s;border:none}
+    .btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:8px;min-height:44px;padding:13px 26px;border-radius:100px;font-size:12px;font-weight:500;letter-spacing:.13em;text-transform:uppercase;transition:all .2s;border:none}
     .btn-p{background:var(--a);color:#000}.btn-p:hover{box-shadow:0 0 28px rgba(205,178,255,.28);transform:scale(1.03)}
     .btn-g{background:transparent;color:var(--t);border:.5px solid var(--b)}.btn-g:hover{border-color:rgba(255,255,255,.3)}
  
@@ -177,6 +178,7 @@ const G = () => (
       .chat-bubble{display:none!important}
       /* area di tocco di almeno 44 px per i link del footer (richiesta analista, approvata) */
       footer .foot-link{display:inline-flex;align-items:center;min-height:44px}
+      .riga-link::after{content:"";position:absolute;inset:0}
       .foot-list{gap:0!important}
     }
     @media(max-width:480px){
@@ -264,11 +266,9 @@ const Navbar = () => {
       borderBottom: scrolled ? ".5px solid var(--b)":".5px solid transparent",
     }}>
       <div style={{maxWidth:1280,margin:"0 auto",padding:"0 2rem",display:"flex",alignItems:"center",justifyContent:"space-between"}}>
-        <Link to="/" style={{display:"flex",alignItems:"center",gap:10}}>
-          <div style={{width:34,height:34,background:"var(--a)",borderRadius:9,transform:"rotate(-4deg)",display:"flex",alignItems:"center",justifyContent:"center"}}>
-            <span style={{fontFamily:"var(--fd)",fontSize:17,color:"#000",transform:"rotate(4deg)"}}>IL</span>
-          </div>
-          <span style={{fontFamily:"var(--fd)",fontSize:21,letterSpacing:".15em"}}>INLAB</span>
+        <Link to="/" style={{display:"flex",alignItems:"center"}} aria-label="InLab Communication, home">
+          {/* Logo nuovo (Nicola 15/12): misure fisse, così l'header non salta al caricamento */}
+          <img src="/brand/inlab.webp" alt="InLab Communication" width={89} height={34} style={{display:"block",width:89,height:34}}/>
         </Link>
  
         <div className="hide-mob" style={{display:"flex",gap:32,alignItems:"center"}}>
@@ -278,7 +278,7 @@ const Navbar = () => {
         </div>
  
         <div style={{display:"flex",gap:10,alignItems:"center"}}>
-          <Link to="/contatti"><button className="btn btn-p" style={{padding:"11px 22px"}}>Parliamo <ArrowUpRight size={13}/></button></Link>
+          <a href="/contatti" className="btn btn-p" style={{padding:"11px 22px"}} onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"nav"}); linkClick(()=>go("/contatti"))(e);}}>Parliamo <ArrowUpRight size={13}/></a>
           <button ref={menuBtn} className="show-mob" aria-label={open?"Chiudi menu":"Apri menu"} aria-expanded={open} aria-controls="menu-mobile"
             style={{display:"none",background:"none",border:"none",color:"var(--t)",minWidth:44,minHeight:44,padding:10,alignItems:"center",justifyContent:"center",cursor:"pointer"}} onClick={()=>setOpen(!open)}>
             {open?<X size={24}/>:<Menu size={24}/>}
@@ -315,15 +315,12 @@ const Footer = () => {
       <div style={{maxWidth:1280,margin:"0 auto"}}>
         <div style={{display:"grid",gridTemplateColumns:"2fr 1fr 1fr",gap:"3rem",marginBottom:"3rem"}} className="grid-1-mob">
           <div>
-            <div style={{display:"flex",alignItems:"center",gap:10,marginBottom:"1rem"}}>
-              <div style={{width:30,height:30,background:"var(--a)",borderRadius:8,transform:"rotate(-4deg)",display:"flex",alignItems:"center",justifyContent:"center"}}>
-                <span style={{fontFamily:"var(--fd)",fontSize:14,color:"#000",transform:"rotate(4deg)"}}>IL</span>
-              </div>
-              <span style={{fontFamily:"var(--fd)",fontSize:19,letterSpacing:".15em"}}>INLAB</span>
+            <div style={{display:"flex",alignItems:"center",marginBottom:"1rem"}}>
+              <img src="/brand/inlab.webp" alt="InLab Communication" width={78} height={30} loading="lazy" style={{display:"block",width:78,height:30}}/>
             </div>
-            <p style={{fontSize:13,color:"var(--m)",lineHeight:1.7,maxWidth:260}}>Agenzia di comunicazione con sede a Castellaneta (TA). Strategia, creatività e tecnologia per far crescere il tuo brand.</p>
+            <p style={{fontSize:13,color:"var(--m)",lineHeight:1.7,maxWidth:260}}>Studio creativo di comunicazione con sede a Castellaneta (TA). Strategia, creatività e tecnologia per far crescere il tuo brand.</p>
             {/* Indirizzo fisso da BUSINESS (stesso valore del JSON-LD), non dalla dashboard */}
-            <a href={BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"flex",alignItems:"center",gap:6,marginTop:"0.5rem",minHeight:44,fontSize:12,color:"var(--m)",width:"fit-content"}}>
+            <a href={BUSINESS.directionsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"flex",alignItems:"center",gap:6,marginTop:"0.5rem",minHeight:44,fontSize:12,color:"var(--m)",width:"fit-content"}}>
               <MapPin size={12}/> {BUSINESS.street}, {BUSINESS.city} (TA)
             </a>
             {/* NAP visibile su ogni pagina (richiesta SEO 01/10): stessi valori del JSON-LD */}
@@ -345,7 +342,7 @@ const Footer = () => {
           <div>
             <div style={{fontSize:12,fontWeight:500,letterSpacing:".16em",textTransform:"uppercase",color:"var(--m)",marginBottom:"1rem"}}>Studio</div>
             <div className="foot-list" style={{display:"flex",flexDirection:"column",gap:"0.6rem"}}>
-              {[["Chi siamo","/chi-siamo"],["Clienti","/clienti"],["Blog","/blog"],["Agenzia a Taranto","/agenzia-comunicazione-taranto"],["Dove lavoriamo","/dove-lavoriamo"],["Contatti","/contatti"]].map(([l,r])=>(
+              {[["Chi siamo","/chi-siamo"],["Clienti","/clienti"],["Blog","/blog"],["InLab a Taranto","/agenzia-comunicazione-taranto"],["Dove lavoriamo","/dove-lavoriamo"],["Contatti","/contatti"]].map(([l,r])=>(
                 <Link key={r} to={r} className="foot-link" style={{fontSize:13,color:"var(--m)",transition:"color .2s"}}>{l}</Link>
               ))}
             </div>
@@ -353,14 +350,13 @@ const Footer = () => {
         </div>
         <div style={{borderTop:".5px solid var(--b)",paddingTop:"1.5rem",display:"flex",justifyContent:"space-between",alignItems:"center",flexWrap:"wrap",gap:"1rem"}}>
           <p style={{fontSize:12,color:"var(--m)",letterSpacing:".08em",display:"flex",gap:"1rem",flexWrap:"wrap",alignItems:"center"}}>
-            <span>© {new Date().getFullYear()} InLab Communication di Nicola Carpignano (P.IVA 03411970738) e Ilaria Gemma (P.IVA 03476860733) — Agenzia di comunicazione — Castellaneta (TA), 74011</span>
+            <span>© {new Date().getFullYear()} InLab Communication — Studio creativo di comunicazione — Castellaneta (TA), 74011</span>
             <Link to="/privacy" className="foot-link" style={{color:"var(--m)"}}>Privacy e cookie</Link>
             {GA_ID && <button onClick={()=>reopenConsent()} className="foot-link" style={{background:"none",border:"none",color:"var(--m)",fontSize:12,letterSpacing:".08em",cursor:"pointer",padding:0,fontFamily:"inherit"}}>Preferenze cookie</button>}
           </p>
           <div style={{display:"flex",gap:"1.5rem"}}>
             {[
               {label:"Instagram",url:"https://www.instagram.com/inlab.communication/"},
-              {label:"LinkedIn",url:"https://www.linkedin.com/company/inlab-communication/"},
               {label:"Facebook",url:"https://www.facebook.com/inlab.communication"},
             ].map(s=>(
               <a key={s.label} href={s.url} target="_blank" rel="noreferrer noopener" className="foot-link" style={{fontSize:12,letterSpacing:".14em",textTransform:"uppercase",color:"var(--m)",transition:"color .2s"}}
@@ -369,6 +365,8 @@ const Footer = () => {
               >{s.label}</a>
             ))}
           </div>
+          {/* Dicitura legale (brief SEO 10/12, F10/F11): ultima riga, a tutta larghezza */}
+          <p style={{flexBasis:"100%",order:3,fontSize:11,color:"var(--m)",lineHeight:1.6,maxWidth:980}}>{LEGAL_NOTICE}</p>
         </div>
       </div>
     </footer>
@@ -392,9 +390,9 @@ const Marquee = ({items}) => {
 };
  
 // Hero delle pagine interne: visibile subito, senza dissolvenza (è l'elemento principale della pagina)
-// Frase di definizione dell'agenzia in "Chi siamo" (brief SEO 02/10): subito dopo
+// Frase di definizione di InLab in "Chi siamo" (brief SEO 02/10, testo del 10/12): subito dopo
 // "InLab nasce…", anche se il testo è stato cambiato in dashboard.
-const AGENCY_DEFINITION = "InLab Communication è un'agenzia di comunicazione e digital marketing con sede a Castellaneta, in provincia di Taranto, fondata da Nicola Carpignano e Ilaria Gemma.";
+const AGENCY_DEFINITION = "InLab Communication è lo studio creativo con cui collaborano due liberi professionisti di Castellaneta (TA): Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa. Per i progetti più ampi lavorano con una rete di altri professionisti di fiducia. Insieme seguono social, video, foto, siti e branding per attività locali e PMI.";
 const withDefinition = (text?: string) => {
   const t = String(text || "").trim();
   if (t.includes(AGENCY_DEFINITION)) return t;
@@ -402,7 +400,7 @@ const withDefinition = (text?: string) => {
   return t.includes(first) ? t.replace(first, `${first} ${AGENCY_DEFINITION}`) : [AGENCY_DEFINITION, t].filter(Boolean).join(" ");
 };
 
-const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,accent=false}: any) => {
+const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,anchor,anchorLabel,callLine=false,accent=false}: any) => {
   const {go}=useRouter();
   return (
     <section style={{minHeight:"92vh",display:"flex",flexDirection:"column",justifyContent:"center",padding:"9rem 2rem 5rem",position:"relative",overflow:"hidden",borderBottom:".5px solid var(--b)"}}>
@@ -427,8 +425,11 @@ const PageHero = ({tag,h1,h1b,italic,sub,sub2,cta1,cta1to,cta2,cta2to,accent=fal
           {sub && <p style={{maxWidth:440,fontSize:17,lineHeight:1.75,color:"var(--m)",fontWeight:300}}>{sub}</p>}
           {sub2 && <p style={{maxWidth:440,fontSize:17,lineHeight:1.75,color:"var(--m)",fontWeight:300,marginTop:"1rem"}}>{sub2}</p>}
           <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
-            {cta1 && <button className="btn btn-p" onClick={()=>cta1to&&go(cta1to)}>{cta1} <ArrowRight size={14}/></button>}
-            {cta2 && <button className="btn btn-g" onClick={()=>cta2to&&go(cta2to)}>{cta2}</button>}
+            {cta1 && (cta1to ? <a href={cta1to} className="btn btn-p" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero"}); linkClick(()=>go(cta1to))(e);}}>{cta1} <ArrowRight size={14}/></a> : <button className="btn btn-p">{cta1} <ArrowRight size={14}/></button>)}
+            {cta2 && (cta2to ? <a href={cta2to} className="btn btn-g" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero"}); linkClick(()=>go(cta2to))(e);}}>{cta2}</a> : <button className="btn btn-g">{cta2}</button>)}
+            {/* H1 (analisi CRO 14/12): link a un'ancora della stessa pagina, es. «Vai al modulo» su /contatti */}
+            {anchor && <a href={anchor} className="btn btn-p">{anchorLabel} <ArrowRight size={14} style={{transform:"rotate(90deg)"}}/></a>}
+            {callLine && <div style={{flexBasis:"100%"}}><CallNicola/></div>}
           </div>
         </motion.div>
       </div>
@@ -443,7 +444,7 @@ const StatsRow = ({stats}) => (
         <motion.div key={i} initial={{opacity:0,y:16}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.07}}
           style={{borderLeft:".5px solid var(--b)",paddingLeft:"1.5rem"}}>
           <div style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,4vw,3.2rem)",lineHeight:1,color:i===0?"var(--a)":"var(--t)"}}>{s.n}</div>
-          <div style={{fontSize:12,letterSpacing:".1em",textTransform:"uppercase",color:"var(--m)",marginTop:6}}>{s.l}</div>
+          <div style={{fontSize:12,letterSpacing:".1em",textTransform:"uppercase",color:"var(--m)",marginTop:6}}>{s.to ? <Link to={s.to} style={{color:"inherit",textDecoration:"underline",textUnderlineOffset:3}}>{s.l}</Link> : s.l}</div>
         </motion.div>
       ))}
     </div>
@@ -466,7 +467,22 @@ const DoveLavoriamo = ({slug}: {slug: string}) => (
 
 // Link ai contatti dalle pagine gestione social: il modulo preseleziona il servizio (brief SEO 12/11, GS-2)
 const CONTACT_GS = "/contatti?servizio=gestione-social";
-const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progetto senza impegno.",btn="Richiedi un preventivo",to="/contatti"}) => {
+// Telefono in vista (Direttore 25/12, F): numero dai contatti della dashboard, area di tocco 44 px
+const CallNicola = ({center=false}: {center?: boolean}) => {
+  const contact = (useContent() as any).contact || {};
+  const raw = String(contact.phones?.[0]?.value || BUSINESS.telephone || "");
+  const tel = raw.replace(/[^\d+]/g, "");
+  if (!tel) return null;
+  const shown = raw.replace(/^\s*(\+|00)39\s*/, "").trim();
+  return (
+    <p style={{fontSize:14,color:"var(--m)",marginTop:center?"1rem":0,textAlign:center?"center":undefined}}>
+      Preferisci parlarne a voce?{" "}
+      <a href={`tel:${tel}`} style={{display:"inline-flex",alignItems:"center",minHeight:44,color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>Chiama Nicola: {shown}</a>
+    </p>
+  );
+};
+
+const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progetto senza impegno.",btn="Richiedi un preventivo",to="/contatti",cta="service_cta"}) => {
   const {go}=useRouter();
   return (
     <section data-lastmod="ignore" style={{padding:"6rem 2rem"}}>
@@ -476,7 +492,8 @@ const ServiceCTA = ({title="Vuoi questo servizio?",sub="Parliamo del tuo progett
           <div style={{position:"relative",zIndex:1}}>
             <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2.5rem,5vw,5rem)",lineHeight:.9,marginBottom:"1rem"}}>{title}</h2>
             <p style={{fontSize:16,color:"var(--m)",marginBottom:"2rem"}}>{sub}</p>
-            <a href={to} className="btn btn-p" style={{fontSize:13,padding:"16px 36px"}} onClick={linkClick(()=>go(to))}>{btn} <ArrowRight size={15}/></a>
+            <a href={to} className="btn btn-p" style={{fontSize:13,padding:"16px 36px"}} onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta}); linkClick(()=>go(to))(e);}}>{btn} <ArrowRight size={15}/></a>
+            <CallNicola center/>
           </div>
         </div>
       </div>
@@ -718,7 +735,9 @@ const PageHome = () => {
   return (
     <>
       <HeroFlow
-        onPrimaryCta={() => go("/contatti")}
+        onPrimaryCta={() => go("/clienti")}
+        primaryHref="/clienti"
+        primaryCta="home_lavori"
         tag={hero.tag}
         description={hero.description}
         ctaPrimary={hero.cta?.primary}
@@ -787,7 +806,8 @@ const PageHome = () => {
       <AnimatedStats />
 
       {/* CTA FINALE */}
-      <FinalCTA onClick={() => go("/contatti")} />
+      <GoogleReviews/>
+      <FinalCTA href="/contatti" cta="home_finale" onClick={() => go("/contatti")} />
     </>
   );
 };
@@ -855,12 +875,12 @@ const PageGestioneSocial = () => (
       h1="FAI CRESCERE"
       h1b="IL TUO BRAND"
       italic="con la giusta comunicazione social."
-      sub="Non pubblichiamo solo post. Costruiamo una presenza digitale strategica che trasforma follower in clienti reali."
+      sub="Non pubblichiamo solo post. Costruiamo una presenza sui social che fa capire chi sei, cosa offri e perché scegliere te."
       cta1="Richiedi una consulenza gratuita" cta1to={CONTACT_GS}
-      cta2="Vedi i risultati" cta2to="/clienti"
+      cta2="Vedi i risultati" cta2to="/clienti" callLine
     />
     <Marquee items={["Analisi","✦","Strategia","✦","Contenuti","✦","Pubblicazione","✦","Ottimizzazione","✦","Crescita","✦"]}/>
-    <StatsRow stats={[{n:"3.2M+",l:"Views generate"},{n:"47",l:"Brand gestiti"},{n:"+280%",l:"Crescita media follower"},{n:"94%",l:"Clienti rinnovano"}]}/>
+    <StatsRow stats={[{n:"95%",l:"Eventi sold out nel 2026 · Masseria Sacramento",to:"/cliente/masseria-sacramento"},{n:"4 mesi",l:"Di agenda piena, secondo il titolare · Inox Racing Puglia",to:"/cliente/inox-racing-puglia"},{n:"1.3M",l:"Visualizzazioni di un reel · Autofficina Putignano",to:"/cliente/nunzio-putignano"}]}/>
  
     {/* Process */}
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
@@ -900,7 +920,7 @@ const PageGestioneSocial = () => (
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <div style={{color:"var(--a)",marginBottom:".8rem"}}>{item.icon}</div>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".35rem"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.6}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.6}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -937,7 +957,7 @@ const PageMetaAds = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi case study" cta2to="/clienti"
     />
     <Marquee items={["Facebook Ads","✦","Instagram Ads","✦","Retargeting","✦","Lead Generation","✦","E-commerce","✦","Brand Awareness","✦"]}/>
-    <StatsRow stats={[{n:"3.2×",l:"ROAS medio clienti"},{n:"-42%",l:"Costo per lead medio"},{n:"28",l:"Campagne attive ora"},{n:"€2M+",l:"Budget gestito"}]}/>
+    <StatsRow stats={[{n:"Contatti",l:"Moduli e messaggi"},{n:"Zona",l:"Pubblico scelto per paese"},{n:"Test",l:"Più versioni a confronto"},{n:"Report",l:"Numeri ogni mese"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -974,7 +994,7 @@ const PageMetaAds = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -998,7 +1018,7 @@ const PageSitiWeb = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi portfolio web" cta2to="/clienti"
     />
     <Marquee items={["Design","✦","Sviluppo","✦","SEO","✦","Performance","✦","CMS","✦","E-commerce","✦","Web App","✦"]}/>
-    <StatsRow stats={[{n:"<2s",l:"Tempo di caricamento medio"},{n:"98",l:"Score PageSpeed medio"},{n:"100%",l:"Siti mobile-first"}]}/>
+    <StatsRow stats={[{n:"Su misura",l:"Progettato da zero"},{n:"Telefono",l:"Prima di tutto"},{n:"Google",l:"Pagine curate per la ricerca"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -1035,7 +1055,7 @@ const PageSitiWeb = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1059,7 +1079,7 @@ const PageAutomazioniAI = () => (
       cta1="Scopri le possibilità" cta1to="/contatti" cta2="Vedi esempi" cta2to="/clienti"
     />
     <Marquee items={["ChatGPT","✦","Make","✦","Zapier","✦","WhatsApp Business","✦","CRM","✦","Email automatiche","✦","Chatbot","✦"]}/>
-    <StatsRow stats={[{n:"-60%",l:"Tempo su task ripetitivi"},{n:"24/7",l:"Risposte automatiche attive"},{n:"+180%",l:"Lead gestiti senza effort"},{n:"3 sett.",l:"Tempo medio implementazione"}]}/>
+    <StatsRow stats={[{n:"24/7",l:"Risposte automatiche"},{n:"Chat",l:"Assistente sul sito"},{n:"Flussi",l:"Attività ripetitive in automatico"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -1097,7 +1117,7 @@ const PageAutomazioniAI = () => (
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <div style={{width:8,height:8,borderRadius:"50%",background:"var(--a)",marginBottom:".8rem"}}/>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1121,7 +1141,7 @@ const PageShooting = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi il portfolio" cta2to="/clienti"
     />
     <Marquee items={["Brand Photography","✦","Product Shooting","✦","Food Photography","✦","Corporate","✦","Reportage","✦","Social Content","✦"]}/>
-    <StatsRow stats={[{n:"200+",l:"Shooting completati"},{n:"47",l:"Brand fotografati"},{n:"100%",l:"Clienti soddisfatti"},{n:"48h",l:"Consegna materiale"}]}/>
+    <StatsRow stats={[{n:"Sul posto",l:"Nella tua attività"},{n:"Web e stampa",l:"Formati pronti"},{n:"Food",l:"Piatti e locali"},{n:"Brand",l:"Persone, spazi e prodotti"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -1136,7 +1156,7 @@ const PageShooting = () => (
             {n:2,title:"Scouting location e organizzazione",desc:"Scegliamo le location più adatte — in studio, in esterno, nella tua sede. Pianifichiamo orari, luce, props e tutto il necessario per uno shooting fluido e produttivo."},
             {n:3,title:"Shooting diretto",desc:"Gestiamo ogni aspetto della giornata di riprese: direzione dei soggetti, luce naturale e artificiale, composizione. Lavoriamo veloce e con metodo."},
             {n:4,title:"Selezione e post-produzione",desc:"Selezioniamo i migliori scatti e li lavoriamo in post-produzione: correzione colore, ritocco, ottimizzazione per web e stampa. Stile coerente con il tuo brand."},
-            {n:5,title:"Consegna e formati multipli",desc:"Consegna entro 48 ore su Google Drive. Formati ottimizzati per social (Instagram, Facebook, LinkedIn), sito web, stampa. File originali sempre disponibili."},
+            {n:5,title:"Consegna e formati multipli",desc:"Consegna su Google Drive. Formati ottimizzati per social (Instagram, Facebook, LinkedIn), sito web, stampa. File originali sempre disponibili."},
           ].map(s=><ProcessStep key={s.n} {...s}/>)}
         </div>
       </div>
@@ -1157,7 +1177,7 @@ const PageShooting = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1181,7 +1201,7 @@ const PageVideo = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi i video" cta2to="/clienti"
     />
     <Marquee items={["Reel Instagram","✦","TikTok","✦","YouTube","✦","Video Istituzionale","✦","Spot Pubblicitario","✦","Documentario","✦"]}/>
-    <StatsRow stats={[{n:"3.2M+",l:"Views organiche generate"},{n:"840K",l:"Record su singolo video"},{n:"12",l:"Reel virali prodotti"},{n:"×8",l:"Engagement medio vs media"}]}/>
+    <StatsRow stats={[{n:"1.4M",l:"Reel più visto · Studio Ventimiglia",to:"/cliente/studio-ventimiglia-solution"},{n:"10+",l:"Reel oltre 100 mila visualizzazioni"},{n:"3.2M+",l:"Visualizzazioni dei reel"}]}/>
  
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -1218,7 +1238,7 @@ const PageVideo = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -1227,7 +1247,7 @@ const PageVideo = () => (
  
     <ServiceExamples slug="video"/>
     <DoveLavoriamo slug="video"/>
-    <ServiceCTA title="IL PROSSIMO VIDEO VIRALE È IL TUO." sub="Mostraci il tuo brand. Ti diciamo come lo raccontiamo." btn="Parliamo del tuo video"/>
+    <ServiceCTA title="IL TUO PROSSIMO VIDEO, FATTO BENE." sub="Mostraci il tuo brand. Ti diciamo come lo raccontiamo." btn="Parliamo del tuo video"/>
   </>
 );
  
@@ -1293,7 +1313,7 @@ const PageChiSiamo = () => {
       <PageHero tag={studio.tag || "Il laboratorio"}
         h1={title[0] || "NON SIAMO"} h1b={title[1] || "CONSULENTI"} italic={title[2] || "siamo partner."}
         sub={withDefinition(studio.description1)}
-        sub2={<>Lavoriamo con attività di Castellaneta, Taranto e di tutta la provincia, e seguiamo clienti anche fuori dalla Puglia: trovi tutte le città nella pagina <Link to="/dove-lavoriamo" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>dove lavoriamo</Link>.</>}
+        sub2={<>Lavoriamo con attività di <Link to="/agenzia-comunicazione-castellaneta" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>Castellaneta</Link>, Taranto e di tutta la provincia, e seguiamo clienti anche fuori dalla Puglia: trovi tutte le città nella pagina <Link to="/dove-lavoriamo" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>dove lavoriamo</Link>.</>}
         cta1="Vedi i clienti" cta1to="/clienti" cta2="Contattaci" cta2to="/contatti"
       />
  
@@ -1301,13 +1321,13 @@ const PageChiSiamo = () => {
       <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
         <div style={{maxWidth:1280,margin:"0 auto"}}>
           <p className="section-label">Le persone dietro InLab</p>
-          <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(3rem,6vw,6rem)",lineHeight:.9,marginBottom:"4rem"}}>IL TEAM<br/><span className="stroke">INLAB</span></h2>
+          <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(3rem,6vw,6rem)",lineHeight:.9,marginBottom:"4rem"}}>CHI C'È<br/><span className="stroke">DIETRO INLAB</span></h2>
           <div style={{display:"grid",gridTemplateColumns:"repeat(2,1fr)",gap:"2rem",maxWidth:980}} className="grid-1-mob">
             {team.map((p: any,i: number)=>(
               <motion.div key={i} className="card" initial={{opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.1}}
                 style={{padding:"2.5rem"}}>
                 <div style={{display:"flex",alignItems:"center",gap:"1rem",marginBottom:"1.5rem"}}>
-                  <div style={{width:56,height:56,background:"rgba(205,178,255,0.12)",border:".5px solid rgba(205,178,255,.3)",borderRadius:"50%",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:"var(--fd)",fontSize:22,color:"var(--a)"}}>
+                  <div style={{width:56,height:56,flexShrink:0,background:"rgba(205,178,255,0.12)",border:".5px solid rgba(205,178,255,.3)",borderRadius:"50%",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:"var(--fd)",fontSize:22,color:"var(--a)"}}>
                     {p.photo ? <img src={cld(p.photo, 400)} alt={p.name} style={{width:"100%",height:"100%",objectFit:"cover",borderRadius:"50%"}}/> : p.initials}
                   </div>
                   <div>
@@ -1332,6 +1352,8 @@ const PageChiSiamo = () => {
               </motion.div>
             ))}
           </div>
+          {/* Dicitura legale (brief SEO 10/12, F10) */}
+          <p style={{fontSize:13,color:"var(--m)",lineHeight:1.7,maxWidth:980,marginTop:"2rem"}}>{LEGAL_NOTICE}</p>
  
           {/* Collaborators */}
           <div style={{marginTop:"3rem"}}>
@@ -1342,7 +1364,7 @@ const PageChiSiamo = () => {
                   style={{padding:"1.5rem"}}>
                   <div style={{color:"var(--a)",marginBottom:".7rem"}}>{c.icon}</div>
                   <div style={{fontSize:13,fontWeight:500,marginBottom:".3rem"}}>{c.t}</div>
-                  <div style={{fontSize:12,color:"var(--m)",lineHeight:1.6}}>{c.d}</div>
+                  <div style={{fontSize:14,color:"var(--m)",lineHeight:1.6}}>{c.d}</div>
                 </motion.div>
               ))}
             </div>
@@ -1351,6 +1373,7 @@ const PageChiSiamo = () => {
       </section>
  
       <AgencyStatsRow/>
+      <GoogleReviews/>
       <ServiceCTA title="LAVORIAMO INSIEME?" sub="Raccontaci il tuo progetto. Valutiamo come possiamo aiutarti." btn="Contattaci"/>
     </>
   );
@@ -1371,20 +1394,28 @@ const PageContatti = () => {
   const [honeypot,setHoneypot]=useState("");
   // Token firmato dal server all'apertura del modulo (anti-bot sul tempo di compilazione)
   const formToken=React.useRef("");
+  const tokenAt=React.useRef(0);
+  const TOKEN_MAX_AGE=12*60*60*1000; // un codice più vecchio di 12 ore il server lo scarta
   const getFormToken=async()=>{
     if(formToken.current) return formToken.current;
-    try{ const r=await fetch('/api/lead'); const d=await r.json(); formToken.current=String(d.token||""); }catch{ /* riprova all'invio */ }
+    try{ const r=await fetch('/api/lead'); const d=await r.json(); formToken.current=String(d.token||""); if(formToken.current) tokenAt.current=Date.now(); }catch{ /* riprova all'invio */ }
     return formToken.current;
   };
   useEffect(()=>{ getFormToken(); },[]);
-  // Se il token non era arrivato all'apertura, lo chiede ora e attende il tempo minimo
+  // Codice mancante o vecchio: se ne chiede uno nuovo (due tentativi) e si attende il tempo minimo.
+  // Se non arriva, "" e l'invio non parte (prima il server scartava e il visitatore leggeva «inviato»).
   const tokenForSubmit=async()=>{
-    if(formToken.current) return formToken.current;
-    const t=await getFormToken();
+    if(formToken.current && Date.now()-tokenAt.current<TOKEN_MAX_AGE) return formToken.current;
+    formToken.current="";
+    const t=(await getFormToken()) || (await getFormToken());
+    if(!t) return "";
     await new Promise(r=>setTimeout(r,3200));
     return t;
   };
   const [sent,setSent]=useState(false);
+  // Dopo l'invio la conferma va in vista (da telefono restava fuori dallo schermo)
+  const okRef=React.useRef<HTMLHeadingElement>(null);
+  useEffect(()=>{ if(!sent) return; document.getElementById("modulo")?.scrollIntoView({block:"start",behavior:"instant" as ScrollBehavior}); okRef.current?.focus({preventScroll:true}); },[sent]);
   const [error,setError]=useState("");
   // Performance 07/12: errori campo per campo (testo sotto il campo, aria-invalid, focus sul primo da correggere)
   const [fieldErr,setFieldErr]=useState<Record<string,string>>({});
@@ -1397,16 +1428,22 @@ const PageContatti = () => {
     if(sending) return; // un solo invio alla volta (anche con Invio dalla tastiera)
     const fe:Record<string,string>={};
     if(!form.nome.trim()) fe.nome="Scrivi il tuo nome.";
-    if(!form.email.trim()) fe.email="Scrivi la tua email.";
-    else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) fe.email="Questa email non sembra completa: controlla la @ e il dominio (es. nome@azienda.it).";
+    // basta l'email OPPURE il telefono; l'email, se scritta, deve essere valida
+    const telDigits=form.tel.replace(/\D/g,"");
+    const telOk=telDigits.length>=9&&telDigits.length<=15;
+    if(form.email.trim()&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) fe.email="Questa email non sembra completa: controlla la @ e il dominio (es. nome@azienda.it).";
+    else if(!form.email.trim()&&!form.tel.trim()) fe.email="Scrivi la tua email o il tuo telefono.";
+    else if(!form.email.trim()&&!telOk) fe.tel="Questo numero non sembra completo: controlla le cifre.";
     if(!form.msg.trim()) fe.msg="Raccontaci in breve il progetto.";
     if(!form.privacy) fe.privacy="Per inviare serve accettare la privacy policy.";
     setFieldErr(fe);
-    const first=["nome","email","msg","privacy"].find(k=>fe[k]);
+    const first=["nome","email","tel","msg","privacy"].find(k=>fe[k]);
     if(first){ setError(""); document.getElementById(first==="privacy"?"privacy":"f-"+first)?.focus(); return; }
     setError("");
     setSending(true);
     try {
+      const token = await tokenForSubmit();
+      if (!token) { setError("Invio non riuscito. Riprova tra qualche istante, oppure scrivici a inlab.communication@gmail.com o chiama il +39 329 565 4319."); return; }
       // Il lead viene salvato dal server (/api/lead), con controlli anti-spam
       const r = await fetch('/api/lead', {
         method: 'POST',
@@ -1414,7 +1451,7 @@ const PageContatti = () => {
         body: JSON.stringify({
           name: form.nome, email: form.email, phone: form.tel, company: form.azienda,
           service: form.servizio, howFound: form.come, message: form.msg, privacy: form.privacy,
-          website: honeypot, formToken: await tokenForSubmit(), page: window.location.pathname, attribution: getAttribution(),
+          website: honeypot, formToken: token, page: window.location.pathname, attribution: getAttribution(),
         }),
       });
       // M1: con un errore si mostra il messaggio del server (tetto pieno, database fermo: email e telefono)
@@ -1436,6 +1473,7 @@ const PageContatti = () => {
         h1={contact.title?.[0] || "INIZIAMO"} h1b={contact.title?.[1] || "INSIEME"}
         italic={contact.accent || "senza impegno."}
         sub={contact.subtitle}
+        anchor="#modulo" anchorLabel="Vai al modulo"
       />
  
       <section style={{padding:"6rem 2rem"}}>
@@ -1450,17 +1488,17 @@ const PageContatti = () => {
               ...(contact.location ? [{icon:<MapPin size={18}/>,label:"Sede",val:contact.location,href:""}] : []),
             ].filter((c: any) => c.val).map((c: any,i: number)=>(
               <motion.div key={i} initial={{opacity:0,x:-16}} whileInView={{opacity:1,x:0}} viewport={{once:true}} transition={{delay:i*.1}}
-                style={{display:"flex",gap:"1rem",alignItems:"flex-start",padding:"1.2rem 0",borderBottom:".5px solid var(--b)"}}>
+                style={{position:"relative",display:"flex",gap:"1rem",alignItems:"flex-start",padding:"1.2rem 0",borderBottom:".5px solid var(--b)"}}>
                 <div style={{width:40,height:40,background:"rgba(205,178,255,0.08)",border:".5px solid rgba(205,178,255,.2)",borderRadius:10,display:"flex",alignItems:"center",justifyContent:"center",color:"var(--a)",flexShrink:0}}>{c.icon}</div>
                 <div>
                   <div style={{fontSize:12,letterSpacing:".15em",textTransform:"uppercase",color:"var(--m)",marginBottom:2}}>{c.label}</div>
-                  {c.href ? <a href={c.href} style={{fontSize:16,fontWeight:400,color:"var(--t)",textDecoration:"none"}}>{c.val}</a> : <div style={{fontSize:16,fontWeight:400}}>{c.val}</div>}
+                  {c.href ? <a href={c.href} className="riga-link" style={{fontSize:16,fontWeight:400,color:"var(--t)",textDecoration:"none"}}>{c.val}</a> : <div style={{fontSize:16,fontWeight:400}}>{c.val}</div>}
                 </div>
               </motion.div>
             ))}
  
             <p style={{marginTop:"2.5rem",fontSize:14,color:"var(--m)",lineHeight:1.7,maxWidth:420}}>
-              Sede a Castellaneta (TA). Lavoriamo con aziende e professionisti in tutta la Puglia e non solo: molti progetti si seguono anche da remoto.
+              Sede a <Link to="/agenzia-comunicazione-castellaneta" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>Castellaneta</Link> (TA). Lavoriamo con aziende e professionisti in tutta la Puglia e non solo: molti progetti si seguono anche da remoto.
             </p>
             <div style={{marginTop:"2rem"}}><DoveSiamo/></div>
             <p style={{marginTop:"1.5rem",fontSize:13,color:"var(--m)",lineHeight:1.7}}>
@@ -1468,9 +1506,9 @@ const PageContatti = () => {
             </p>
           </div>
  
-          {/* Form */}
-          <motion.div className="glass" initial={{opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true}}
-            style={{borderRadius:28,padding:"2.5rem"}}>
+          {/* Form (ancora #modulo dal link in alto, H1 CRO 14/12; il margine tiene il modulo sotto il menu fisso) */}
+          <motion.div id="modulo" className="glass" initial={{opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true}}
+            style={{borderRadius:28,padding:"2.5rem",scrollMarginTop:96}}>
             {!sent ? (
               <>
                 <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,3.5vw,3rem)",lineHeight:.9,marginBottom:"2rem"}}>RACCONTACI<br/><span className="stroke">IL PROGETTO</span></h2>
@@ -1485,8 +1523,8 @@ const PageContatti = () => {
                 <form noValidate onSubmit={e=>{e.preventDefault();submit();}} style={{display:"flex",flexDirection:"column",gap:"1rem"}}>
                   {[
                     {id:"nome",label:"Nome e cognome *",type:"text",ph:"Mario Rossi",ac:"name",req:true},
-                    {id:"email",label:"Email *",type:"email",ph:"mario@azienda.it",ac:"email",req:true},
-                    {id:"tel",label:"Telefono",type:"tel",ph:"Il tuo numero (facoltativo)",ac:"tel",req:false},
+                    {id:"email",label:"Email",type:"email",ph:"mario@azienda.it",ac:"email",req:false},
+                    {id:"tel",label:"Telefono",type:"tel",ph:"Il tuo numero",ac:"tel",req:false,hint:"Lasciane almeno uno: ti ricontattiamo lì."},
                     {id:"azienda",label:"Azienda / Brand",type:"text",ph:"Nome della tua attività",ac:"organization",req:false},
                   ].map(f=>(
                     <div key={f.id}>
@@ -1497,6 +1535,7 @@ const PageContatti = () => {
                         onBlur={e=>e.target.style.borderColor=fieldErr[f.id]?"#ff8888":"var(--b)"}
                       />
                       {errText(f.id,"f-"+f.id)}
+                      {(f as any).hint && <p style={{fontSize:13,color:"var(--m)",marginTop:6,lineHeight:1.5}}>{(f as any).hint}</p>}
                     </div>
                   ))}
                   <div>
@@ -1546,13 +1585,14 @@ const PageContatti = () => {
                 <div style={{width:60,height:60,background:"rgba(205,178,255,0.12)",border:".5px solid rgba(205,178,255,.3)",borderRadius:"50%",display:"flex",alignItems:"center",justifyContent:"center",margin:"0 auto 1.5rem",color:"var(--a)"}}>
                   <Check size={28}/>
                 </div>
-                <h3 style={{fontFamily:"var(--fd)",fontSize:"2.5rem",marginBottom:".8rem"}}>MESSAGGIO INVIATO!</h3>
+                <h3 ref={okRef} tabIndex={-1} style={{fontFamily:"var(--fd)",fontSize:"2.5rem",marginBottom:".8rem",outline:"none"}}>MESSAGGIO INVIATO!</h3>
                 <p style={{fontSize:14,color:"var(--m)",lineHeight:1.7}}>Grazie, abbiamo ricevuto la tua richiesta. Ti ricontatteremo per capire meglio il progetto e valutare la direzione più adatta.</p>
               </motion.div>
             )}
           </motion.div>
         </div>
       </section>
+      <GoogleReviews/>
     </>
   );
 };
@@ -1604,12 +1644,16 @@ const PageAgenziaCitta = ({city}: {city: string}) => {
           <h1 style={{fontFamily:"var(--fd)",fontSize:"clamp(3rem,8vw,7.5rem)",lineHeight:.9,marginBottom:"2rem",textTransform:"uppercase",fontWeight:400}}>
             {h1At>0 ? info!.h1!.slice(0,h1At).trim() : "Agenzia di comunicazione e marketing"}<br/><span style={{WebkitTextStroke:"1px var(--t)",color:"transparent"}}>{h1At>0 ? info!.h1!.slice(h1At) : aCity(city)}</span>
           </h1>
+          {/* G13 (brief SEO, decisione di Nicola 13/12): risposta a chi cerca un'agenzia, stesso stile dell'apertura */}
+          <p style={{maxWidth:620,fontSize:17,lineHeight:1.75,color:"var(--m)",marginBottom:"1.2rem",fontWeight:300}}>
+            {`Cerchi un'agenzia di comunicazione ${aCity(city)}? InLab non è un'agenzia: è uno studio creativo ${isHome ? "con sede in Via Roma 70, " : ""}formato da due liberi professionisti, Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa, che per i progetti più ampi collaborano con altri professionisti di fiducia. Per molte attività è un vantaggio: parli direttamente con chi crea i tuoi contenuti, senza passaggi in più.`}
+          </p>
           <p style={{maxWidth:620,fontSize:17,lineHeight:1.75,color:"var(--m)",marginBottom:"2.5rem",fontWeight:300}}>
             {info?.intro ? <IntroText text={info.intro} link={info.introLink}/> : isHome
               ? "InLab Communication ha sede a Castellaneta: seguiamo social, video, campagne, siti web e branding per le attività del paese e di Castellaneta Marina, con strategia su misura, lavoro fatto da noi e risultati che misuriamo insieme."
               : `InLab Communication segue social, video, campagne, siti web e branding per attività di ${city} e della ${provincia}, da Castellaneta: strategia su misura, lavoro fatto da noi e risultati che misuriamo insieme.`}
           </p>
-          <button className="btn btn-p" onClick={()=>go("/contatti")}>Richiedi un preventivo gratuito <ArrowRight size={14}/></button>
+          <a href="/contatti" className="btn btn-p" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero_agenzia"}); linkClick(()=>go("/contatti"))(e);}}>Richiedi un preventivo gratuito <ArrowRight size={14}/></a>
         </div>
       </section>
 
@@ -1741,7 +1785,7 @@ const PageAgenziaCitta = ({city}: {city: string}) => {
         </section>
       )}
 
-      {info && <CityDetails info={info}/>}
+      {info && <CityDetails info={info} hasClients={localClients.length>0||localCases.length>0}/>}
 
       {isHome && (
         <section style={{padding:"5rem 2rem",borderBottom:".5px solid var(--b)"}}>
@@ -1799,7 +1843,7 @@ const DoveSiamo = () => (
   <div>
     <p className="section-label">Dove siamo</p>
     <p style={{fontSize:16,color:"var(--t)",lineHeight:1.7,marginBottom:".6rem"}}>InLab Communication — {BUSINESS.street}, {BUSINESS.postalCode} {BUSINESS.city} (TA)</p>
-    <a href={BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"inline-flex",alignItems:"center",gap:6,minHeight:44,fontSize:14,color:"var(--a)"}}>
+    <a href={BUSINESS.directionsUrl} target="_blank" rel="noopener noreferrer" className="foot-link" style={{display:"inline-flex",alignItems:"center",gap:6,minHeight:44,fontSize:14,color:"var(--a)"}}>
       <MapPin size={14}/> Apri in Google Maps <ArrowUpRight size={13}/>
     </a>
   </div>
@@ -1856,12 +1900,13 @@ const BlogCityLinks = ({city}: {city: string}) => {
 };
 
 // Settori e domanda frequente della città (testi in src/data/cities.ts)
-const CityDetails = ({info}: {info: NonNullable<ReturnType<typeof cityInfo>>}) => (
+// hasClients: senza clienti in quel paese non si dice «con cui lavoriamo» (Direttore 25/12, H)
+const CityDetails = ({info,hasClients=true}: {info: NonNullable<ReturnType<typeof cityInfo>>; hasClients?: boolean}) => (
   <section style={{padding:"6rem 2rem",borderBottom:".5px solid var(--b)"}}>
     <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1fr",gap:"4rem",alignItems:"start"}} className="grid-1-mob">
       <div>
         <p className="section-label">Settori</p>
-        <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,3.6vw,3.4rem)",lineHeight:.95,marginBottom:"1.5rem",textTransform:"uppercase"}}>Le attività con cui lavoriamo a {info.name}</h2>
+        <h2 style={{fontFamily:"var(--fd)",fontSize:"clamp(2rem,3.6vw,3.4rem)",lineHeight:.95,marginBottom:"1.5rem",textTransform:"uppercase"}}>{hasClients?"Le attività con cui lavoriamo a":"Le attività che possiamo seguire a"} {info.name}</h2>
         <ul style={{listStyle:"none",padding:0,margin:0}}>
           {info.settori.map(t=>(
             <li key={t} style={{display:"flex",gap:"1rem",padding:"1rem 0",borderBottom:".5px solid var(--b)",fontSize:15,color:"var(--m)",lineHeight:1.6}}>
@@ -1942,8 +1987,8 @@ const PageCittaSEO = ({city, service}) => {
           </motion.p>
           <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
             {/* GS-3 (Nicola 23/11): "consulenza gratuita" solo sulle pagine gestione social, per misurarne l'effetto */}
-            <button className="btn btn-p" onClick={()=>go(svc.slug==="gestione-social"?CONTACT_GS:"/contatti")}>{svc.slug==="gestione-social"?"Richiedi una consulenza gratuita":"Richiedi un preventivo gratuito"} <ArrowRight size={14}/></button>
-            <button className="btn btn-g" onClick={()=>go("/"+svc.slug)}>Scopri il servizio</button>
+            <a href={svc.slug==="gestione-social"?CONTACT_GS:"/contatti"} className="btn btn-p" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero_citta"}); linkClick(()=>go(svc.slug==="gestione-social"?CONTACT_GS:"/contatti"))(e);}}>{svc.slug==="gestione-social"?"Richiedi una consulenza gratuita":"Richiedi un preventivo gratuito"} <ArrowRight size={14}/></a>
+            <a href={"/"+svc.slug} className="btn btn-g" onClick={e=>{gaEvent('cta_click',{page_path:location.pathname,cta:"hero_citta"}); linkClick(()=>go("/"+svc.slug))(e);}}>Scopri il servizio</a>
           </div>
         </div>
       </section>
@@ -1989,7 +2034,7 @@ const PageCittaSEO = ({city, service}) => {
                 servizio (analisi SEO 08/11, R1: meno testo comune tra le pagine città) */}
             <p style={{fontSize:14,color:"var(--m)",lineHeight:1.75,marginTop:"1.5rem",paddingTop:"1.2rem",borderTop:".5px solid var(--b)"}}>
               {cityName===BUSINESS.city
-                ? "Abbiamo sede a Castellaneta: ci vediamo in agenzia o da te per riprese e incontri, e parli direttamente con Nicola e Ilaria."
+                ? "Abbiamo sede a Castellaneta: ci vediamo in studio o da te per riprese e incontri, e parli direttamente con Nicola e Ilaria."
                 : `Lavoriamo da Castellaneta, veniamo ${aCity(cityName)} per riprese e incontri e parli direttamente con Nicola e Ilaria.`}{" "}
               Come funziona il servizio, passo per passo: <Link to={"/"+svc.slug} className="foot-link" style={{color:"var(--t)",textDecoration:"underline",textUnderlineOffset:3}}>{svc.label}</Link>.
             </p>
@@ -2015,7 +2060,7 @@ const PageCittaSEO = ({city, service}) => {
         </section>
       )}
 
-      {info && <CityDetails info={info}/>}
+      {info && <CityDetails info={info} hasClients={localClients.length>0||localCases.length>0}/>}
 
       {AGENCY_CITIES.includes(cityName) && (
         <section style={{padding:"3rem 2rem",borderBottom:".5px solid var(--b)"}}>
@@ -2023,7 +2068,7 @@ const PageCittaSEO = ({city, service}) => {
             <p style={{fontSize:15,color:"var(--m)"}}>Ti serve più di un servizio {aCity(cityName)}?</p>
             <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
               <Link to={agencyPath(cityName)} className="btn btn-g">Tutti i servizi {aCity(cityName)} <ArrowUpRight size={13}/></Link>
-              {cityName!=="Taranto"&&provincia==="provincia di Taranto"&&<Link to={agencyPath("Taranto")} className="btn btn-g">Agenzia a Taranto <ArrowUpRight size={13}/></Link>}
+              {cityName!=="Taranto"&&provincia==="provincia di Taranto"&&<Link to={agencyPath("Taranto")} className="btn btn-g">InLab a Taranto <ArrowUpRight size={13}/></Link>}
             </div>
           </div>
         </section>
@@ -2197,9 +2242,16 @@ const PageCliente = ({id}: {id: string}) => {
           <div style={{maxWidth:1280,margin:"0 auto"}}>
             <p className="section-label">Reel</p>
             <h2 className="h2-mob" style={{fontFamily:"var(--fd)",fontSize:"clamp(2.6rem,5vw,5rem)",lineHeight:.9,marginBottom:"2.5rem"}}>CONTENUTI<br/><span className="stroke">VIRALI</span></h2>
-            <ReelsGrid reels={reels}/>
+            <ReelsGrid reels={reels} alt={reelAlt(client)}/>
           </div>
         </section>
+      )}
+
+      {/* H2 (analisi CRO 14/12, ok di Nicola 15/12): sulle schede con reel E foto (le 8 più lunghe, 12-24 schermate
+          su telefono) la stessa call to action del fondo anche a metà, tra reel e foto. Decisa dai dati, quindi è già
+          nell'HTML statico: nessuno spostamento della pagina al caricamento */}
+      {reels.length>0&&gallery.length>0&&(
+        <ServiceCTA title={`VUOI UN PROGETTO COME ${client.name.toUpperCase()}?`} sub="Raccontaci cosa vuoi ottenere e capiamo insieme la direzione migliore." btn="Parliamone" cta="client_mid"/>
       )}
 
       {gallery.length>0&&(
@@ -2262,7 +2314,7 @@ const PageCasiStudio = () => {
       <ClientsWall showHeader={false} onClientClick={(id) => go(`/cliente/${id}`)} />
       <CaseStudiesSection onCaseClick={(id) => go("/casi-studio/" + id)} />
       <OtherClients />
-      <FinalCTA href="/contatti" onClick={() => go("/contatti")} />
+      <FinalCTA href="/contatti" cta="clienti_finale" onClick={() => go("/contatti")} />
     </>
   );
 };
@@ -2313,7 +2365,7 @@ const PageBranding = () => (
       cta1="Richiedi un preventivo" cta1to="/contatti" cta2="Vedi i clienti" cta2to="/clienti"
     />
     <Marquee items={["Logo & Naming","✦","Brand Identity","✦","Palette colori","✦","Tono di voce","✦","Brand guidelines","✦","Visual system","✦"]}/>
-    <StatsRow stats={[{n:"100%",l:"Progetti con brand guidelines"},{n:"48h",l:"Prime proposte visive"},{n:"3+",l:"Revisioni incluse"},{n:"∞",l:"File sorgenti consegnati"}]}/>
+    <StatsRow stats={[{n:"Logo",l:"Con tutte le varianti"},{n:"Guida",l:"Regole d'uso del marchio"},{n:"File",l:"Sorgenti inclusi"}]}/>
 
     <section style={{padding:"7rem 2rem",borderBottom:".5px solid var(--b)"}}>
       <div style={{maxWidth:1280,margin:"0 auto",display:"grid",gridTemplateColumns:"1fr 1.4fr",gap:"5rem",alignItems:"start"}} className="grid-1-mob">
@@ -2349,7 +2401,7 @@ const PageBranding = () => (
           ].map((item,i)=>(
             <motion.div key={i} className="card" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.06}}>
               <h3 style={{fontSize:14,fontWeight:500,marginBottom:".5rem",color:"var(--a)"}}>{item.t}</h3>
-              <p style={{fontSize:12,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
+              <p style={{fontSize:14,color:"var(--m)",lineHeight:1.65}}>{item.d}</p>
             </motion.div>
           ))}
         </div>
@@ -2468,8 +2520,8 @@ export default function App({ ssrPath }: { ssrPath?: string } = {}) {
     // prima dell'avvio (index.html).
     requestAnimationFrame(() => document.documentElement.classList.add('hy'));
     loadContent();
+    initGa(); // prima: legge ?escludimi=1 prima che le statistiche interne contino la visita
     initAnalytics();
-    initGa();
     const onPop = () => setRoute(getCurrentPath());
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
@@ -2480,7 +2532,9 @@ export default function App({ ssrPath }: { ssrPath?: string } = {}) {
   useEffect(() => {
     if (firstRoute.current) { firstRoute.current = false; return; }
     trackPageview();
-    window.scrollTo({top:0,behavior:"smooth"});
+    // "instant": con "smooth" motion ripristinava lo scorrimento e la pagina nuova si apriva a metà
+    window.scrollTo({top:0,behavior:"instant" as ScrollBehavior});
+    document.getElementById("contenuto")?.focus({preventScroll:true});
   }, [route]);
 
   const go=useCallback((to)=>navigate(to),[]);

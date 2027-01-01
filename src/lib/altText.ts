@@ -16,3 +16,12 @@ export function workAlt(c: { name?: string; client?: string; sector?: string; lo
   const tail = what ? `${what.toLowerCase()} di InLab Communication` : 'lavoro di InLab Communication';
   return head ? `${head}: ${tail}` : tail;
 }
+
+/** Copertine dei reel (SEO 23/12, B1): "Reel per {cliente}, {settore} a {paese}". */
+export function reelAlt(c: { name?: string; client?: string; sector?: string; location?: string }): string {
+  const name = (c.name || c.client || '').trim();
+  if (!name) return '';
+  const sector = (c.sector || '').trim().toLowerCase();
+  const where = city(c.location);
+  return `Reel per ${name}${sector ? `, ${sector}` : ''}${where ? ` a ${where}` : ''}`;
+}

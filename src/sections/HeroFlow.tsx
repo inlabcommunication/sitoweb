@@ -1,6 +1,8 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { ArrowRight, MapPin } from 'lucide-react';
+import { linkClick } from '../lib/router';
+import { gaEvent } from '../lib/ga';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { useAgencyStats } from '../data/stats';
 
@@ -275,7 +277,7 @@ const PhoneMockup: React.FC<{ reduced: boolean; topStat: string }> = ({ reduced,
 
           <div style={{ marginTop: 'auto', borderRadius: 18, padding: '12px 14px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: 'rgba(205,178,255,.12)', border: '1px solid rgba(205,178,255,.22)' }}>
             <span style={{ fontSize: 11, letterSpacing: '.12em', textTransform: 'uppercase', color: 'rgba(240,237,230,.65)' }}>Piano mensile</span>
-            <span style={{ fontFamily: 'var(--fd)', fontSize: 22, color: 'var(--a)' }}>+47%</span>
+            <span style={{ fontFamily: 'var(--fd)', fontSize: 22, color: 'var(--a)' }}>Pronto</span>
           </div>
         </div>
       </div>
@@ -287,6 +289,8 @@ const PhoneMockup: React.FC<{ reduced: boolean; topStat: string }> = ({ reduced,
 
 interface HeroFlowProps {
   onPrimaryCta: () => void;
+  primaryHref?: string; // se c'è, il primo pulsante è un link vero (si apre anche in una nuova scheda)
+  primaryCta?: string; // nome del clic per GA4 (cta_click)
   onSecondaryCta?: () => void; // senza handler il secondo bottone non viene mostrato
   tag?: string;
   headlineLine1?: string;
@@ -297,8 +301,8 @@ interface HeroFlowProps {
 }
 
 export const HeroFlow: React.FC<HeroFlowProps> = ({
-  onPrimaryCta, onSecondaryCta,
-  tag = 'Agenzia di comunicazione a Castellaneta (TA): social, video, siti e Meta Ads',
+  onPrimaryCta, primaryHref, primaryCta, onSecondaryCta,
+  tag = 'Studio creativo a Castellaneta (TA): social, video, siti e Meta Ads',
   headlineLine1 = 'Non ti servono',
   headlineLine2 = 'solo contenuti.',
   description = 'InLab Communication crea strategie, foto, video, reel e campagne digitali per aziende, professionisti e attività locali che vogliono distinguersi davvero.',
@@ -379,7 +383,9 @@ export const HeroFlow: React.FC<HeroFlowProps> = ({
             transition={{ delay: reduced ? 0 : 0.45 }}
             style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}
           >
-            <button className="btn btn-p" onClick={onPrimaryCta}>{ctaPrimary} <ArrowRight size={14} /></button>
+            {primaryHref
+              ? <a className="btn btn-p" href={primaryHref} onClick={(e) => { if (primaryCta) gaEvent('cta_click', { page_path: location.pathname, cta: primaryCta }); linkClick(onPrimaryCta)(e); }}>{ctaPrimary} <ArrowRight size={14} /></a>
+              : <button className="btn btn-p" onClick={onPrimaryCta}>{ctaPrimary} <ArrowRight size={14} /></button>}
             {onSecondaryCta && <button className="btn btn-g" onClick={onSecondaryCta}>{ctaSecondary}</button>}
           </motion.div>
 

@@ -20,9 +20,15 @@ export const getConsent = (): Consent | null => {
   } catch { return null; }
 };
 
+// Dispositivi esclusi (Nicola, Ilaria: opzione «non contare le mie visite», chiave inlab_no_track):
+// non vanno contati nemmeno da GA4.
+const noTrack = () => { try { return localStorage.getItem('inlab_no_track') === '1'; } catch { return false; } };
+/** Ferma GA4 su questo dispositivo (anche se lo script è già caricato). */
+export const disableGa = () => { if (GA_ID) (window as any)['ga-disable-' + GA_ID] = true; };
+
 let loaded = false;
 const load = () => {
-  if (loaded || !GA_ID) return;
+  if (loaded || !GA_ID || noTrack()) return;
   loaded = true;
   window.dataLayer = window.dataLayer || [];
   window.gtag = function gtag() { window.dataLayer!.push(arguments); };
@@ -65,12 +71,12 @@ export const reopenConsent = () => reopenFn?.();
 export const onConsentChange = (fn: () => void) => { listeners.add(fn); return () => listeners.delete(fn); };
 
 export const gaPageview = () => {
-  if (!loaded || getConsent() !== 'granted') return;
+  if (!loaded || getConsent() !== 'granted' || noTrack()) return;
   window.gtag?.('event', 'page_view', { page_location: location.href, page_path: location.pathname, page_title: document.title });
 };
 
 export const gaEvent = (name: string, params: Record<string, unknown> = {}) => {
-  if (!loaded || getConsent() !== 'granted') return;
+  if (!loaded || getConsent() !== 'granted' || noTrack()) return;
   window.gtag?.('event', name, params);
 };
 
@@ -90,8 +96,20 @@ export const isInlabLink = (href: string): boolean => {
 let started = false;
 /** Da chiamare una volta all'avvio: carica GA se il consenso c'è già e traccia i clic sui contatti. */
 export const initGa = () => {
-  if (started || !GA_ID) return;
+  if (started) return;
   started = true;
+  // ?escludimi=1 (link per Nicola e Ilaria): questo dispositivo non viene più contato, né da GA4
+  // né dalle statistiche interne; il parametro si toglie subito dall'indirizzo.
+  try {
+    const u = new URL(location.href);
+    if (u.searchParams.get('escludimi') === '1') {
+      try { localStorage.setItem('inlab_no_track', '1'); } catch { /* navigazione privata */ }
+      u.searchParams.delete('escludimi');
+      history.replaceState(history.state, '', u.pathname + (u.search || '') + u.hash);
+    }
+  } catch { /* indirizzo non leggibile */ }
+  if (!GA_ID) return;
+  if (noTrack()) disableGa();
   if (getConsent() === 'granted') load();
   document.addEventListener('click', (e) => {
     const a = (e.target as HTMLElement)?.closest?.('a[href]') as HTMLAnchorElement | null;

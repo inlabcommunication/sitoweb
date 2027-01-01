@@ -1,5 +1,5 @@
 ---
-pubblicare: venerdì 11/12/2026
+pubblicare: SOSPESA (12/12). Si pubblica solo dopo aver letto il testo vigente del comma 525 su fonte ufficiale
 slug: social-studi-dentistici-medici-taranto
 title: "Social per studi dentistici e medici in provincia di Taranto: cosa si può comunicare e come"
 excerpt: "Come usare i social per uno studio dentistico o medico rispettando le regole sulla pubblicità sanitaria: cosa si può dire, cosa evitare e quali contenuti costruiscono fiducia."
@@ -14,7 +14,7 @@ aggancio locale: provincia di Taranto (titolo)
 città: /gestione-social-palagiano, /gestione-social-massafra, /gestione-social-taranto
 clienti: Studio Dentistico Ricciardi (/casi-studio/ricciardi)
 fonti: legge 30 dicembre 2018 n. 145, commi 525 e 536 (Gazzetta Ufficiale, Suppl. Ord. 62 del 31/12/2018); FNOMCeO, nota della CAO sulla pubblicità sanitaria
-da ricontrollare prima di pubblicare: testo del comma 525 sulla Gazzetta Ufficiale (gazzettaufficiale.it/eli/gu/2018/12/31/302/so/62/sg/pdf); nessuna cifra delle sanzioni
+BLOCCO 12/12: il comma 525 è stato sostituito dall'art. 6 del DL 69/2023 (dossier Senato, Leg. 19, n. 61). Il testo vigente ammette la pubblicità per una corretta informazione sanitaria ed esclude offerte, sconti e promozioni dal carattere attrattivo e suggestivo. La bozza riprende invece la versione 2018 ("senza toni promozionali o suggestivi") e va riscritta. FNOMCeO segnala anche un emendamento in discussione a fine 2026, di cui va verificato l'esito. normattiva.it e gazzettaufficiale.it non si aprono dalla sessione. da ricontrollare prima di pubblicare: testo del comma 525 sulla Gazzetta Ufficiale (gazzettaufficiale.it/eli/gu/2018/12/31/302/so/62/sg/pdf); nessuna cifra delle sanzioni
 attenzione: non è consulenza legale; nessuna promessa di risultato clinico; niente prima/dopo dei pazienti
 immagini: spec in tools/blog-images/specs/social-studi-dentistici-medici-taranto.cjs
 ---

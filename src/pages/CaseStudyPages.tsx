@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, Check } from 'lucide-react';
 import { BrowserMockup } from '../components/BrowserMockup';
 import { ReelsGrid, Gallery, hasReel } from '../components/ReelCard';
 import type { CaseBlock, CaseStudy } from '../data/caseStudies';
-import { workAlt } from '../lib/altText';
+import { workAlt, reelAlt } from '../lib/altText';
 import { cld } from '../lib/media';
 import { getAttribution } from '../lib/attribution';
 import { gaEvent } from '../lib/ga';
@@ -260,7 +260,7 @@ const DownloadForm: React.FC<{ caseId: string; cta: string }> = ({ caseId, cta }
   );
 };
 
-const Block: React.FC<{ b: CaseBlock; name: string; photoAlt: string; caseId: string }> = ({ b, name, photoAlt, caseId }) => {
+const Block: React.FC<{ b: CaseBlock; name: string; photoAlt: string; reelText: string; caseId: string }> = ({ b, name, photoAlt, reelText, caseId }) => {
   switch (b.type) {
     case 'text':
       if (!b.body && !b.boxBody) return null;
@@ -379,7 +379,9 @@ const Block: React.FC<{ b: CaseBlock; name: string; photoAlt: string; caseId: st
     }
 
     case 'stats': {
-      const items = (b.items || []).filter((x) => x.value || x.label);
+      // Cifre non ancora confermate (nota «da confermare»): non si mostrano né le cifre né la nota
+      const unconfirmed = /da confermare/i.test(b.note || '');
+      const items = unconfirmed ? [] : (b.items || []).filter((x) => x.value || x.label);
       if (!items.length && !b.body) return null;
       return (
         <Section glow>
@@ -396,7 +398,7 @@ const Block: React.FC<{ b: CaseBlock; name: string; photoAlt: string; caseId: st
               </motion.div>
             ))}
           </div>
-          {b.note && <p style={{ marginTop: '2rem', fontSize: 12, color: 'var(--m)', fontStyle: 'italic', textAlign: 'center' }}>{b.note}</p>}
+          {b.note && !unconfirmed && <p style={{ marginTop: '2rem', fontSize: 12, color: 'var(--m)', fontStyle: 'italic', textAlign: 'center' }}>{b.note}</p>}
         </Section>
       );
     }
@@ -407,7 +409,7 @@ const Block: React.FC<{ b: CaseBlock; name: string; photoAlt: string; caseId: st
       return (
         <Section>
           <Title b={b} />
-          <div style={{ marginTop: '2rem' }}><ReelsGrid reels={items} /></div>
+          <div style={{ marginTop: '2rem' }}><ReelsGrid reels={items} alt={reelText} /></div>
         </Section>
       );
     }
@@ -509,7 +511,7 @@ export const CasePage: React.FC<CasePageProps> = ({ cs, onBack, onContact, onCli
         </div>
       </section>
 
-      {(cs.blocks || []).map((b, i) => <Block key={i} b={b} name={cs.client} caseId={cs.id} photoAlt={workAlt({ name: cs.client, location: cs.locations?.[0] })} />)}
+      {(cs.blocks || []).map((b, i) => <Block key={i} b={b} name={cs.client} caseId={cs.id} photoAlt={workAlt({ name: cs.client, location: cs.locations?.[0] })} reelText={reelAlt({ name: cs.client, location: cs.locations?.[0] })} />)}
 
       <CTABottom onClick={onContact} />
     </>
@@ -549,7 +551,7 @@ const CTABottom: React.FC<{ onClick: () => void }> = ({ onClick }) => (
         <a
           href="/contatti"
           className="btn btn-p"
-          onClick={linkClick(onClick)}
+          onClick={(e) => { gaEvent('cta_click', { page_path: location.pathname, cta: 'case_cta' }); linkClick(onClick)(e); }}
           style={{ fontSize: 13, padding: '16px 36px' }}
         >
           Iniziamo insieme <ArrowRight size={15} />

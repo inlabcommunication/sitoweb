@@ -10,6 +10,7 @@ import { FieldValue } from "firebase-admin/firestore";
 import { cleanPath, notifyLeadCapped } from "./_lib/notify";
 import { cleanAttribution, fonteOf } from "./_lib/attribution";
 import { createHash } from "node:crypto";
+import { cleanPhone } from "./_lib/phone";
 
 // "Come ci hai conosciuto?" (GS-3, Nicola 23/11): solo queste voci, uguali a quelle del modulo in src/App.tsx
 const HOW_FOUND = new Set(["Passaparola", "Ho visto un vostro lavoro sui social di un cliente", "Instagram o Facebook di InLab", "Ricerca su Google", "ChatGPT o altre AI", "Altro"]);
@@ -211,7 +212,11 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   // azienda facoltativa e informativa. Il caso deve esistere, essere pubblicato e avere il file.
   const downloadCase = b.download ? str(b.download?.caseId, 80).replace(/[^a-z0-9-]/gi, "") : "";
   if (b.download && !downloadCase) return fail(res, 400, "invalid", MSG_INVALID);
-  if (!lead.name || (!downloadCase && !lead.message) || !EMAIL_RE.test(lead.email) || b.privacy !== true) {
+  // Modulo contatti: basta l'email OPPURE il telefono (se l'email è scritta deve essere valida).
+  // Per i download l'email resta obbligatoria (il link al documento va con l'email).
+  const emailOk = EMAIL_RE.test(lead.email);
+  const contactOk = downloadCase ? emailOk : (emailOk || (!lead.email && !!cleanPhone(lead.phone || "")));
+  if (!lead.name || (!downloadCase && !lead.message) || !contactOk || b.privacy !== true) {
     return fail(res, 400, "invalid", MSG_INVALID);
   }
 
@@ -248,7 +253,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     }
     await db.collection("leads").add({
       name: lead.name,
-      email: lead.email,
+      email: lead.email || null,
       phone: lead.phone,
       company: lead.company,
       intent: lead.service ? `[FORM] ${lead.service}` : "[FORM] Contatto dal sito",

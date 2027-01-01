@@ -73,7 +73,8 @@ const dropOrphanExamples = (content: any) =>
   content?.serviceExamples ? { ...content, serviceExamples: dropOrphanExamplesFrom(content.serviceExamples, content) } : content;
 
 export const slimForPage = (saved: any) => {
-  let out = saved;
+  // J1 (SEO 19/12): i testi vecchi salvati in dashboard non finiscono nell'HTML
+  let out = saved ? identityFix(saved) : saved;
   if (out?.serviceExamples) {
     const clean = dropStaleSections(out);
     const merged = normalizeSiteContent(deepMerge(WEBSITE_CONTENT, clean), clean?.schemaVersion >= 3);
@@ -84,6 +85,13 @@ export const slimForPage = (saved: any) => {
     const items = out?.[key]?.items;
     if (Array.isArray(items)) out = { ...out, [key]: { ...out[key], items: slimReels(items) } };
   }
+  // Cifre dei casi studio «da confermare»: il sito non le mostra, quindi non vanno nemmeno nel JSON
+  // della pagina. Solo qui (non nei dati salvati): la dashboard le conserva finché Nicola non le conferma.
+  const cases = out?.cases?.items;
+  if (Array.isArray(cases)) out = { ...out, cases: { ...out.cases, items: cases.map((cs: any) => !Array.isArray(cs?.blocks) ? cs : {
+    ...cs,
+    blocks: cs.blocks.map((b: any) => b?.type === 'stats' && /da confermare/i.test(String(b.note || '')) ? { ...b, items: [], note: '' } : b),
+  }) } };
   return out;
 };
 
@@ -178,6 +186,8 @@ export const saveContent = async (newContent: SiteContent): Promise<boolean> => 
   try {
     const prepared = { ...normalizeSiteContent(newContent, true), schemaVersion: CONTENT_SCHEMA } as SiteContent;
     await setDoc(doc(db, 'app', 'site_content'), prepared);
+    // l'anteprima (stessa scheda) deve rileggere subito il database, non la copia di sessione di 30 minuti
+    try { sessionStorage.removeItem(SESSION_KEY); } catch { /* niente copia */ }
     cached = prepared;
     cachedSlim = false;
     listeners.forEach((fn) => fn(prepared));
@@ -211,7 +221,34 @@ export const useContent = (): SiteContent => {
 };
 
 /** authoritative = l'elenco clienti salvato è completo (non va unito ai clienti predefiniti) */
-function normalizeSiteContent(content: any, authoritative = false): SiteContent {
+// Identità (Nicola 13/12, «falla con il deploy»): i vecchi testi esatti salvati in dashboard
+// si leggono con quelli nuovi. Solo uguaglianza esatta: un testo diverso scritto da Nicola resta
+// com'è. Vale per sito, HTML statico e dashboard: al primo Salva Firestore ha già il testo nuovo.
+const IDENTITY_TEXT: Record<'tag' | 'fullLocation', [string, string]> = {
+  tag: ['Agenzia di comunicazione a Castellaneta (TA): social, video, siti e Meta Ads', 'Studio creativo a Castellaneta (TA): social, video, siti e Meta Ads'],
+  fullLocation: ['Agenzia di comunicazione — Taranto, Puglia', 'Studio creativo — Castellaneta, Puglia'],
+};
+const identityFix = (content: any) => {
+  const [oldTag, newTag] = IDENTITY_TEXT.tag;
+  const [oldLoc, newLoc] = IDENTITY_TEXT.fullLocation;
+  const out = { ...content };
+  if (String(out?.hero?.tag || '').trim() === oldTag) out.hero = { ...out.hero, tag: newTag };
+  if (String(out?.brand?.fullLocation || '').trim() === oldLoc) out.brand = { ...out.brand, fullLocation: newLoc };
+  // Il vecchio «record» da 840 mila contraddice il reel da 1,4 milioni di /video (Direttore 26/12):
+  // vale solo per il valore vecchio esatto, un numero diverso scritto in dashboard resta com'è.
+  if (Array.isArray(out?.stats) && out.stats.some((x: any) => Number(x?.value) === 840000)) {
+    out.stats = out.stats.map((x: any) => Number(x?.value) === 840000
+      ? { ...x, value: 1400000, label: 'Visualizzazioni di un solo reel', short: 'visualizzazioni di un reel' } : x);
+  }
+  // Esempi delle pagine servizio (es. Paresteta su /meta-ads): «Campagna in 5 fasi» → «in più fasi»
+  if (out?.serviceExamples && JSON.stringify(out.serviceExamples).includes('Campagna in 5 fasi')) {
+    out.serviceExamples = JSON.parse(JSON.stringify(out.serviceExamples).split('Campagna in 5 fasi').join('Campagna in più fasi'));
+  }
+  return out;
+};
+
+function normalizeSiteContent(rawContent: any, authoritative = false): SiteContent {
+  const content = identityFix(rawContent);
   const clients = mergeClientItems(authoritative ? [] : WEBSITE_CONTENT.clients?.items || [], content?.clients?.items || []);
   // "Altri clienti": testi preparati per le schede ancora vuote (vedi OTHER_CLIENTS_PREFILL)
   const other = Array.isArray(content?.otherClients?.items)

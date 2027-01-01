@@ -66,7 +66,7 @@ export const BLOG_SEED: BlogPost[] = [
     tags: ['gestione social', 'attività locali', 'instagram', 'facebook', 'piano editoriale'],
     author: 'Nicola Carpignano',
     date: '2026-09-28',
-    updated: '2026-11-23',
+    updated: '2026-12-13',
     cover: '/blog/gestione-social-attivita-locale-cosa-include/cover.jpg',
     coverAlt: 'Calendario del piano editoriale mensile di una pizzeria con reel, caroselli e storie',
     published: true,
@@ -149,7 +149,7 @@ Il fai-da-te costa poco in denaro ma molto in tempo, e funziona solo se qualcuno
 - **Usare solo foto di repertorio.** Le persone vogliono vedere il tuo locale, i tuoi piatti, le tue facce.
 - **Ignorare i messaggi.** Chi scrive in privato spesso è pronto a prenotare o comprare.
 - **Guardare solo i follower.** Mille follower del tuo paese valgono più di diecimila sconosciuti.
-- **Fermarsi dopo un mese.** I primi segnali arrivano già dopo il primo mese, ma è la continuità a trasformarli in clienti. Chi parte con l'idea di smettere subito trasforma un investimento in una spesa.
+- **Fermarsi dopo un mese.** I primi segnali, come visualizzazioni e messaggi, possono arrivare già nel primo mese, ma è la continuità a trasformarli in clienti. Chi parte con l'idea di smettere subito trasforma un investimento in una spesa.
 
 ## Cosa abbiamo imparato gestendo i social di attività locali
 
@@ -167,7 +167,7 @@ Definisce la strategia, prepara il piano editoriale, crea o coordina foto e vide
 
 ### Quanto tempo serve per vedere risultati dalla gestione social?
 
-I primi segnali si vedono già dopo il primo mese: più visualizzazioni, più interazioni, i primi messaggi. Pubblicando con costanza capisci presto cosa funziona meglio, e la crescita diventa stabile. Le sponsorizzate possono anticipare i primi contatti, ma la base resta un profilo curato.
+I primi segnali, come più visualizzazioni, più interazioni e i primi messaggi, possono arrivare già nel primo mese, se si pubblica con costanza. Pubblicando con costanza capisci presto cosa funziona meglio, e la crescita diventa stabile. Le sponsorizzate possono anticipare i primi contatti, ma la base resta un profilo curato.
 
 ### Devo dare le password dei miei profili all'agenzia?
 
@@ -319,7 +319,7 @@ Sono **2 reel, 1 carosello e storie quasi ogni giorno**. Poi i numeri dicono cos
 
 ## Cosa abbiamo imparato girando reel per attività locali
 
-Nei progetti che seguiamo in provincia di Taranto, i reel che funzionano meglio sono quelli in cui si riconoscono le persone e il posto. Per [Nunzio Putignano Autofficina](/cliente/nunzio-putignano) a Palagiano abbiamo scelto reel ironici e spontanei, spesso in dialetto, con il titolare e il suo team protagonisti. Per [Ottica Occhi Blu](/cliente/ottica-occhiblu) a Castellaneta i video spiegano i servizi in modo semplice e simpatico. Per [Sottoscala](/cliente/sottoscala), bar di Mottola, i reel valorizzano piatti e atmosfera del locale, mentre i post raccolgono le proposte del menu. È il metodo che usiamo nella gestione social a [Mottola](/gestione-social-mottola) e a [Palagiano](/gestione-social-palagiano).
+Nei progetti che seguiamo in provincia di Taranto, i reel che funzionano meglio sono quelli in cui si riconoscono le persone e il posto. Per [Nunzio Putignano Autofficina](/cliente/nunzio-putignano) a Palagiano abbiamo scelto reel ironici e spontanei, spesso in dialetto, con il titolare e il suo team protagonisti. Se hai un'officina, trovi idee specifiche nell'articolo sui [reel per officine e negozi di ricambi](/blog/reel-officine-autoricambi-taranto). Per [Ottica Occhi Blu](/cliente/ottica-occhiblu) a Castellaneta i video spiegano i servizi in modo semplice e simpatico. Per [Sottoscala](/cliente/sottoscala), bar di Mottola, i reel valorizzano piatti e atmosfera del locale, mentre i post raccolgono le proposte del menu. È il metodo che usiamo nella gestione social a [Mottola](/gestione-social-mottola) e a [Palagiano](/gestione-social-palagiano).
 
 Sono settori molto diversi, ma il principio è lo stesso: **meglio un video autentico girato bene che un contenuto perfetto e impersonale**. Gli stessi video, con qualche accorgimento, possono farti trovare anche su TikTok, che molti usano come motore di ricerca: te lo spieghiamo nella guida alla [SEO su TikTok](/blog/seo-tiktok-search-ads).
 
@@ -358,7 +358,7 @@ Se vuoi reel che raccontano davvero la tua attività, dai un'occhiata al nostro 
     tags: ['sito web', 'seo locale', 'google business profile', 'lead generation'],
     author: 'Nicola Carpignano',
     date: '2026-09-28',
-    updated: '2026-09-28',
+    updated: '2026-12-10',
     cover: '/blog/sito-web-o-solo-social-attivita-locale/cover.jpg',
     coverAlt: 'Un sito web, un profilo social e la scheda Google di un\'attività collegati tra loro',
     published: true,
@@ -474,7 +474,7 @@ Un sito nuovo viene di solito indicizzato in qualche giorno o settimana, ma per 
 
 Se hai già social attivi, il passo successivo è dare loro una "casa": un sito semplice, veloce, con i tuoi servizi ben spiegati e collegato alla scheda Google. Per capire da cosa dipende il preventivo, leggi [quanto costa un sito web per un'attività locale](/blog/quanto-costa-sito-web-attivita-locale-puglia). Per curare anche la parte social, leggi [cosa include una gestione social per attività locali](/blog/gestione-social-attivita-locale-cosa-include). Se produci vino, olio o altri prodotti del territorio, trovi come venderli online nella guida ai [prodotti tipici pugliesi online](/blog/vendere-prodotti-tipici-pugliesi-online).
 
-Se la tua attività è in provincia di Taranto, trovi come lavoriamo nella pagina della nostra [agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto). Oppure scopri il servizio [Siti Web & Web App](/siti-web) e [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
+Se la tua attività è in provincia di Taranto, trovi come lavoriamo nella pagina per chi cerca un'[agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto). Oppure scopri il servizio [Siti Web & Web App](/siti-web) e [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
   },
   {
     slug: 'tracking-pixel-email-garante',
@@ -664,7 +664,7 @@ Il 2026 porta novità anche su altri fronti, come gli [obblighi sui contenuti ge
     tags: ['intelligenza artificiale', 'ai act', 'legge 132/2025', 'deepfake', 'chatbot', 'contenuti ai'],
     author: 'Nicola Carpignano',
     date: '2026-09-28',
-    updated: '2026-12-08',
+    updated: '2026-12-10',
     cover: '/blog/contenuti-ai-obblighi-ai-act/cover.jpg',
     coverAlt: 'Post social con l\'etichetta "Creato con AI" su un\'immagine generata',
     published: true,
@@ -770,9 +770,9 @@ Il contenuto somiglia a una persona reale e può sembrare autentico: rientra nel
 
 Il nostro consiglio: per le testimonianze, usa clienti veri con il loro consenso. Riserva l'AI a contenuti in cui l'origine sintetica è evidente o dichiarata.
 
-## Come usiamo l'AI in agenzia
+## Come usiamo l'AI nel nostro studio
 
-Anche noi usiamo strumenti di AI generativa: per esplorare idee, preparare bozze, varianti di testo o mockup. La regola che ci siamo dati è semplice: l'AI accelera il lavoro, ma le scelte creative e la verifica finale restano a una persona del team.
+Anche noi usiamo strumenti di AI generativa: per esplorare idee, preparare bozze, varianti di testo o mockup. La regola che ci siamo dati è semplice: l'AI accelera il lavoro, ma le scelte creative e la verifica finale restano sempre a uno di noi.
 
 Per un'attività locale la trasparenza è anche una questione di fiducia. Facciamo un esempio: un ristorante di Castellaneta Marina che pubblica foto dei piatti generate con l'AI rischia di deludere il cliente quando il piatto arriva al tavolo. Per questo, quando possibile, preferiamo [shooting fotografici](/shooting) reali per prodotti e locali. Teniamo l'AI per grafiche e usi dove è chiaro che non si tratta di una foto.
 
@@ -1150,6 +1150,7 @@ Il passo pratico da fare oggi: prendi le tre pagine più importanti del tuo sito
     tags: ['google business profile', 'ga4', 'seo locale', 'google maps', 'ai assistant', 'ask maps'],
     author: 'Nicola Carpignano',
     date: '2026-09-28',
+    updated: '2026-12-15',
     cover: '/blog/google-business-profile-ga4/cover.jpg',
     coverAlt: 'Scheda Google di una pasticceria collegata a un report di GA4',
     published: true,
@@ -1189,9 +1190,7 @@ Un dettaglio da non trascurare: i dati sono calcolati su una **finestra mobile d
 
 ### Un canale per il traffico da ChatGPT e dagli assistenti AI
 
-Dal 13 maggio 2026 il raggruppamento canali predefinito di GA4 (cioè il modo in cui Analytics divide le visite per provenienza: organico, social, diretto e così via) include un nuovo canale, **AI Assistant**. Le visite arrivano con medium "ai-assistant" e campagna "(ai-assistant)" e comprendono il traffico da ChatGPT, Gemini, Claude e altri assistenti.
-
-Prima questo traffico finiva spesso mescolato tra i "referral" o nel "diretto". Ora ha un nome e un posto preciso.
+Dal 13 maggio 2026 GA4 ha un canale **AI Assistant** per le visite da ChatGPT, Gemini, Claude e altri assistenti, che prima finivano tra i "referral". Dove trovarlo e come leggerlo lo spieghiamo nella guida su [quante visite ti portano ChatGPT e Gemini](/blog/visite-chatgpt-gemini-ga4-canale-ai-assistant).
 
 ### Le altre novità utili
 
@@ -1923,7 +1922,7 @@ Non esiste un numero magico. Secondo la nostra esperienza funzionano meglio poch
 
 Su TikTok la ricerca è ormai un'abitudine. Il primo passo non costa nulla: rendere ogni video chiaro su cosa mostra e dove sei. Il secondo è testare le Search Ads su poche keyword locali, con un budget piccolo e obiettivi misurabili. Il terzo, se vendi prodotti, è valutare TikTok Shop con i conti alla mano. Lo stesso vale ormai per Instagram: vedi come far trovare i tuoi post con la guida a [Instagram su Google](/blog/instagram-su-google-seo-profilo).
 
-Se hai un ristorante o un bar e cerchi spunti su cosa girare, trovi 15 esempi pronti nella guida alle [idee di reel per ristoranti e bar](/blog/idee-reel-ristoranti).
+Se non sai ancora se puntare su TikTok o su Instagram, leggi la guida su [quale scegliere per un'attività locale in Puglia](/blog/instagram-o-tiktok-attivita-locale-puglia). Se hai un ristorante o un bar e cerchi spunti su cosa girare, trovi 15 esempi pronti nella guida alle [idee di reel per ristoranti e bar](/blog/idee-reel-ristoranti).
 
 Se vuoi impostare una strategia TikTok per la tua attività, con una [gestione dei social](/gestione-social) pensata per il tuo territorio (lavoriamo anche con la [gestione social a Taranto](/gestione-social-taranto) e provincia), [parliamone](/contatti).
 
@@ -2116,16 +2115,17 @@ Se ti serve una mano a costruire un piano editoriale realistico e a produrre con
   },
   {
     slug: 'sponsorizzate-instagram-attivita-locali',
-    title: 'Sponsorizzate su Instagram e Facebook: come farle funzionare per un\'attività locale',
+    title: 'Sponsorizzate su Instagram per un\'attività locale: come farle rendere',
     excerpt: 'Obiettivo, zona e contenuto: come impostare le sponsorizzate Instagram per un\'attività locale, la differenza tra Metti in evidenza e Gestione inserzioni e cosa misurare.',
     category: 'Advertising',
     tags: ['sponsorizzate', 'instagram', 'meta ads', 'attività locali', 'facebook'],
     author: 'Nicola Carpignano',
     date: '2026-09-28',
+    updated: '2026-12-12',
     cover: '/blog/sponsorizzate-instagram-attivita-locali/cover.jpg',
     coverAlt: 'Mappa con un raggio intorno a un\'attività locale e i risultati messaggi, chiamate e prenotazioni',
     published: true,
-    seoTitle: 'Sponsorizzate Instagram per attività locali: guida | InLab',
+    seoTitle: 'Sponsorizzate Instagram: come farle rendere | InLab',
     seoDescription: 'Sponsorizzate Instagram per attività locali: come scegliere obiettivo e zona, quali contenuti funzionano, cosa misurare e gli errori da evitare.',
     content: `Le **sponsorizzate su Instagram per attività locali** possono portare nuovi clienti dal tuo paese e dai comuni vicini, oppure bruciare budget senza lasciare niente. La differenza raramente sta nel "trucco" giusto: sta nell'obiettivo scelto, nella zona impostata e nel contenuto che mostri. In questa guida vediamo come impostarle passo passo e cosa guardare per capire se funzionano.
 
@@ -2171,6 +2171,20 @@ Se la tua attività è a Taranto o in provincia, nella pagina dedicata alle [cam
 Negli ultimi anni i sistemi di Meta sono diventati molto bravi a trovare le persone giuste da soli, dentro la zona che scegli. Per questo conta sempre di più il contenuto: ne abbiamo parlato nell'articolo su [Meta Ads 2026 e la creatività](/blog/meta-ads-creativita-advantage).
 
 ![I cinque passi per impostare una sponsorizzata Instagram per un'attività locale](/blog/sponsorizzate-instagram-attivita-locali/impostare-campagna.webp)
+
+## Come promuovere un reel su Instagram
+
+Molte attività partono da un reel che è già andato bene e vogliono farlo vedere a più persone della zona. È il modo più semplice per iniziare:
+
+1. **Scegli il reel giusto.** Meglio uno che ha già funzionato con i tuoi follower, che si capisce senza audio e che mostra subito il locale, il prodotto o le persone.
+2. **Tocca "Metti in evidenza"** sotto il reel, dall'account professionale.
+3. **Scegli l'obiettivo:** più visite al profilo, più visite al sito o più messaggi. Per un'attività locale i messaggi sono spesso la scelta più concreta.
+4. **Imposta il pubblico** sulla zona intorno all'attività, non su tutta Italia.
+5. **Decidi durata e budget giornaliero**, poi controlla dopo qualche giorno quanti messaggi o visite sono arrivati.
+
+Se il reel promosso porta contatti, è il segnale che vale la pena passare a Gestione inserzioni, con più versioni dell'annuncio e una misura più precisa.
+
+> **Hai un reel che funziona e vuoi farlo arrivare ai clienti della tua zona?** Impostiamo le sponsorizzate partendo dai contenuti che già rendono, insieme alla gestione dei social come facciamo a [Castellaneta](/gestione-social-castellaneta). [Chiedi un preventivo gratuito](/contatti?servizio=gestione-social): rispondiamo entro 24 ore.
 
 ## Il contenuto che funziona per un'attività locale
 
@@ -2384,16 +2398,17 @@ Giriamo reel per ristoranti e bar del territorio: guarda la nostra gestione soci
   },
   {
     slug: 'servizio-fotografico-ristoranti',
-    title: 'Servizio fotografico per ristoranti: come prepararlo e cosa fotografare',
+    title: 'Servizi fotografici per ristoranti: come prepararli e cosa fotografare',
     excerpt: 'Come preparare il locale, quali piatti e scatti fare, come usare le foto su menu, Instagram e scheda Google e da cosa dipende il costo di uno shooting per ristoranti.',
     category: 'Social media',
     tags: ['shooting', 'ristoranti', 'foto', 'instagram', 'google business profile'],
     author: 'Ilaria Gemma',
     date: '2026-09-29',
+    updated: '2026-12-12',
     cover: '/blog/servizio-fotografico-ristoranti/cover.jpg',
     coverAlt: 'Macchina fotografica che inquadra un piatto con le foto della sala e dello staff',
     published: true,
-    seoTitle: 'Servizio fotografico per ristoranti: guida pratica | InLab',
+    seoTitle: 'Servizi fotografici per ristoranti: guida pratica | InLab',
     seoDescription: 'Servizio fotografico per ristoranti: come preparare il locale, cosa fotografare, come usare le foto su menu, Instagram e scheda Google e come scegliere.',
     content: `Un **servizio fotografico per ristoranti** è una delle cose che si notano di più online: le foto dei piatti e della sala sono spesso il primo motivo per cui qualcuno sceglie di prenotare. In questa guida trovi come preparare il locale, cosa fotografare, come usare le stesse foto per menu, Instagram e scheda Google, e da cosa dipende il costo di uno shooting.
 
@@ -2468,6 +2483,8 @@ Il consiglio pratico è organizzare **foto e video nella stessa giornata**. Ment
 
 ![Come usare le foto del ristorante su menu, Instagram, scheda Google e sito](/blog/servizio-fotografico-ristoranti/foto-ristorante-menu-instagram-google.webp)
 
+> **Vuoi foto dei tuoi piatti che facciano venire voglia di prenotare?** Organizziamo lo shooting nel tuo locale, con scatti pensati per menu, social e scheda Google. [Chiedi un preventivo gratuito](/contatti?servizio=shooting): rispondiamo entro 24 ore.
+
 ## Da cosa dipende il costo di un servizio fotografico
 
 Ogni shooting è diverso, e il preventivo cambia in base a poche voci. Quando confronti due proposte, controlla:
@@ -2488,9 +2505,15 @@ Con [Sottoscala](/cliente/sottoscala), bar di Mottola con una proposta ampia tra
 
 Per [Villa Natia](/cliente/villa-natia), sala ricevimenti e luxury hotel a Mottola, seguiamo matrimoni ed eventi con servizi fotografici e contenuti video. Lo storytelling visivo mette al centro l'eleganza della location e le emozioni delle giornate più importanti: chi sta scegliendo dove festeggiare vuole vedere com'è la sala nel momento in cui conta. In entrambi i casi il punto di partenza è stato lo stesso: fotografare quello che il cliente trova davvero, nel modo più bello possibile.
 
+Lo stesso vale per due ristoranti di Castellaneta e della sua marina. Per [Casa28](/cliente/casa28), ristorante di Castellaneta, abbiamo realizzato uno shooting fotografico dei piatti, con immagini da usare sui social, sul menu e online. Per [Il Paradiso](/cliente/il-paradiso), lido di Castellaneta Marina con un ristorante affacciato sul mare, abbiamo fotografato i piatti del ristorante per far venire voglia di fermarsi a pranzo o a cena dopo una giornata in spiaggia. Sono due esempi di come gli stessi servizi fotografici per ristoranti cambiano con il locale: trattoria in paese da una parte, ristorante sul mare dall'altra.
+
 Un'ultima lezione riguarda la stagionalità. In provincia di Taranto il menu cambia con le stagioni, e d'estate molti locali tra Castellaneta Marina e Ginosa Marina hanno una clientela diversa. Conviene programmare **due sessioni all'anno**, una per il menu estivo e una per quello invernale, invece di usare le stesse foto per anni.
 
 ## Domande frequenti
+
+### Cosa includono i servizi fotografici per ristoranti?
+
+Di solito le foto dei piatti, dell'ambiente e delle persone al lavoro, il fotoritocco e i file nei formati per menu, sito, social e scheda Google. Prima di scegliere, chiedi sempre quanti scatti finali sono inclusi e dove potrai usarli.
 
 ### Come prepararsi a un servizio fotografico per il ristorante?
 
@@ -2658,7 +2681,7 @@ Scopri il nostro servizio di [branding e identità visiva](/branding) oppure [ra
     tags: ['agenzia di comunicazione', 'Taranto', 'attività locali', 'marketing locale', 'social media'],
     author: 'Nicola Carpignano',
     date: '2026-10-03',
-    updated: '2026-11-23',
+    updated: '2026-12-13',
     cover: '/blog/agenzia-comunicazione-taranto-come-scegliere/cover.jpg',
     coverAlt: 'Checklist con le domande per scegliere un\'agenzia di comunicazione a Taranto',
     published: true,
@@ -2759,7 +2782,7 @@ Un freelance può bastare se ti serve una sola competenza, per esempio solo i te
 
 ### Quanto tempo serve per vedere i primi risultati?
 
-Un buon lavoro mostra i primi risultati già dopo il primo mese, e con le sponsorizzate i primi contatti possono arrivare anche prima. Da lì i risultati crescono solo se la comunicazione continua: va pensata come un investimento, non come un tentativo di poche settimane. Diffida di chi promette risultati importanti in pochi giorni, e chiedi all'agenzia cosa misurerete insieme già alla fine del primo mese.
+Con un buon lavoro i primi segnali, come visualizzazioni e messaggi, possono arrivare già nel primo mese, e con le sponsorizzate i primi contatti possono arrivare anche prima. Da lì i risultati crescono solo se la comunicazione continua: va pensata come un investimento, non come un tentativo di poche settimane. Diffida di chi promette risultati importanti in pochi giorni, e chiedi all'agenzia cosa misurerete insieme già alla fine del primo mese.
 
 ### Posso cambiare agenzia senza perdere i profili?
 
@@ -2773,7 +2796,7 @@ Sì, se viene sul posto per riprese e incontri e ha un referente sempre raggiung
 
 Prima del primo incontro scrivi su un foglio tre cose: cosa vendi, a chi, e cosa vorresti che succedesse tra sei mesi. Porta il foglio all'incontro insieme alle 7 domande: capirai in pochi minuti se l'agenzia che hai davanti fa per te.
 
-Se hai un'attività a Taranto o in provincia, scopri come lavoriamo come [agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto) e cosa include la nostra [gestione social a Taranto](/gestione-social-taranto). Oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
+Se hai un'attività a Taranto o in provincia, scopri come lavoriamo per chi cerca un'[agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto) e cosa include la nostra [gestione social a Taranto](/gestione-social-taranto). Oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
   },
   {
     slug: 'social-media-manager-taranto',
@@ -2783,7 +2806,7 @@ Se hai un'attività a Taranto o in provincia, scopri come lavoriamo come [agenzi
     tags: ['social media manager', 'Taranto', 'gestione social', 'instagram', 'attività locali'],
     author: 'Nicola Carpignano',
     date: '2026-10-03',
-    updated: '2026-11-23',
+    updated: '2026-12-13',
     cover: '/blog/social-media-manager-taranto/cover.jpg',
     coverAlt: 'Social media manager a Taranto che pianifica contenuti, riprese e report per un\'attività',
     published: true,
@@ -2885,7 +2908,7 @@ Per strategia, testi, pubblicazione e messaggi sì. Per foto e video invece serv
 
 ### Quanto tempo serve per vedere risultati?
 
-Più messaggi e più interazioni dalle persone della zona si notano già dopo il primo mese. Da lì in poi conta la costanza: un social media manager lavora bene se ha tempo per costruire, non se viene giudicato dopo poche settimane. Le sponsorizzate possono accelerare, se c'è un'offerta chiara.
+I primi segnali, come più messaggi e più interazioni dalle persone della zona, possono arrivare già nel primo mese, se si pubblica con costanza. Da lì in poi conta la costanza: un social media manager lavora bene se ha tempo per costruire, non se viene giudicato dopo poche settimane. Le sponsorizzate possono accelerare, se c'è un'offerta chiara.
 
 ### Devo dare la password dei miei profili?
 
@@ -2895,7 +2918,7 @@ No. Su Instagram e Facebook si può aggiungere il social media manager come coll
 
 Prendi le ultime dieci pubblicazioni sui tuoi profili e segna quante ti hanno portato un messaggio, una chiamata o una visita. Se la risposta è "quasi nessuna" o "non lo so", il problema non è quanto pubblichi, ma il metodo. Se stai valutando di affidarti a qualcuno, leggi anche [quanto costa un social media manager in Puglia](/blog/quanto-costa-social-media-manager-puglia) e da cosa dipende il preventivo.
 
-Scopri come lavoriamo come [social media manager a Taranto](/gestione-social-taranto) e cosa facciamo come [agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto). Oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
+Scopri come lavoriamo come [social media manager a Taranto](/gestione-social-taranto) e cosa facciamo per chi cerca un'[agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto). Oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
   },
   {
     slug: 'recensioni-google-come-chiederle-rispondere',
@@ -3350,7 +3373,7 @@ Aiutano nei momenti decisivi: lancio di un evento, apertura della stagione, prom
 
 Apri il tuo profilo Instagram e la scheda Google e guardali con gli occhi di un ospite che non ti conosce: le foto fanno venire voglia di prenotare? Si capisce subito come contattarti? Se la risposta è no, è da lì che partiamo.
 
-Seguiamo masserie e strutture in tutta la Puglia, dalla zona di Crispiano alla Valle d'Itria: trovi come lavoriamo a [Crispiano](/agenzia-comunicazione-crispiano), a [Ostuni](/agenzia-comunicazione-ostuni) e a [Conversano](/agenzia-comunicazione-conversano).
+Seguiamo masserie e strutture in tutta la Puglia, dalla zona di Crispiano alla Valle d'Itria: trovi come lavoriamo a [Crispiano](/agenzia-comunicazione-crispiano), a [Ostuni](/agenzia-comunicazione-ostuni) e a [Conversano](/agenzia-comunicazione-conversano). Se la tua struttura è sulla costa barese, leggi anche come [comunicare un'attività a Polignano a Mare e Monopoli](/blog/comunicare-attivita-polignano-monopoli) tra turisti e clienti del posto.
 
 Scopri la nostra [gestione social](/gestione-social) oppure [raccontaci la tua struttura](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
   },
@@ -3657,7 +3680,7 @@ Seguiamo ristoranti e bar in tutta la provincia: vedi la nostra gestione social 
     tags: ['pubblicità locale', 'attività locali', 'taranto', 'google', 'social media'],
     author: 'Nicola Carpignano',
     date: '2026-11-10',
-    updated: '2026-11-23',
+    updated: '2026-12-13',
     cover: '/blog/pubblicizzare-attivita-locale-provincia-taranto/cover.jpg',
     coverAlt: 'Mappa della provincia di Taranto con i canali per pubblicizzare un\'attività locale',
     published: true,
@@ -3717,13 +3740,13 @@ Servono entrambi. Su Google ti trova chi cerca già un'attività come la tua; su
 
 ### Quanto tempo serve per vedere risultati?
 
-Le sponsorizzate possono dare i primi contatti in poche settimane, e già dopo il primo mese si vedono i primi effetti anche sui social. Scheda Google e recensioni migliorano passo dopo passo: più a lungo lavori con costanza, più la pubblicità rende.
+Le sponsorizzate possono dare i primi contatti in poche settimane, e già nel primo mese possono arrivare i primi segnali anche sui social, come visualizzazioni e messaggi. Scheda Google e recensioni migliorano passo dopo passo: più a lungo lavori con costanza, più la pubblicità rende.
 
 ## Da dove partire
 
 Fai una prova: cerca su Google la tua categoria e il tuo paese, come farebbe un cliente. Compari? Le foto e le recensioni ti rappresentano? Da quella ricerca capisci subito cosa sistemare per primo.
 
-Seguiamo attività in tutta la provincia: vedi come lavoriamo come agenzia a [Taranto](/agenzia-comunicazione-taranto), a [Massafra](/agenzia-comunicazione-massafra) e a [Castellaneta](/agenzia-comunicazione-castellaneta). Scopri le nostre [campagne Meta Ads](/meta-ads) e la [gestione social](/gestione-social), oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
+Seguiamo attività in tutta la provincia: vedi come lavoriamo a [Taranto](/agenzia-comunicazione-taranto), a [Massafra](/agenzia-comunicazione-massafra) e a [Castellaneta](/agenzia-comunicazione-castellaneta). Scopri le nostre [campagne Meta Ads](/meta-ads) e la [gestione social](/gestione-social), oppure [raccontaci la tua attività](/contatti): in 24 ore ti diciamo da dove partiremmo.`,
   },
   {
     slug: 'quanto-costa-social-media-manager-puglia',
@@ -3811,6 +3834,7 @@ Seguiamo attività in tutta la Puglia: vedi la nostra gestione social a [Taranto
     tags: ['sito web', 'preventivo', 'attività locali', 'puglia', 'e-commerce'],
     author: 'Nicola Carpignano',
     date: '2026-11-17',
+    updated: '2026-12-10',
     cover: '/blog/quanto-costa-sito-web-attivita-locale-puglia/cover.jpg',
     coverAlt: 'Le voci che fanno cambiare il prezzo di un sito web per un\'attività locale in Puglia',
     published: true,
@@ -3881,7 +3905,7 @@ Il progetto sì, ma dominio, hosting e manutenzione hanno costi che continuano n
 
 Apri il telefono e cerca la tua attività su Google come farebbe un cliente: cosa trova? Annota cosa manca (orari, servizi, foto, un modo per prenotare) e quali siti dei concorrenti ti sembrano più chiari. Quella lista è già una traccia per il tuo futuro sito, e la base per chiedere preventivi confrontabili.
 
-Realizziamo siti per attività in tutta la Puglia: vedi la nostra agenzia di comunicazione a [Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Bari](/agenzia-comunicazione-bari). Scopri il servizio di [siti web](/siti-web) oppure [mandaci la tua lista](/contatti): ti rispondiamo entro 24 ore con le pagine che faremmo per prime.`,
+Realizziamo siti per attività in tutta la Puglia: vedi come lavoriamo a [Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Bari](/agenzia-comunicazione-bari). Scopri il servizio di [siti web](/siti-web) oppure [mandaci la tua lista](/contatti): ti rispondiamo entro 24 ore con le pagine che faremmo per prime.`,
   },
   {
     slug: 'social-investimento-risultati-clienti',
@@ -3891,7 +3915,7 @@ Realizziamo siti per attività in tutta la Puglia: vedi la nostra agenzia di com
     tags: ['gestione social', 'risultati', 'clienti', 'taranto', 'attività locali'],
     author: 'Nicola Carpignano',
     date: '2026-11-20',
-    updated: '2026-11-23',
+    updated: '2026-12-13',
     cover: '/blog/social-investimento-risultati-clienti/cover.jpg',
     coverAlt: 'I risultati di quattro clienti InLab dopo la gestione dei social: follower, prenotazioni, vendite ed eventi sold out',
     published: true,
@@ -3934,7 +3958,7 @@ Sono quattro attività molto diverse: un'azienda artigiana, un'officina, una pas
 1. **Un obiettivo preciso**: prenotazioni, clienti nuovi, vendite in negozio o posti agli eventi, non solo "più like".
 2. **Contenuti veri**: le persone, il lavoro, i prodotti, senza immagini prese da internet.
 3. **Costanza**: un piano mese per mese, anche quando sembra che non succeda niente.
-4. **Continuità**: i primi segnali arrivano già nel primo mese, quelli più grandi crescono restando costanti.
+4. **Continuità**: i primi segnali possono arrivare già nel primo mese, quelli più grandi crescono restando costanti.
 
 Quanto costa un lavoro così dipende da molte voci, che spieghiamo nella guida su [quanto costa un social media manager in Puglia](/blog/quanto-costa-social-media-manager-puglia).
 
@@ -3942,7 +3966,7 @@ Quanto costa un lavoro così dipende da molte voci, che spieghiamo nella guida s
 
 ### In quanto tempo si vedono i risultati sui social?
 
-Dipende dall'attività e dall'obiettivo, ma i primi segnali, come più messaggi e più richieste, si vedono già dopo il primo mese. I risultati più solidi, come agenda piena o eventi sold out, arrivano con la continuità. È proprio questa la differenza tra spesa e investimento: chi smette dopo poche settimane paga senza raccogliere.
+Dipende dall'attività e dall'obiettivo, ma i primi segnali, come più messaggi e più richieste, possono arrivare già nel primo mese, se si pubblica con costanza. I risultati più solidi, come agenda piena o eventi sold out, arrivano con la continuità. È proprio questa la differenza tra spesa e investimento: chi smette dopo poche settimane paga senza raccogliere.
 
 ### Come si misura se la gestione social sta funzionando?
 
@@ -4116,6 +4140,7 @@ Seguiamo negozi di ottica e attività del territorio: guarda la nostra gestione 
     tags: ['google', 'core update', 'google business profile', 'seo locale', 'taranto'],
     author: 'Nicola Carpignano',
     date: '2026-11-30',
+    updated: '2026-12-22',
     cover: '/blog/google-novembre-2026-core-update-scheda-attivita-locale/cover.jpg',
     coverAlt: 'Le verifiche da fare su sito e scheda Google dopo il core update di novembre 2026',
     published: true,
@@ -4127,7 +4152,9 @@ Seguiamo negozi di ottica e attività del territorio: guarda la nostra gestione 
 
 ## Cos'è il core update di novembre 2026
 
-Google lo ha annunciato sul [Search Status Dashboard](https://status.search.google.com/): è partito il 10 novembre 2026, riguarda tutte le lingue e il rilascio si è concluso il 24 novembre, dopo circa due settimane. Sullo stesso dashboard Google ha già preannunciato un nuovo core update per dicembre 2026. Un core update non è una penalizzazione di un sito preciso: Google rivede in generale come valuta i contenuti, e alcune pagine guadagnano posizioni mentre altre ne perdono.
+Google lo ha annunciato sul [Search Status Dashboard](https://status.search.google.com/): è partito il 10 novembre 2026, riguarda tutte le lingue e il rilascio si è concluso il 24 novembre, dopo circa due settimane.
+
+**Aggiornamento del 22 dicembre 2026.** Subito dopo è arrivato anche il core update di dicembre. Google l'ha avviato il 2 dicembre, ma lo ha comunicato solo il 16. Il rilascio si è concluso il 18 dicembre, come riporta lo [stato del Search Status Dashboard](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X) ripreso da [Search Engine Land](https://searchengineland.com/google-december-2026-core-update-rollout-is-now-complete-504537). Google ha già preannunciato un altro core update per gennaio 2027. Se vedi movimenti nelle visite di dicembre, guarda i dati dal 18 dicembre in poi e fai gli stessi controlli di questa guida. Un core update non è una penalizzazione di un sito preciso: Google rivede in generale come valuta i contenuti, e alcune pagine guadagnano posizioni mentre altre ne perdono.
 
 Per questi aggiornamenti Google non dà istruzioni specifiche. Il consiglio resta quello della sua [guida ufficiale sui core update](https://developers.google.com/search/docs/appearance/core-updates): pubblicare contenuti utili, scritti per le persone e non solo per i motori di ricerca.
 
@@ -4176,7 +4203,7 @@ Possono arrivare da partner esterni collegati a Google. Se non li riconosci, ver
 
 Oggi stesso cerca la tua attività su Google dal telefono, come farebbe un cliente. Tocca ogni pulsante della scheda, "Prenota", "Ordina", "Sito", "Chiama", e annota quelli che non portano dove dovrebbero.
 
-Seguiamo sito e scheda Google di attività del territorio: guarda la nostra agenzia di comunicazione a [Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Massafra](/agenzia-comunicazione-massafra). Se trovi qualcosa che non va, [mandaci l'elenco](/contatti): entro 24 ore ti diciamo da dove partire.`,
+Seguiamo sito e scheda Google di attività del territorio: guarda come lavoriamo a [Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Massafra](/agenzia-comunicazione-massafra). Se trovi qualcosa che non va, [mandaci l'elenco](/contatti): entro 24 ore ti diciamo da dove partire.`,
   },
   {
     slug: 'agenzia-o-freelance-social-attivita-locale',
@@ -4186,6 +4213,7 @@ Seguiamo sito e scheda Google di attività del territorio: guarda la nostra agen
     tags: ['gestione social', 'agenzia', 'freelance', 'social media manager', 'taranto'],
     author: 'Nicola Carpignano',
     date: '2026-12-01',
+    updated: '2026-12-10',
     cover: '/blog/agenzia-o-freelance-social-attivita-locale/cover.jpg',
     coverAlt: 'Agenzia, freelance o persona interna: le domande per scegliere chi segue i social di un\'attività locale',
     published: true,
@@ -4211,7 +4239,7 @@ Un freelance bravo è una risorsa preziosa quando il lavoro è definito: scriver
 
 ## Quando conviene un'agenzia
 
-Un'agenzia ha senso quando servono più competenze insieme e quando i social devono portare risultati misurabili, non solo presenza. Con [Olio Vanessa](/cliente/olio-vanessa) di Castellaneta seguiamo tutto: strategia, foto, video e grafiche. Con [Inox Racing Puglia](/cliente/inox-racing-puglia) il lavoro è diverso: seguiamo la strategia e supportiamo il titolare nella pubblicazione dei contenuti. Un'agenzia può modulare il servizio in base a quello che l'attività sa già fare.
+Un'agenzia, o uno studio creativo con più professionisti, ha senso quando servono più competenze insieme e quando i social devono portare risultati misurabili, non solo presenza. Noi siamo uno studio creativo di due liberi professionisti: con [Olio Vanessa](/cliente/olio-vanessa) di Castellaneta seguiamo tutto: strategia, foto, video e grafiche. Con [Inox Racing Puglia](/cliente/inox-racing-puglia) il lavoro è diverso: seguiamo la strategia e supportiamo il titolare nella pubblicazione dei contenuti. Chi mette insieme più competenze può modulare il servizio in base a quello che l'attività sa già fare.
 
 > **Non sai se ti serve un'agenzia o una persona sola?** Ti diciamo con onestà cosa conviene alla tua attività, anche se la risposta non siamo noi. [Chiedi un preventivo gratuito](/contatti?servizio=gestione-social): rispondiamo entro 24 ore.
 
@@ -4316,6 +4344,7 @@ Seguiamo i social di ristoranti e locali del territorio: guarda la nostra gestio
     tags: ['geo', 'chatgpt', 'risposte ai', 'google', 'attività locali'],
     author: 'Nicola Carpignano',
     date: '2026-12-08',
+    updated: '2026-12-10',
     cover: '/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita/cover.jpg',
     coverAlt: 'Le domande da fare a ChatGPT e Gemini per controllare se citano un\'attività in provincia di Taranto',
     published: true,
@@ -4384,7 +4413,7 @@ Una volta al mese, con le stesse domande, è sufficiente per capire se le modifi
 
 Oggi stesso fai le quattro domande di questa guida a ChatGPT, a Gemini e alla ricerca Google, e annota le risposte su un foglio. È la tua fotografia di partenza.
 
-Lavoriamo su come le attività della provincia vengono trovate e descritte online, dalla ricerca classica alle AI: trovi come nelle pagine della nostra agenzia a [Taranto](/agenzia-comunicazione-taranto), [Castellaneta](/agenzia-comunicazione-castellaneta) e [Massafra](/agenzia-comunicazione-massafra), e nel servizio di [siti web](/siti-web). Se vuoi, [mandaci il tuo foglio](/contatti): entro 24 ore ti diciamo cosa sistemare per primo.`,
+Lavoriamo su come le attività della provincia vengono trovate e descritte online, dalla ricerca classica alle AI: trovi come nelle pagine dedicate a [Taranto](/agenzia-comunicazione-taranto), [Castellaneta](/agenzia-comunicazione-castellaneta) e [Massafra](/agenzia-comunicazione-massafra), e nel servizio di [siti web](/siti-web). Se vuoi, [mandaci il tuo foglio](/contatti): entro 24 ore ti diciamo cosa sistemare per primo.`,
   },
   {
     slug: 'muse-meta-agente-ai-attivita-locale',
@@ -4394,6 +4423,7 @@ Lavoriamo su come le attività della provincia vengono trovate e descritte onlin
     tags: ['muse', 'meta', 'agenti ai', 'intelligenza artificiale', 'siti web', 'attività locali'],
     author: 'Nicola Carpignano',
     date: '2026-12-09',
+    updated: '2026-12-10',
     cover: '/blog/muse-meta-agente-ai-attivita-locale/cover.jpg',
     coverAlt: 'Muse, l\'agente AI di Meta: un utente chiede di prenotare e l\'agente apre il sito dell\'attività e compila il modulo',
     published: true,
@@ -4454,7 +4484,7 @@ Un esempio è il sito che abbiamo realizzato per lo [Studio Dentistico Ricciardi
 3. **Controlla i moduli.** Compila tu il modulo di contatto o di prenotazione dal telefono. Se è lento o confuso, va semplificato.
 4. **Non comprare scorciatoie.** Come spieghiamo nell'articolo su [SEO e risposte AI di Google](/blog/seo-ai-overviews-geo-google), non esistono trucchi per farsi scegliere dalle AI: valgono le buone pratiche di sempre.
 
-Seguiamo siti e comunicazione per attività di tutta la provincia, con l'[agenzia di comunicazione a Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Massafra](/agenzia-comunicazione-massafra).
+Come studio creativo seguiamo siti e comunicazione per attività di tutta la provincia: trovi come lavoriamo a [Taranto](/agenzia-comunicazione-taranto), a [Castellaneta](/agenzia-comunicazione-castellaneta) e a [Massafra](/agenzia-comunicazione-massafra).
 
 ## Domande frequenti
 
@@ -4477,5 +4507,307 @@ Se vuoi capire se il sito della tua attività è chiaro e facile da usare, [scri
 - [Meet Muse: Your Personal AI Agent, Now in the EU – Meta, 7 dicembre 2026](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/)
 - [Introducing Muse in the UK – Meta, 23 novembre 2026](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/)
 - [Introducing Muse – Meta, 8 settembre 2026](https://about.fb.com/news/2026/09/introducing-muse)`,
+  },
+  {
+    slug: 'reel-officine-autoricambi-taranto',
+    title: 'Reel per officine e negozi di ricambi: idee da girare in provincia di Taranto',
+    excerpt: 'Cosa girare per i social di un\'autofficina o di un negozio di ricambi auto e moto: idee di reel, chi mettere davanti alla telecamera e come trasformare le domande dei clienti in video.',
+    category: 'Social media',
+    tags: ['reel', 'officine', 'autoricambi', 'video', 'social media', 'taranto'],
+    author: 'Nicola Carpignano',
+    date: '2026-12-12',
+    updated: '2026-12-13',
+    cover: '/blog/reel-officine-autoricambi-taranto/cover.jpg',
+    coverAlt: 'Idee di reel per un\'autofficina e un negozio di ricambi: il titolare in officina, i ricambi sul bancone e le domande dei clienti',
+    published: true,
+    seoTitle: 'Reel per officine e ricambi: idee da girare | InLab',
+    seoDescription: 'Reel per officine e negozi di ricambi in provincia di Taranto: cosa girare, chi mettere davanti alla telecamera e come usare le domande dei clienti.',
+    content: `Un'officina o un negozio di ricambi non sembrano attività "da social". Non c'è un piatto da fotografare né una vetrina che cambia ogni settimana. Eppure sono tra le attività che si prestano di più ai video brevi, perché hanno due cose che la gente cerca: **persone riconoscibili e problemi concreti da risolvere**. In questa guida vediamo cosa girare, chi mettere davanti alla telecamera e come usare le domande dei clienti, con due esempi della provincia di Taranto.
+
+**Risposta breve: per un'officina funzionano i reel con il titolare e il team protagonisti, quelli che spiegano un guasto comune in parole semplici e quelli che seguono le stagioni (gomme, viaggi, aria condizionata). Per un negozio di ricambi funzionano i video sui prodotti e sui servizi meno conosciuti, girati con le persone del negozio. In entrambi i casi il tono giusto è quello di chi lavora lì: spontaneo, anche ironico, mai da spot.**
+
+## Perché i reel funzionano per un'officina
+
+Scegliere un meccanico è una questione di fiducia. Chi porta l'auto vuole sapere che dall'altra parte c'è una persona competente e onesta, che spiega cosa sta facendo. Un reel fa vedere proprio questo: il volto del titolare, il modo in cui parla, l'officina in ordine, il lavoro fatto con cura.
+
+C'è poi un vantaggio pratico. In un'officina succede ogni giorno qualcosa da raccontare: un guasto curioso, un'auto d'epoca da sistemare, la domanda che fanno tutti i clienti in quel periodo. Il materiale non manca, basta abituarsi a riprenderlo.
+
+## Idee di reel per un'autofficina
+
+- **Il guasto della settimana.** Un problema comune spiegato in 30 secondi: cosa succede, da cosa te ne accorgi, perché conviene non aspettare. Niente termini tecnici, come se lo spiegassi a un cliente al bancone.
+- **"Me l'hanno chiesto in tanti".** Le domande che arrivano al telefono o su WhatsApp diventano video: ogni quanto si cambia l'olio, cosa vuol dire una spia accesa, quando controllare le gomme.
+- **Le stagioni dell'auto.** Gomme invernali, controlli prima di un viaggio, aria condizionata prima dell'estate: sono i momenti in cui le persone ci pensano, e un video uscito al momento giusto ricorda a chi chiamare.
+- **Il team al lavoro.** Chi fa cosa in officina, presentato con leggerezza. Le persone si affezionano ai volti, non ai loghi.
+- **Prima e dopo di un lavoro.** Un'auto che arriva malconcia e riparte sistemata, con il permesso del proprietario e senza mostrare targhe.
+- **Il lato ironico.** Le scene di ogni giorno in officina raccontate con una battuta, anche in dialetto se è il modo di parlare del titolare.
+
+![Idee di reel per officine e negozi di ricambi, divise per tema](/blog/reel-officine-autoricambi-taranto/idee-reel-officine.webp)
+
+> **Hai un'officina o un negozio di ricambi e non sai da dove partire con i video?** Prepariamo con te un calendario di reel adatto al tuo lavoro e alle persone del tuo team. [Chiedi un preventivo gratuito](/contatti?servizio=gestione-social): rispondiamo entro 24 ore.
+
+## Idee di reel per un negozio di ricambi auto e moto
+
+Un negozio di ricambi ha un problema diverso: molte persone non sanno cosa vende davvero. I video servono a mostrarlo.
+
+- **Il prodotto che non ti aspetti.** Accessori, prodotti per la cura dell'auto o della moto, articoli di stagione: un video breve per ognuno, con chi lavora in negozio che lo presenta.
+- **I servizi meno conosciuti.** Se il negozio offre anche piccole riparazioni o servizi utili al paese, un reel per spiegarli porta clienti nuovi.
+- **"Ce l'avete?"** Le richieste più curiose dei clienti, raccontate con simpatia.
+- **Consigli veloci.** Come scegliere il prodotto giusto per la propria auto o moto, in pochi secondi.
+
+## Due esempi dalla provincia di Taranto
+
+**[Nunzio Putignano Autofficina](/cliente/nunzio-putignano), a Palagiano.** Per raccontare l'officina abbiamo scelto la strada più naturale: reel simpatici e spontanei, spesso in dialetto, con il titolare e il suo team in prima linea. È una comunicazione vicina alle persone, che fa sorridere e rende l'officina riconoscibile in paese e sui social. Secondo il titolare, con i social sono aumentati molto i clienti e l'autorevolezza: arrivano clienti anche da Bari, a circa 60 km, e contatti da altre regioni. È lo stesso lavoro che facciamo nella [gestione social a Palagiano](/gestione-social-palagiano).
+
+**[DIRAM](/cliente/diram-autoricambi), a Palagianello.** È un negozio di ricambi, accessori e prodotti per auto e moto, che offre anche piccole riparazioni di monopattini ed e-bike e un servizio di punto Poste. Qui i contenuti puntano su video simpatici con le persone del negozio come protagonisti: un modo diretto per far conoscere l'assortimento e i servizi e creare un legame con la clientela. Lo seguiamo con la [gestione social a Palagianello](/gestione-social-palagianello).
+
+Due attività dello stesso settore, due modi diversi di stare sui social. Il punto in comune è che i protagonisti sono sempre le persone che ci lavorano.
+
+## Cosa evitare
+
+- **I video da catalogo.** Un ricambio fotografato su fondo bianco con il prezzo sopra non racconta niente di te. Lo trovi uguale su qualsiasi sito.
+- **Fingere un tono che non è il tuo.** Se il titolare è riservato, meglio video tranquilli in cui spiega un lavoro. L'ironia funziona solo se è naturale.
+- **Mostrare dati dei clienti.** Targhe, nomi e documenti non devono mai comparire nelle riprese.
+- **Sparire per settimane.** Meglio un reel a settimana per tutto l'anno che dieci in un mese e poi niente. Per decidere il ritmo trovi qualche indicazione nell'articolo su [quante volte pubblicare sui social](/blog/quante-volte-pubblicare-social).
+
+Se ti stai chiedendo se ti servono più reel o più post, ne parliamo nella guida su [reel o post, cosa pubblicare su Instagram](/blog/reel-o-post-cosa-pubblicare-instagram). E se hai anche un bar o un ristorante, trovi altre idee nell'articolo sui [reel per ristoranti](/blog/idee-reel-ristoranti).
+
+## Quando si vedono i risultati
+
+I reel di un'officina lavorano in due modi. Il primo è subito: un video sul guasto di stagione porta messaggi e telefonate da chi ha proprio quel problema. Il secondo cresce nel tempo: a forza di vedere il titolare e il team, le persone della zona iniziano a riconoscerli e a pensare a loro quando serve. I primi segnali, come visualizzazioni e messaggi, possono arrivare già nel primo mese, se si pubblica con costanza. Per questo i social vanno visti come un investimento, non come una spesa da tagliare al primo mese tranquillo.
+
+## Domande frequenti
+
+**Devo comparire io nei video?**
+Non è obbligatorio, ma aiuta molto. Chi sceglie un meccanico vuole sapere chi gli mette le mani sull'auto. Se non ti senti a tuo agio, si può partire con video in cui spieghi un lavoro mentre lo fai, senza guardare in camera.
+
+**Quanto tempo mi porta via girare i reel?**
+Poco, se le riprese sono organizzate. Noi prepariamo le idee prima, giriamo più video nella stessa mattinata e li montiamo dopo, così il lavoro in officina non si ferma.
+
+**Posso fare i video da solo con il telefono?**
+Sì, per i contenuti più veloci, come le domande dei clienti o le storie. Per i reel che devono durare nel tempo conviene un aiuto per le idee, il montaggio e la costanza delle uscite.
+
+## Da dove partire
+
+Fai una lista delle cinque domande che i clienti ti fanno più spesso: sono i tuoi primi cinque reel. Poi scegli chi del team se la cava meglio davanti alla telecamera e fissa un giorno al mese per le riprese.
+
+Se vuoi una mano, seguiamo officine e negozi della provincia, da Palagiano a Taranto con la [gestione social a Taranto](/gestione-social-taranto). [Scrivici dalla pagina contatti](/contatti?servizio=gestione-social): raccontaci la tua attività e ti rispondiamo entro 24 ore.`,
+  },
+  {
+    slug: 'visite-chatgpt-gemini-ga4-canale-ai-assistant',
+    title: 'Quante visite ti portano ChatGPT e Gemini? Il canale AI Assistant di GA4 per un\'attività in provincia di Taranto',
+    excerpt: 'Google Analytics 4 ha un canale che conta le visite arrivate da ChatGPT, Gemini, Copilot e altri assistenti AI. Dove trovarlo, cosa conta e cosa no, e come leggerlo se hai un\'attività locale.',
+    category: 'SEO',
+    tags: ['geo', 'ga4', 'google analytics', 'chatgpt', 'gemini', 'attività locali'],
+    author: 'Nicola Carpignano',
+    date: '2026-12-15',
+    cover: '/blog/visite-chatgpt-gemini-ga4-canale-ai-assistant/cover.jpg',
+    coverAlt: 'Il canale AI Assistant nel report di acquisizione di Google Analytics 4, con le visite arrivate da ChatGPT e Gemini',
+    published: true,
+    seoTitle: 'Visite da ChatGPT in GA4: il canale AI Assistant | InLab',
+    seoDescription: 'Quante visite ti portano ChatGPT e Gemini? Dove trovare il canale AI Assistant di GA4, cosa conta e cosa no e come leggerlo per un\'attività locale.',
+    content: `Nella guida su [come sapere se ChatGPT conosce la tua attività](/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita) abbiamo visto come controllare se le AI parlano di te. Il passo successivo è capire **quante persone arrivano davvero sul tuo sito** dopo aver chiesto qualcosa a ChatGPT, Gemini o un altro assistente. Da maggio 2026 Google Analytics 4 ha un canale apposta: si chiama **AI Assistant**. Vediamo dove trovarlo, cosa conta e come leggerlo se hai un'attività in provincia di Taranto.
+
+**Risposta breve: in GA4 apri il report di acquisizione del traffico e guarda il gruppo di canali predefinito. La riga "AI Assistant" conta le visite arrivate da ChatGPT, Gemini, Copilot, Claude e altri assistenti. Non conta le AI Overviews e AI Mode di Google, che restano nella ricerca organica. Per un'attività locale i numeri saranno piccoli: l'importante è guardare quali pagine visitano e se poi ti contattano.**
+
+## Cos'è il canale AI Assistant di GA4
+
+GA4 divide le visite in canali: ricerca organica, social, diretto, referral e così via. Secondo la [guida ufficiale ai gruppi di canali](https://support.google.com/analytics/answer/9756891?hl=en), il canale **AI Assistant** raccoglie le visite di chi arriva da assistenti come ChatGPT, Gemini, Deepseek, Copilot o Grok. Google lo ha aggiunto ai report a maggio 2026, come si legge nelle [novità di Google Analytics](https://support.google.com/analytics/answer/9164320?hl=en).
+
+Prima queste visite finivano quasi sempre tra i "referral", mescolate ai link da altri siti. Ora hanno una riga tutta loro.
+
+## Dove trovarlo, passo per passo
+
+1. Apri Google Analytics 4 e scegli la proprietà del tuo sito.
+2. Vai su **Rapporti**, poi **Acquisizione** e **Acquisizione traffico**.
+3. Controlla che la tabella sia divisa per **gruppo di canali predefinito della sessione**.
+4. Cerca la riga **AI Assistant**: vedi quante sessioni, quanti utenti e quanti eventi chiave sono arrivati da lì.
+5. Per sapere da quale assistente arrivano, aggiungi la dimensione **sorgente della sessione**: vedrai per esempio chatgpt.com o gemini.google.com.
+
+![Dove trovare il canale AI Assistant in GA4, in cinque passaggi](/blog/visite-chatgpt-gemini-ga4-canale-ai-assistant/canale-ai-assistant-ga4.webp)
+
+## Cosa conta e cosa non conta
+
+Qui è facile confondersi, quindi conviene essere precisi.
+- **Conta** le visite che arrivano da un assistente AI riconosciuto da Google, quando il browser dice da dove arriva la persona.
+- **Non conta** le AI Overviews e AI Mode di Google: chi clicca da lì resta nella **ricerca organica**. Per quelle si usa Search Console.
+- **Può non contare** alcune visite dalle app: se un'app non passa l'informazione sulla provenienza, la visita finisce nel traffico **diretto**. Quindi i numeri reali possono essere un po' più alti di quelli che vedi.
+
+> **Vuoi sapere se il tuo sito misura bene le visite e le richieste che arrivano?** Controlliamo GA4, gli eventi di contatto e le pagine che portano clienti, e ti spieghiamo i numeri in modo semplice. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
+
+## Come leggere i numeri se hai un'attività locale
+
+Per un ristorante di Castellaneta o uno studio di Palagiano, le visite da AI saranno probabilmente poche. Non è un problema. Contano tre cose:
+- **quali pagine visitano**: se arrivano sulla pagina di un servizio, l'assistente sta usando quella pagina come fonte;
+- **se poi ti contattano**: guarda gli eventi chiave, come l'invio del modulo, il clic sul telefono o su WhatsApp;
+- **come cambiano nel tempo**: confronta un mese con l'altro, non un giorno con l'altro.
+
+Il canale è utile soprattutto per capire **quali contenuti le AI considerano affidabili**. Se una pagina riceve visite da ChatGPT, vale la pena tenerla aggiornata e completa.
+
+## Un esempio dalla provincia di Taranto
+
+Per lo [Studio Dentistico Ricciardi](/casi-studio/ricciardi) di Palagiano abbiamo lavorato su nuovo sito Lumina, campagne di lead generation e social, per trasformare la fiducia online in prenotazioni. In un progetto così, sapere da dove arrivano le persone che chiedono un appuntamento è il punto di partenza per decidere dove investire. Il canale AI Assistant aggiunge una voce in più da tenere d'occhio, accanto a ricerca organica, social e campagne.
+
+Seguiamo siti e misurazione per attività della provincia: trovi come lavoriamo a [Taranto](/agenzia-comunicazione-taranto), a [Palagiano](/agenzia-comunicazione-palagiano) e a [Castellaneta](/agenzia-comunicazione-castellaneta).
+
+## Domande frequenti
+
+**Perché non vedo la riga AI Assistant nei miei report?**
+Compare solo se nel periodo scelto c'è almeno una visita da un assistente AI. Prova ad allargare il periodo, per esempio agli ultimi 90 giorni.
+
+**Posso modificare il canale o aggiungere altri assistenti?**
+Il gruppo di canali predefinito non si modifica, ma Google spiega come creare un [gruppo di canali personalizzato](https://support.google.com/analytics/answer/13051316?hl=en). Il nuovo canale va messo sopra "Referral", altrimenti le visite finiscono lì.
+
+## Da dove partire
+
+Apri GA4, guarda il canale AI Assistant degli ultimi 90 giorni e annota quali pagine ricevono visite. Poi ripeti il controllo con le domande giuste a ChatGPT e Gemini, come spiegato nella guida GEO, e confronta.
+
+Se vuoi una mano a leggere i numeri del tuo sito e a capire da dove arrivano i clienti, [scrivici dalla pagina contatti](/contatti): raccontaci la tua attività e ti rispondiamo entro 24 ore.`,
+  },
+  {
+    slug: 'instagram-o-tiktok-attivita-locale-puglia',
+    title: 'Instagram o TikTok per un\'attività locale in Puglia: quale scegliere e come iniziare',
+    excerpt: 'Instagram o TikTok? Come scegliere la piattaforma giusta per un negozio, un ristorante o uno studio in Puglia, cosa funziona su ciascuna e come usare la pagina \\"Nelle vicinanze\\" di TikTok.',
+    category: 'Social media',
+    tags: ['instagram', 'tiktok', 'social media', 'attività locali', 'puglia'],
+    author: 'Nicola Carpignano',
+    date: '2026-12-21',
+    cover: '/blog/instagram-o-tiktok-attivita-locale-puglia/cover.jpg',
+    coverAlt: 'Instagram o TikTok per un\'attività locale in Puglia: le differenze tra le due piattaforme a confronto',
+    published: true,
+    seoTitle: 'Instagram o TikTok per un\'attività locale? | InLab',
+    seoDescription: 'Instagram o TikTok per un\'attività locale in Puglia: chi trovi su ciascuna piattaforma, cosa funziona, la pagina Nelle vicinanze e come scegliere.',
+    content: `Molti titolari ci fanno la stessa domanda: "Devo stare su Instagram o su TikTok?". La risposta non è uguale per tutti, e soprattutto non serve essere ovunque. In questa guida vediamo cosa funziona su ciascuna piattaforma per un'attività locale in Puglia, cosa cambia con la pagina "Nelle vicinanze" di TikTok e come scegliere da dove partire.
+
+**Risposta breve: per la maggior parte delle attività locali conviene partire da Instagram, che si collega a Facebook, alle sponsorizzate Meta e ai messaggi, ed è dove i clienti della zona cercano orari, foto e contatti. TikTok conviene se hai una persona a suo agio davanti alla telecamera, se il tuo pubblico è giovane o se il tuo lavoro si racconta bene con video spontanei. Con la pagina "Nelle vicinanze", TikTok mostra anche contenuti della zona a chi è vicino. Se hai tempo per una sola piattaforma, falla bene.**
+
+## Cosa trovi su Instagram
+
+Instagram per un'attività locale è prima di tutto una **vetrina con i contatti**. Le persone ci vanno per vedere com'è il posto, i prodotti, gli orari e per scrivere un messaggio. È collegato a Facebook e alle sponsorizzate Meta, quindi con lo stesso contenuto puoi raggiungere i clienti della zona anche a pagamento.
+
+Funzionano:
+- **reel** brevi che mostrano persone, prodotti e posto;
+- **post e caroselli** con informazioni che restano: menu, servizi, prezzi dei prodotti, orari;
+- **storie** per le novità del giorno e i messaggi diretti.
+
+Il profilo può anche comparire su Google quando qualcuno cerca il nome della tua attività: ne parliamo nella guida su [Instagram e Google](/blog/instagram-su-google-seo-profilo). Se hai dubbi su cosa pubblicare, parti dalla guida su [reel o post](/blog/reel-o-post-cosa-pubblicare-instagram).
+
+## Cosa trovi su TikTok, e la pagina "Nelle vicinanze"
+
+TikTok vive di **video spontanei**: conta meno quanti follower hai e più quanto il video tiene l'attenzione. Un video riuscito può arrivare a molte persone anche se il profilo è nuovo.
+
+Per un'attività locale c'è una funzione da conoscere. Secondo il [comunicato di TikTok](https://newsroom.tiktok.com/nelle-vicinanze?lang=it-IT), la pagina **"Nelle vicinanze"** è partita anche in Italia, tra i primi paesi, per dare più visibilità a piccole imprese e creator locali. È una pagina che mostra cosa succede intorno a chi la apre.
+
+Quindi chi pubblica con costanza dal proprio paese ha una possibilità concreta di essere visto da chi è in zona.
+
+TikTok cresce anche come motore di ricerca: ne parliamo nella guida su [SEO e Search Ads su TikTok](/blog/seo-tiktok-search-ads).
+
+> **Non sai se il tuo pubblico è su Instagram o su TikTok?** Guardiamo con te il tuo settore, i tuoi clienti e il tempo che hai, e impostiamo la piattaforma giusta. [Chiedi un preventivo gratuito](/contatti?servizio=gestione-social): rispondiamo entro 24 ore.
+
+## Come scegliere: quattro domande
+
+![Instagram o TikTok: le quattro domande per scegliere](/blog/instagram-o-tiktok-attivita-locale-puglia/quattro-domande-instagram-tiktok.webp)
+
+1. **Chi sono i tuoi clienti?** Se sono famiglie, professionisti o persone che cercano informazioni pratiche, Instagram e Facebook restano la base. Se sono ragazzi e giovani adulti, TikTok va considerato.
+2. **Chi va davanti alla telecamera?** TikTok premia le persone vere che parlano. Se nessuno in negozio se la sente, parti da Instagram.
+3. **Il tuo lavoro si racconta in video?** Un laboratorio, una cucina, un'officina o un salone hanno sempre qualcosa da mostrare. Un ufficio molto riservato meno.
+4. **Quanto tempo hai?** Due piattaforme fatte a metà rendono meno di una fatta bene.
+
+## Si può stare su entrambe?
+
+Sì, se ci sono tempo e materiale. Lo stesso video verticale può funzionare su Reels e su TikTok, con piccoli adattamenti: il testo a schermo, la musica, la descrizione. Non conviene invece copiare tutto uguale e sparire per settimane da una delle due.
+
+Per le campagne a pagamento, TikTok offre alle piccole imprese anche Smart+, che secondo il [centro risorse di TikTok for Business](https://ads.tiktok.com/resources/) permette di scegliere tra automazione completa, parziale o controllo manuale su pubblico, budget e posizionamenti. Per un'attività locale, però, conviene prima capire cosa funziona con i contenuti gratuiti.
+
+## Due esempi dalla provincia di Taranto
+
+Con [Ottica Occhi Blu](/cliente/ottica-occhiblu), negozio di ottica a Castellaneta, realizziamo video promozionali e contenuti simpatici che spiegano i servizi in modo chiaro e accessibile. Con [Sottoscala](/cliente/sottoscala), bar di Mottola, i reel ad alto impatto valorizzano piatti e atmosfera. Sono due modi diversi di usare il video verticale, che è il formato su cui oggi si gioca la visibilità su entrambe le piattaforme.
+
+È il lavoro che facciamo nella gestione social a [Castellaneta](/gestione-social-castellaneta), a [Mottola](/gestione-social-mottola) e a [Taranto](/gestione-social-taranto): prima si sceglie la piattaforma giusta, poi si pubblica con costanza.
+
+## Domande frequenti
+
+**TikTok va bene anche per un'attività con clienti adulti?**
+Può andare bene, se il tuo lavoro si racconta con video spontanei e c'è qualcuno che li gira con piacere. Ma per un pubblico adulto Instagram e Facebook restano di solito il punto di partenza.
+
+**Come faccio a comparire nella pagina "Nelle vicinanze" di TikTok?**
+Non c'è un modo garantito. Aiuta pubblicare spesso video girati nella tua zona, che mostrano il posto e le persone.
+
+## Da dove partire
+
+Rispondi alle quattro domande, scegli una piattaforma e pubblica con costanza per un mese. Poi guarda i numeri: messaggi, visite al profilo, richieste. Sono loro a dirti se aggiungere la seconda.
+
+Se vuoi una mano a scegliere e a partire con il piede giusto, [scrivici dalla pagina contatti](/contatti?servizio=gestione-social): raccontaci la tua attività e ti rispondiamo entro 24 ore.`,
+  },
+  {
+    slug: 'comunicare-attivita-polignano-monopoli',
+    title: 'Comunicare un\'attività a Polignano a Mare e Monopoli: turisti d\'estate, clienti del posto tutto l\'anno',
+    excerpt: 'Come comunicare un ristorante, un B&B o un negozio a Polignano a Mare e Monopoli: farsi trovare dai turisti in estate e restare il riferimento di chi vive lì tutto l\'anno.',
+    category: 'Strategia',
+    tags: ['polignano a mare', 'monopoli', 'turismo', 'scheda google', 'social media', 'puglia'],
+    author: 'Nicola Carpignano',
+    date: '2026-12-22',
+    cover: '/blog/comunicare-attivita-polignano-monopoli/cover.jpg',
+    coverAlt: 'Comunicare un\'attività a Polignano a Mare e Monopoli: turisti in estate e clienti del posto tutto l\'anno',
+    published: true,
+    seoTitle: 'Comunicare un\'attività a Polignano e Monopoli | InLab',
+    seoDescription: 'Comunicare un\'attività a Polignano a Mare e Monopoli: scheda Google per i turisti, social in due lingue, stagione e fuori stagione. Cosa fare.',
+    content: `Polignano a Mare e Monopoli hanno lo stesso problema, e la stessa occasione. D'estate arrivano migliaia di turisti che non conoscono nessuno e scelgono dove mangiare o dormire dal telefono. Da ottobre a maggio restano i clienti del posto e dei paesi vicini, che vanno conquistati in un altro modo. In questa guida vediamo come comunicare un'attività in queste due città tenendo insieme le due stagioni.
+
+**Risposta breve: per i turisti conta soprattutto la scheda Google, con foto vere, orari aggiornati, recensioni a cui rispondi e informazioni chiare anche in inglese. Per i clienti del posto contano i social con continuità, le iniziative fuori stagione e il passaparola. La comunicazione va pensata in due tempi: preparare la stagione già in primavera e non sparire d'inverno.**
+
+## Due pubblici diversi nella stessa città
+
+Chi arriva da fuori non cerca il tuo nome: cerca "ristorante vista mare", "colazione centro storico", "B&B vicino alla stazione". Decide in pochi minuti, guardando foto, recensioni e distanza. Chi vive a Polignano, Monopoli o nei paesi vicini invece ti conosce già, o conosce qualcuno che ti conosce: torna se trova un motivo, una novità, un evento.
+
+Per questo una sola strategia per tutto l'anno funziona male. Serve una base sempre attiva e due momenti diversi su cui spingere.
+
+## La scheda Google, la vetrina per chi arriva da fuori
+
+Per i turisti la scheda Google è spesso il primo e unico contatto prima di entrare. Le cose da curare:
+- **foto vere e recenti** di piatti, camere, sala, ingresso ed esterno. Chi arriva deve riconoscere il posto dalla strada;
+- **orari aggiornati**, comprese le aperture straordinarie dei mesi estivi e le chiusure invernali;
+- **risposte alle recensioni**, anche a quelle in inglese, con lo stesso tono gentile;
+- **una descrizione chiara** di cosa offri e dove sei rispetto ai punti più conosciuti della città;
+- **il link giusto**: al menu, al sistema di prenotazione o a WhatsApp.
+
+Se vuoi capire come le AI descrivono la tua attività quando un turista chiede consiglio, trovi il controllo da fare nella guida su [come sapere se ChatGPT conosce la tua attività](/blog/come-sapere-se-chatgpt-conosce-la-tua-attivita).
+
+> **Hai un'attività a Polignano a Mare o a Monopoli e vuoi farti trovare dai turisti senza perdere i clienti del posto?** Impostiamo con te scheda Google, social e calendario delle due stagioni. [Chiedi un preventivo gratuito](/contatti): rispondiamo entro 24 ore.
+
+## I social in due lingue, senza complicarsi la vita
+
+Non serve tradurre tutto. Bastano poche regole:
+- **testi brevi in italiano**, con una riga in inglese per le informazioni pratiche: orari, prenotazioni, dove siamo;
+- **video che si capiscono anche senza audio**, con il nome del posto scritto a schermo;
+- **la posizione sempre indicata**, perché i turisti cercano anche per luogo;
+- **le storie in evidenza** con menu, camere, come arrivare: sono le prime cose che un turista apre.
+
+## Stagione e fuori stagione: il calendario
+
+![Il calendario della comunicazione per un'attività a Polignano a Mare e Monopoli](/blog/comunicare-attivita-polignano-monopoli/calendario-polignano-monopoli.webp)
+
+- **Primavera:** si prepara l'estate. Foto nuove, scheda Google aggiornata, primi contenuti per chi sta già organizzando le vacanze.
+- **Estate:** si pubblica con costanza e si risponde in fretta a messaggi e recensioni. È il momento in cui le sponsorizzate rendono di più verso chi è in zona.
+- **Autunno e inverno:** si parla ai clienti del posto. Pranzi della domenica, eventi, novità del menu, ricorrenze. Chi resta attivo d'inverno è il primo a cui si pensa in primavera.
+
+## Un esempio da un settore simile
+
+Non seguiamo attività a Polignano o a Monopoli, ma il metodo è lo stesso che usiamo per le strutture che vivono di eventi e stagioni. Con [Masseria Sacramento](/cliente/masseria-sacramento), a Palagianello, la comunicazione accompagna ogni appuntamento dell'anno: la festa della birra d'estate, le serate del venerdì e del sabato con musica live e il pranzo della domenica. Nel 2026 i follower sono passati da circa 2.400 a oltre 6.000 e il 95% degli eventi è andato sold out.
+
+Siamo uno studio creativo di Castellaneta e seguiamo attività anche fuori provincia: trovi come lavoriamo per chi cerca un'[agenzia di comunicazione a Polignano a Mare](/agenzia-comunicazione-polignano-a-mare), a [Monopoli](/agenzia-comunicazione-monopoli) e a [Castellaneta](/agenzia-comunicazione-castellaneta).
+
+## Domande frequenti
+
+**Devo avere il profilo social in inglese?**
+No. Basta una riga in inglese per le informazioni pratiche e video che si capiscono senza audio. Il resto può restare in italiano.
+
+**D'inverno conviene fermare la comunicazione?**
+No. D'inverno si parla a un pubblico diverso, i clienti del posto, e si costruisce la reputazione che servirà in estate. Fermarsi vuol dire ripartire da zero ogni primavera.
+
+## Da dove partire
+
+Apri la tua scheda Google e controlla foto, orari e risposte alle recensioni. Poi scrivi su un foglio cosa vuoi comunicare in estate e cosa d'inverno: è la base del tuo calendario.
+
+Se vuoi una mano a impostare le due stagioni, [scrivici dalla pagina contatti](/contatti): raccontaci la tua attività e ti rispondiamo entro 24 ore.`,
   },
 ];

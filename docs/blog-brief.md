@@ -198,7 +198,7 @@ Ne segue:
 Per il testo completo vedi `docs/seo/LINEE-GUIDA-BLOG.md` §13 e il brief SEO `2026-11-23-tempi-risultati.md`.
 
 - **Frasi vietate:** "alcuni mesi", "almeno tre mesi", "nei primi mesi", "4-6 mesi" o simili, quando si parla del tempo che serve per vedere i risultati.
-- **Cosa dire invece:** i primi risultati si vedono **già dopo il primo mese**, poi crescono con la continuità. I social sono un investimento, non una spesa.
+- **Cosa dire invece** (formula prudente proposta dal Direttore e approvata da Nicola il 12/12): "i primi segnali, come visualizzazioni e messaggi, possono arrivare già nel primo mese, se si pubblica con costanza". Poi crescono con la continuità. Non si scrive "i primi risultati si vedono già dopo il primo mese", perché suona come una promessa. I social sono un investimento, non una spesa.
 - **Cosa non promettere:** numeri garantiti, prezzi, tempi per le posizioni su Google.
 - **Regola anti-somiglianza:** la frase "se pensi di fermarti dopo un mese, meglio non iniziare" resta solo nella FAQ di `/gestione-social`. Negli articoli lo stesso concetto va scritto con parole nuove.
 - **Prima di ogni PR:** `grep -n -i "alcuni mesi\|tre mesi\|primi mesi\|qualche mese" src/data/blogSeed.ts docs/blog-reports/bozze/*.md`. Restano ammessi i "mesi" che indicano altro: scadenze di legge, contratti, piano editoriale, i "4 mesi di agenda piena" di Inox Racing.
@@ -258,3 +258,16 @@ Si mette in coda a ogni report e in fondo a ogni monitoraggio, con **una riga pe
 
 - **Sede:** la sede è cambiata (Nicola, 30/11). Negli articoli si scrive solo «Castellaneta», **senza la via**.
 - **Pagine città:** un articolo nuovo non cambia più la data `lastmod` delle pagine città, anche quando compare nel loro blocco «Dal blog». La regola è in `docs/sviluppo/lastmod.md`.
+
+## Identità di InLab (regola di Nicola del 10/12/2026)
+
+InLab Communication è il nome con cui collaborano **due liberi professionisti** con partite IVA distinte: Nicola Carpignano, social media manager, e Ilaria Gemma, fotografa. Non è una società. La regola serve anche a evitare una multa.
+
+- **Mai, riferito a InLab:** "agenzia", "la nostra agenzia", "come agenzia", "società", "team", "fondatori", "fondato da", "soci", "cofondatore" o "co-fondatrice".
+- **Sì:** "studio creativo", "due liberi professionisti", "Nicola e Ilaria" oppure "noi".
+- **Ammessi:**
+  - "agenzia" come argomento, per esempio in `agenzia-o-freelance` e `agenzia-comunicazione-taranto-come-scegliere`;
+  - "agenzia" come ricerca del cliente, per esempio "per chi cerca un'agenzia di comunicazione a Taranto";
+  - i link alle pagine `/agenzia-comunicazione-*`, perché l'indirizzo non è una dichiarazione;
+  - il "team" dei clienti.
+- **Fonte:** brief SEO `docs/seo/brief/2026-12-10-identita-studio-creativo.md`. Box autore e piè di pagina li corregge Sito Inlab.
