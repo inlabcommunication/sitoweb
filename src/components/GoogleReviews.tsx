@@ -80,6 +80,10 @@ export const GoogleReviews = () => {
             Leggi le recensioni su Google <ArrowUpRight size={13} />
           </a>
         </div>
+        {/* Spazio sempre riservato (niente salto di layout quando arrivano le recensioni): visibile solo con le recensioni */}
+        <p aria-hidden={!ok} style={{ visibility: ok ? 'visible' : 'hidden', marginTop: '.6rem', fontSize: 12, lineHeight: 1.5, color: 'var(--m)', maxWidth: 640 }}>
+          Recensioni da Google Maps, nell'ordine di rilevanza scelto da Google. InLab non le seleziona e non verifica se chi scrive è stato cliente.
+        </p>
       </div>
     </section>
   );

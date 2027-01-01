@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import { useAgencyStats } from '../data/stats';
 import { useContent } from '../lib/content';
 import { linkClick } from '../lib/router';
+import { gaEvent } from '../lib/ga';
 
 interface CounterProps {
   to: number;
@@ -112,9 +113,11 @@ interface FinalCTAProps {
   onClick: () => void;
   /** Se presente il pulsante diventa un link <a href> (usato da /clienti; la home resta un <button>). */
   href?: string;
+  /** Nome del clic per GA4 (evento cta_click). */
+  cta?: string;
 }
 
-export const FinalCTA: React.FC<FinalCTAProps> = ({ onClick, href }) => {
+export const FinalCTA: React.FC<FinalCTAProps> = ({ onClick, href, cta: ctaName }) => {
   const cta = ((useContent() as any).cta?.home) || {};
   return (
     <section style={{ padding: '8rem 2rem', position: 'relative', overflow: 'hidden', background: 'linear-gradient(180deg, var(--bg) 0%, #241e30 40%, #3a2d56 100%)' }}>
@@ -164,7 +167,7 @@ export const FinalCTA: React.FC<FinalCTAProps> = ({ onClick, href }) => {
               <a
                 href={href}
                 className="btn btn-p"
-                onClick={linkClick(onClick)}
+                onClick={(e) => { if (ctaName) gaEvent('cta_click', { page_path: location.pathname, cta: ctaName }); linkClick(onClick)(e); }}
                 style={{ fontSize: 13, padding: '18px 38px', background: 'var(--a)', color: '#000' }}
               >
                 {cta.btn1 || 'Parla con InLab'} <ArrowRight size={15} />

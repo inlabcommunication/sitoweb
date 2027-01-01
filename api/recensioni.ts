@@ -14,7 +14,7 @@ const PLACE_ID = "ChIJteUHKTufnSQRhDWEjdzD-AE";
 const FIELDS = "rating,userRatingCount,googleMapsUri,reviews";
 const MAX_TEXT = 600;
 /** Tetto giornaliero di chiamate a Google (Direttore/Analista 21/12): con la cache CDN se ne usano poche decine */
-const GOOGLE_DAILY_CAP = 200;
+const GOOGLE_DAILY_CAP = 30;
 
 type Review = { author: string; authorUrl?: string; photo?: string; rating: number; when: string; text: string; url?: string };
 

@@ -34,7 +34,7 @@ const INSTAGRAM_HEADER = 54;
 /** Un reel è mostrabile se ha un embed valido o (vecchi reel) un video / link https. */
 export const hasReel = (r?: Reel) => !!r && !!(instagramEmbedSrc(r.embed) || safe(r.video) || safe(r.instagram));
 
-export const ReelCard: React.FC<{ reel: Reel; resetKey?: number; onPlay?: () => void }> = ({ reel, resetKey = 0, onPlay }) => {
+export const ReelCard: React.FC<{ reel: Reel; resetKey?: number; onPlay?: () => void; alt?: string }> = ({ reel, resetKey = 0, onPlay, alt = '' }) => {
   const embedSrc = instagramEmbedSrc(reel.embed);
   // Copertina: <img> pigra (si scarica solo vicino allo schermo) con più larghezze
   // e qualità eco; nessuna richiesta a Instagram prima del tocco (Direttore 04/10).
@@ -65,7 +65,7 @@ export const ReelCard: React.FC<{ reel: Reel; resetKey?: number; onPlay?: () => 
               style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', padding: 0, border: 0, cursor: 'pointer', color: 'var(--a)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 12,
                 background: cover ? '#000' : 'linear-gradient(160deg, #2b2440, #1a191b 70%)' }}>
               {cover && (
-                <img src={coverCld ? cldEco(cover, 480) : cover} alt="" aria-hidden="true" loading="lazy" decoding="async"
+                <img src={coverCld ? cldEco(cover, 480) : cover} alt={alt} aria-hidden="true" loading="lazy" decoding="async"
                   srcSet={coverCld ? REEL_COVER_W.map((w) => `${cldEco(cover, w)} ${w}w`).join(', ') : undefined}
                   sizes="(max-width: 640px) 92vw, 360px"
                   onError={(e) => { e.currentTarget.style.display = 'none'; }}
@@ -125,7 +125,7 @@ export const ReelCard: React.FC<{ reel: Reel; resetKey?: number; onPlay?: () => 
 /** Griglia dei reel: ne suona uno alla volta. Gli embed Instagram non si possono
  *  mettere in pausa dal sito, quindi quando tocchi un altro reel quello di prima
  *  viene ricaricato (si ferma). I video caricati vengono semplicemente messi in pausa. */
-export const ReelsGrid: React.FC<{ reels: Reel[] }> = ({ reels }) => {
+export const ReelsGrid: React.FC<{ reels: Reel[]; alt?: string }> = ({ reels, alt }) => {
   const ref = React.useRef<HTMLDivElement>(null);
   const active = React.useRef<number | null>(null);
   const [keys, setKeys] = React.useState<number[]>(() => reels.map(() => 0));
@@ -165,7 +165,7 @@ export const ReelsGrid: React.FC<{ reels: Reel[] }> = ({ reels }) => {
 
   return (
     <div ref={ref} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: '1.2rem' }}>
-      {reels.map((r, i) => <div key={i} data-reel={i}><ReelCard reel={r} resetKey={keys[i] || 0} onPlay={() => activate(i)} /></div>)}
+      {reels.map((r, i) => <div key={i} data-reel={i}><ReelCard reel={r} alt={alt} resetKey={keys[i] || 0} onPlay={() => activate(i)} /></div>)}
     </div>
   );
 };

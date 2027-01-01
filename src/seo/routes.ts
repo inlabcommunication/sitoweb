@@ -33,12 +33,15 @@ export const BUSINESS = {
   postalCode: '74011',
   city: 'Castellaneta',
   region: 'Puglia',
-  // Scheda Google dell'attività (link dato da Nicola il 02/10)
-  mapsUrl: 'https://share.google/Re9YzDT7O7rv8SVio',
+  // Scheda Google dell'attività (indirizzo stabile con il cid, al posto del link share.google)
+  mapsUrl: 'https://www.google.com/maps?cid=142078740296643972',
+  // Per i link «come arrivare»: porta all'indirizzo, non a una ricerca generica
+  directionsUrl: 'https://www.google.com/maps/search/?api=1&query=Via+Roma+70+74011+Castellaneta+TA',
+  // LinkedIn aziendale tolto: la pagina dà 404 (si rimette quando Nicola dà quella giusta)
   sameAs: [
     'https://www.instagram.com/inlab.communication/',
     'https://www.facebook.com/inlab.communication',
-    'https://www.linkedin.com/company/inlab-communication/',
+    'https://www.google.com/maps?cid=142078740296643972',
   ],
 };
 
@@ -121,7 +124,7 @@ export const SERVICES_SEO = [
   { slug: 'shooting', label: 'Foto & Shooting', keyword: 'shooting fotografico',
     description: 'Shooting fotografici professionali per brand, prodotti, food ed eventi in provincia di Taranto: immagini curate per social, sito web e campagne.' },
   { slug: 'video', label: 'Video & Reels', keyword: 'video e reel per social',
-    description: 'Produzione video e reel per social: idea, riprese, montaggio e caption. Contenuti che le persone guardano davvero, fino a milioni di views organiche.' },
+    description: 'Produzione video e reel per social: idea, riprese, montaggio e caption. Tra i lavori, un reel da 1,4 milioni di visualizzazioni.' },
   { slug: 'branding', label: 'Branding & Identità', keyword: 'branding e identità visiva',
     description: 'Branding e identità visiva per aziende e attività in Puglia: nome, logo, palette e tono di voce per un brand riconoscibile e coerente su ogni canale.' },
 ];
@@ -280,7 +283,7 @@ export const organizationJsonLd = () => ({
   hasMap: BUSINESS.mapsUrl,
   address: { '@type': 'PostalAddress', streetAddress: BUSINESS.street, addressLocality: BUSINESS.city, postalCode: BUSINESS.postalCode, addressRegion: 'TA', addressCountry: 'IT' },
   // centro di Castellaneta (brief SEO 10/10): da sostituire con le coordinate esatte della scheda Google
-  geo: { '@type': 'GeoCoordinates', latitude: 40.6333, longitude: 16.9333 },
+  geo: { '@type': 'GeoCoordinates', latitude: 40.6307844, longitude: 16.9335399 },
   // città con clienti reali e città seguite (AGENCY_CITIES), più Puglia e Italia
   areaServed: [...AGENCY_CITIES.map((name) => ({ '@type': 'City', name })), { '@type': 'AdministrativeArea', name: 'Puglia' }, { '@type': 'Country', name: 'Italia' }],
   sameAs: BUSINESS.sameAs,
